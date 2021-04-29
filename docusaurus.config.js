@@ -1,46 +1,30 @@
 /** @type {import('@docusaurus/types').DocusaurusConfig} */
 module.exports = {
   title: "youves documentation",
-  tagline: "The tagline of my site",
+  tagline: "bespoke synthetic assets",
   url: "https://your-docusaurus-test-site.com",
   baseUrl: "/",
   onBrokenLinks: "throw",
   onBrokenMarkdownLinks: "warn",
-  favicon: "img/favicon.ico",
+  favicon: "img/favicon.svg",
   organizationName: "youves",
   projectName: "youves-docs",
   themeConfig: {
     navbar: {
-      title: "My Site",
+      title: "Docs",
       logo: {
-        alt: "My Site Logo",
-        src: "img/logo.svg",
+        alt: "youves",
+        src: "img/youves-logo.svg",
       },
-      items: [
-        {
-          to: "docs/",
-          activeBasePath: "docs",
-          label: "Docs",
-          position: "left",
-        },
-        { to: "blog", label: "Blog", position: "left" },
-        {
-          href: "https://github.com/facebook/docusaurus",
-          label: "GitHub",
-          position: "right",
-        },
-      ],
+      items: [],
     },
     footer: {
       style: "dark",
       links: [
+        /*
         {
           title: "Docs",
           items: [
-            {
-              label: "Getting Started Template",
-              to: "/",
-            },
             {
               label: "Youves",
               to: "/platformOverview/Introduction",
@@ -77,8 +61,11 @@ module.exports = {
             },
           ],
         },
+        */
       ],
+      /*
       copyright: `Copyright © ${new Date().getFullYear()} My Project, Inc. Built with Docusaurus.`,
+      */
     },
   },
   presets: [
@@ -89,15 +76,16 @@ module.exports = {
           routeBasePath: "/",
           sidebarPath: require.resolve("./sidebars.js"),
           // Please change this to your repo.
-          editUrl:
-            "https://github.com/facebook/docusaurus/edit/master/website/",
+          editUrl: "https://github.com/",
         },
+        /*
         blog: {
           showReadingTime: true,
           // Please change this to your repo.
           editUrl:
             "https://github.com/facebook/docusaurus/edit/master/website/blog/",
         },
+        */
         theme: {
           customCss: require.resolve("./src/css/custom.css"),
         },

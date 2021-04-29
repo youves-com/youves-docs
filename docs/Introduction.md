@@ -1,8 +1,6 @@
 ---
 title: Introduction
-slug: / 
+slug: /
 ---
-<!---
---->
 
-This is the documentation of the youves platform. This will be updated peridodically depending on changes on the platform and feedback. 
+This is the documentation of the youves platform. This will be updated peridodically depending on changes on the platform and feedback.
