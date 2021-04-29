@@ -124,7 +124,7 @@ module.exports = {
       type: "category",
       label: "Governance",
       items: [
-        //"governance/Introduction",
+        
         {
           type: "category",
           label: "Governance Tokens",
