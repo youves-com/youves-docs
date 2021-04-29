@@ -1,7 +1,9 @@
 ---
-title: Getting Started
-slug: /
+title: Introduction
+slug: / 
 ---
+<!---
+--->
 
 ## Step 1: Generate a new Docusaurus site
 
@@ -21,8 +23,8 @@ cd my-website
 npx docusaurus start
 ```
 
-Open `docs/getting-started.md` and edit some lines. The site reloads automatically and display your changes.
+Open `docs/getting-started.md` and edit some liines. The site reloads automatically and display your changes.
 
-## That's it!
+## That's iit!
 
 Congratulations! You've successfully run and modified your Docusaurus project.

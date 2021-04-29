@@ -1,0 +1,3 @@
+
+
+Minted synthetic assets can be transferred, bought and sold without any restrictions.

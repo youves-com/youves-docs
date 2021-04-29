@@ -1,0 +1,2 @@
+
+The interest rate calculation on Outstanding Stable Token Amounts is applied to all Outstanding Amounts. The applied Interest Rate is equal to the Interest Rate applied to Stable Token balances of Holders plus a the spread.

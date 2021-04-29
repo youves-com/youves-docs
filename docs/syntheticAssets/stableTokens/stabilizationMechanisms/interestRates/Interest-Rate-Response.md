@@ -1,0 +1,4 @@
+
+The Platform will raise the Interest Rates to incentivise the attractiveness of the synthetic asset and, with the increased demand, expects the price of the Stable Token to increase. It will lower the Interest Rates to incentivise the minting of new Stable Tokens and, with an increased supply, expects the price of the Stable Token to decrease.
+
+The smart contracts of the platform calculate this Interest Rate Response in a non-linear fashion, larger deviations from the Target Price have a disproportionately larger Interest Rate Response. The response is an exponential function of the price difference, up to a defined certain maximum level. This Interest Rate Response is calculated roughly once a week, this time span is the Interest Rate Period.

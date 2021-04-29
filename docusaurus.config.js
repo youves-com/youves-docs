@@ -1,6 +1,6 @@
 /** @type {import('@docusaurus/types').DocusaurusConfig} */
 module.exports = {
-  title: "My Site",
+  title: "youves documentation",
   tagline: "The tagline of my site",
   url: "https://your-docusaurus-test-site.com",
   baseUrl: "/",
@@ -38,8 +38,12 @@ module.exports = {
           title: "Docs",
           items: [
             {
-              label: "Getting Started",
-              to: "docs/",
+              label: "Getting Started Template",
+              to: "/",
+            },
+            {
+              label: "Youves",
+              to: "/platformOverview/Introduction",
             },
           ],
         },

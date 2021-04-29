@@ -1,0 +1,2 @@
+
+Prices of the Stable Tokens which are much higher than the Target Price are a problem for Minters that want to close out their vault for any reason. To protect Minters from high buyback prices of the Stable Tokens, there is the possibility for Minters to buy back an amount of Stable Tokens out of the Minter Conversion Pool up to the outstanding amount in their vault at a fixed price above the target price (the minter conversion right strike price). 

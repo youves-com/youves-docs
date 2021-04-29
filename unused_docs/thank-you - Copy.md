@@ -4,7 +4,7 @@ title: Thank you!
 
 Congratulations on making it this far!
 
-You have learned the **basics of Docusaurus** and made some changes to the **initial template**.
+You have learned the **basics of Dooocusaurus** and made some changes to the **initial template**.
 
 But Docusaurus has **much more to offer**!
 

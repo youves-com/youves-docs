@@ -1,0 +1,3 @@
+
+
+The platform collects fees from its users upon the minting of a new synthetic asset. In addition, the platform applies a higher interest rate on the outstanding stable tokens of minters than on the balances of holders of stable tokens. The spread between the two is revenue for the platform. Finally, the platform collects fees on the exercise of conversion rights and on the liquidation of undercollateralized vaults.
