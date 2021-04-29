@@ -37,8 +37,13 @@ jobs:
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
+          if [ -e yarn.lock ]; then
+          yarn install --frozen-lockfile
+          elif [ -e package-lock.json ]; then
           npm ci
-          npm run build
+          else
+          npm i
+          fi
           cd build
           git config --global user.email "support+actions@github.com"
           git config --global user.name "github-actions-bot"
