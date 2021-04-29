@@ -3,7 +3,7 @@ module.exports = {
     "Introduction",
     {
       type: "category",
-      label: "Platform-Overview",
+      label: "Platform Overview",
       items: [
         "platformOverview/Introduction",
         {
@@ -11,8 +11,8 @@ module.exports = {
           label: "Platform Revenues",
           items: [
             "platformOverview/platformRevenues/Income",
-            "platformOverview/platformRevenues/Costs", 
-            "platformOverview/platformRevenues/Profits",   
+            "platformOverview/platformRevenues/Costs",
+            "platformOverview/platformRevenues/Profits",
             "platformOverview/platformRevenues/Profit-Claims",
           ],
           collapsed: true,
@@ -21,17 +21,14 @@ module.exports = {
       ],
       collapsed: true,
     },
-    
+
     {
       type: "category",
       label: "Security",
-      items: [
-        "security/Risks",
-        "security/Security-Audit",
-      ],
+      items: ["security/Risks", "security/Security-Audit"],
       collapsed: true,
     },
-    
+
     {
       type: "category",
       label: "Synthetic Assets",
@@ -40,15 +37,13 @@ module.exports = {
           type: "category",
           label: "Lifecycle",
           items: [
-            
             "syntheticAssets/lifecycle/Minting-and-Burning",
             "syntheticAssets/lifecycle/Storage",
             "syntheticAssets/lifecycle/Transfer-Purchase-and-Sales",
-            
           ],
           collapsed: true,
         },
-        
+
         {
           type: "category",
           label: "Stable Tokens",
@@ -69,8 +64,7 @@ module.exports = {
                     "syntheticAssets/stableTokens/stabilizationMechanisms/interestRates/Interest-Rate-Calculation",
                     "syntheticAssets/stableTokens/stabilizationMechanisms/interestRates/Interest-Rate-applied-to-Stable-Token-Balances",
                     "syntheticAssets/stableTokens/stabilizationMechanisms/interestRates/Interest-Rate-applied-to-the-Outstanding-Amounts",
-                    "syntheticAssets/stableTokens/stabilizationMechanisms/interestRates/Interest-Rate-Spread" 
-                    
+                    "syntheticAssets/stableTokens/stabilizationMechanisms/interestRates/Interest-Rate-Spread",
                   ],
                   collapsed: true,
                 },
@@ -81,16 +75,13 @@ module.exports = {
                     "syntheticAssets/stableTokens/stabilizationMechanisms/userConversionRights/Introduction",
                     "syntheticAssets/stableTokens/stabilizationMechanisms/userConversionRights/Minter-Conversion-Pool",
                     "syntheticAssets/stableTokens/stabilizationMechanisms/userConversionRights/Minter-Conversion-Right",
-                    "syntheticAssets/stableTokens/stabilizationMechanisms/userConversionRights/Holder-Conversion-Right"
+                    "syntheticAssets/stableTokens/stabilizationMechanisms/userConversionRights/Holder-Conversion-Right",
                   ],
                   collapsed: true,
                 },
               ],
               collapsed: true,
             },
-            
-            
-            
           ],
           collapsed: true,
         },
@@ -108,7 +99,7 @@ module.exports = {
       ],
       collapsed: true,
     },
-    
+
     {
       type: "category",
       label: "Markets and Data",
@@ -119,7 +110,7 @@ module.exports = {
       ],
       collapsed: true,
     },
-    
+
     {
       type: "category",
       label: "Governance",
@@ -148,8 +139,7 @@ module.exports = {
       ],
       collapsed: true,
     },
-    
-    "glossary/Glossary"
-    
+
+    "glossary/Glossary",
   ],
 };
