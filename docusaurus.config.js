@@ -3,7 +3,7 @@ module.exports = {
   title: "youves documentation",
   tagline: "bespoke synthetic assets",
   url: "https://pascuin.github.io",
-  baseUrl: "/",
+  baseUrl: "/docs/",
   projectName: "docs",
   organizationName: "pascuin",
   onBrokenLinks: "throw",
