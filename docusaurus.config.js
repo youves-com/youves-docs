@@ -2,8 +2,8 @@
 module.exports = {
   title: "youves documentation",
   tagline: "bespoke synthetic assets",
-  url: "https://youves-com.github.io",
-  baseUrl: "/docs/",
+  url: "https://docs.youves.com",
+  baseUrl: "/",
   projectName: "docs",
   organizationName: "youves-com",
   onBrokenLinks: "throw",
