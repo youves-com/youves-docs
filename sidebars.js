@@ -35,17 +35,6 @@ module.exports = {
       items: [
         {
           type: "category",
-          label: "Lifecycle",
-          items: [
-            "syntheticAssets/lifecycle/Minting-and-Burning",
-            "syntheticAssets/lifecycle/Storage",
-            "syntheticAssets/lifecycle/Transfer-Purchase-and-Sales",
-          ],
-          collapsed: true,
-        },
-
-        {
-          type: "category",
           label: "Stable Tokens",
           items: [
             "syntheticAssets/stableTokens/Introduction",
@@ -85,6 +74,18 @@ module.exports = {
           ],
           collapsed: true,
         },
+        {
+          type: "category",
+          label: "Lifecycle",
+          items: [
+            "syntheticAssets/lifecycle/Minting-and-Burning",
+            "syntheticAssets/lifecycle/Storage",
+            "syntheticAssets/lifecycle/Transfer-Purchase-and-Sales",
+          ],
+          collapsed: true,
+        },
+
+        
       ],
       collapsed: true,
     },
