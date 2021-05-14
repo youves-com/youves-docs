@@ -2,10 +2,10 @@
 module.exports = {
   title: "youves documentation",
   tagline: "bespoke synthetic assets",
-  url: "https://pascuin.github.io",
+  url: "https://youves-com.github.io",
   baseUrl: "/docs/",
   projectName: "docs",
-  organizationName: "pascuin",
+  organizationName: "youves-com",
   onBrokenLinks: "throw",
   onBrokenMarkdownLinks: "warn",
   favicon: "img/favicon.svg",
