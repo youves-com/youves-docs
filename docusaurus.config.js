@@ -2,8 +2,10 @@
 module.exports = {
   title: "youves documentation",
   tagline: "bespoke synthetic assets",
-  url: "https://your-docusaurus-test-site.com",
-  baseUrl: "/",
+  url: "https://pascuin.github.io",
+  baseUrl: "/docs/",
+  projectName: "docs",
+  organizationName: "pascuin",
   onBrokenLinks: "throw",
   onBrokenMarkdownLinks: "warn",
   favicon: "img/favicon.svg",
