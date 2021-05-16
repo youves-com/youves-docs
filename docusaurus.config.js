@@ -9,7 +9,6 @@ module.exports = {
   onBrokenLinks: "throw",
   onBrokenMarkdownLinks: "warn",
   favicon: "img/favicon.svg",
-  organizationName: "youves",
   projectName: "youves-docs",
   themeConfig: {
     navbar: {
@@ -79,8 +78,7 @@ module.exports = {
           sidebarPath: require.resolve("./sidebars.js"),
           // Please change this to your repo.
           //editUrl: "https://github.com/",
-          editUrl: "https://github.com/youves-com/youves-docs/blob/master/"
-          
+          editUrl: "https://github.com/youves-com/youves-docs/blob/master/",
         },
         /*
         blog: {
