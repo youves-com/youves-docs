@@ -1,4 +1,4 @@
-## Introduction
+### Introduction
 
 youves is a novel and experimental software platform with considerable complexity in terms of users, products and processes. As such any kind of theoretical analysis is required and time and experience with youves will provide the youves ecosystem with data to perform such analysis. With the youves governance mechanisms, the platform is able to strengthen the Platform on an ongoing basis. You use the platform at your own risk.
 

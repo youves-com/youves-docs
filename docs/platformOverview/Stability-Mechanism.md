@@ -1,5 +1,5 @@
 ---
-title: Bailout Mechanism
+title: Stability Mechanism
 ---
 
 For the platform it is essential that the collateral management works well to ensure adequate collateralization ratios and great care is put into its design. 

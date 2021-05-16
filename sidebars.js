@@ -1,11 +1,11 @@
 module.exports = {
   docs: [
-    "Introduction",
+    "Main-Introduction",
     {
       type: "category",
       label: "Platform Overview",
       items: [
-        "platformOverview/Introduction",
+        "platformOverview/PlatformOverview-Introduction",
         {
           type: "category",
           label: "Platform Revenues",
@@ -17,7 +17,7 @@ module.exports = {
           ],
           collapsed: true,
         },
-        "platformOverview/Bailout-Mechanism",
+        "platformOverview/Stability-Mechanism",
       ],
       collapsed: true,
     },
@@ -37,23 +37,23 @@ module.exports = {
           type: "category",
           label: "Stable Tokens",
           items: [
-            "syntheticAssets/stableTokens/Introduction",
+            "syntheticAssets/stableTokens/StableToken-Introduction",
             "syntheticAssets/stableTokens/Instances-of-Stable-Tokens",
             {
               type: "category",
-              label: "Stabilization Mechanisms",
+              label: "Additional Features",
               items: [
-                "syntheticAssets/stableTokens/stabilizationMechanisms/Introduction",
+                "syntheticAssets/stableTokens/additionalFeatures/Features-Introduction",
                 {
                   type: "category",
                   label: "Interest Rates",
                   items: [
-                    "syntheticAssets/stableTokens/stabilizationMechanisms/interestRates/Introduction",
-                    "syntheticAssets/stableTokens/stabilizationMechanisms/interestRates/Interest-Rate-Response",
-                    "syntheticAssets/stableTokens/stabilizationMechanisms/interestRates/Interest-Rate-Calculation",
-                    "syntheticAssets/stableTokens/stabilizationMechanisms/interestRates/Interest-Rate-applied-to-Stable-Token-Balances",
-                    "syntheticAssets/stableTokens/stabilizationMechanisms/interestRates/Interest-Rate-applied-to-the-Outstanding-Amounts",
-                    "syntheticAssets/stableTokens/stabilizationMechanisms/interestRates/Interest-Rate-Spread",
+                    "syntheticAssets/stableTokens/additionalFeatures/interestRates/Interest-Rate-Introduction",
+                    "syntheticAssets/stableTokens/additionalFeatures/interestRates/Interest-Rate-Response",
+                    "syntheticAssets/stableTokens/additionalFeatures/interestRates/Interest-Rate-Calculation",
+                    "syntheticAssets/stableTokens/additionalFeatures/interestRates/Interest-Rate-applied-to-Stable-Token-Balances",
+                    "syntheticAssets/stableTokens/additionalFeatures/interestRates/Interest-Rate-applied-to-the-Outstanding-Amounts",
+                    "syntheticAssets/stableTokens/additionalFeatures/interestRates/Interest-Rate-Spread",
                   ],
                   collapsed: true,
                 },
@@ -61,10 +61,10 @@ module.exports = {
                   type: "category",
                   label: "User Conversion Rights",
                   items: [
-                    "syntheticAssets/stableTokens/stabilizationMechanisms/userConversionRights/Introduction",
-                    "syntheticAssets/stableTokens/stabilizationMechanisms/userConversionRights/Minter-Conversion-Pool",
-                    "syntheticAssets/stableTokens/stabilizationMechanisms/userConversionRights/Minter-Conversion-Right",
-                    "syntheticAssets/stableTokens/stabilizationMechanisms/userConversionRights/Holder-Conversion-Right",
+                    "syntheticAssets/stableTokens/additionalFeatures/userConversionRights/UserConversion-Introduction",
+                    "syntheticAssets/stableTokens/additionalFeatures/userConversionRights/Minter-Conversion-Pool",
+                    "syntheticAssets/stableTokens/additionalFeatures/userConversionRights/Minter-Conversion-Right",
+                    "syntheticAssets/stableTokens/additionalFeatures/userConversionRights/Holder-Conversion-Right",
                   ],
                   collapsed: true,
                 },
@@ -94,7 +94,7 @@ module.exports = {
       type: "category",
       label: "Collateral Management",
       items: [
-        "collateralManagement/Introduction",
+        "collateralManagement/CollateralManagement-Introduction",
         "collateralManagement/Eligible-Collateral",
         "collateralManagement/Collateral-Management-Types",
       ],
@@ -121,16 +121,16 @@ module.exports = {
           type: "category",
           label: "Governance Tokens",
           items: [
-            "governance/governanceTokens/Introduction",
+            "governance/governanceTokens/GovernanceToken-Introduction",
             "governance/governanceTokens/Governance-Token-Claims",
             "governance/governanceTokens/Voting-Rights",
             {
               type: "category",
-              label: "Bailout Fund",
+              label: "Stability Mechanism",
               items: [
-                "governance/governanceTokens/bailoutFund/Introduction",
-                "governance/governanceTokens/bailoutFund/Bailout-Mechanism",
-                "governance/governanceTokens/bailoutFund/Profit-Share",
+                "governance/governanceTokens/StabilityMechanism/StabilityMechanism-Introduction",
+                "governance/governanceTokens/StabilityMechanism/Stability-Mechanism",
+                "governance/governanceTokens/StabilityMechanism/Profit-Share",
               ],
               collapsed: true,
             },
