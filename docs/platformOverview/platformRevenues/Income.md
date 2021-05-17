@@ -2,10 +2,7 @@
 title: Revenues
 ---
 
-The platform collects fees from its users on a number of features:
-
-- When minting stable tokens, 0.78 percent of the minted stable tokens are deducted from the minter's wallet.
-- The platform applies an interest rate on both the outstanding stable tokens of minters and also on the the stable tokens balances of holders. The 
+The platform collects fees from its users on a number of features: When minting stable tokens, 0.78 percent of the minted stable tokens are deducted from the minter's wallet. Furthermore, the platform applies an interest rate on both the outstanding stable tokens of minters and also on the the stable tokens balances of holders. The 
 interest rate on the oustanding stable tokens is higher by 1.56 percentage points. This difference get claimed by the platform on a regular basis.
 [//]: # "- When conversion rights are exercised, the platform collects a fee of 1.56% of the transaction volume."
 
