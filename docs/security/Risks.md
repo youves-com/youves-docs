@@ -1,50 +1,49 @@
 ### Introduction
 
-youves is a novel and experimental software platform with considerable complexity in terms of users, products and processes. As such any kind of theoretical analysis is required and time and experience with youves will provide the youves ecosystem with data to perform such analysis. With the youves governance mechanisms, the platform is able to strengthen the Platform on an ongoing basis. You use the platform at your own risk.
-
+youves is a novel and experimental software platform with a considerable complexity. With the youves governance mechanisms, the platform will be improved and strengthened on an ongoing basis. Please note that you assume all risks in connection with your access and use of the platform, its features and functionalities. If you are a resident of the United States of America, you may not access the platform.
 
 ### Protocol Level Risks
 
-The platform and its smart contracts are built on the Tezos blockchain. Therefore any potential bug in Tezos may affect the Platform as well.
+The platform and its smart contracts are built on the Tezos blockchain. Therefore, any potential defect of Tezos may affect the platform as well.
 
 
 ### Infrastructure Risks
 
-Besides the functioning of the Tezos Blockchain an orderly interaction with the Platform is dependent on a number of aspects, such as internet access etc.
+Besides the functioning of the Tezos blockchain, an orderly interaction with the platform depends on a number of aspects, such as sufficient internet access.
 
 
-### Economic Incentives Risks
+### Economic Incentiv Risks
 
-Great care has been put into the feature design of the Platform. However, unforeseen combinations of economic events may create situations in which the incentive structure of the Platform is no longer supporting the continuous operation of the platform.
+Great care has been put into the design and functioning of the platform. It cannot be excluded, however, that unforeseen combinations of economic events create situations in which the platform's incentive structure does no longer support the continuous operation of the platform.
 
 
 ### Market Risk
 
-Markets in Crypto Currencies and Tokens are volatile and exposure to these assets is inherently risky.
+Markets in crypto currencies are volatile and an exposure to these assets is inherently risky.
 
-Using a Vault to Mint and sell Stable Tokens allows for the build up of leverage in the underlying collateral position. Such leverage will amplify both positive and negative market movements.
+Using a vault to mint and sell stable tokens allows for the build-up of leverage in the underlying collateral. This leverage will amplify both positive and negative market movements.
 
-There is the risk of gap events in the price of the involved assets, meaning that the prices could experience adverse movements in a discontinuous, jump-like fashion. Such a move could prove too fast and too large for the safety measures of the Platform to react.
+There is a risk of gap events in the price of the involved assets, meaning that the prices could experience sudden material, discontinuous and adverse changes. These kind of changes could prove to be too fast and too large for the safety measures of the platform to react.
 
 
 ### Risk of Holder Conversion Rights for Minters
 
-Minters can be chosen for exercise by Holders of the Stable Tokens to deliver Eligible Collateral in the value of the Holder conversion right Strike Price times the number of Stable Tokens exercised by the , which is below the Target Price. Right before exercising the conversion right, the Stable Token will likely be worth less than the Strike Price, so the selected Minter will probably pay more for the Stable Token than the prevailing market price.
+Minters run the risk that holders of stable tokens ask them to deliver collateral in the value of the holder's conversion right strike price times the number of stable tokens exercised by the holder which is below the target price. Right before exercising the conversion right, the stable token will likely be worth less than the strike price, so the selected minter will probably pay more for the stable token than the prevailing market price.
 
 
 ### Risk of Minter Conversion Right for Stable Token Stakers  
 
-Holders of Stable Tokens that choose to stake their Stable Tokens in the monitor conversion pool run the risk that they are chosen for exercise by the Minter conversion right to deliver Stable Tokens against Eligible Collateral in the value of Minter conversion right Strike times the number of Stable Tokens. Right before exercising the conversion right, the Stable Token will likely be worth more than the Strike Price, so the selected Holder will probably receive less for the Stable Token than the prevailing market price.
+Holders of stable tokens that choose to stake them in the monitor conversion pool run the risk that a minter will exercise its conversion right. As a result, holders then have to deliver stable tokens against collateral in the value of the minter's conversion right strike price times the number of the minter's stable tokens. Right before exercising the conversion right, the stable token will likely be worth more than the strike price, so the selected holder will probably receive less for its stable tokens than the prevailing market price.
 
 
 ### Governance Token Staker Risk
 
-Holders of Governance Tokens that choose to stake their Governance Tokens in the Bailout Mechanism run the risk of losing parts or all of their staked Tokens in case the Bail Out Mechanism gets activated.
+Holders of governance tokens that choose to stake their governance tokens in the bailout mechanism run the risk of losing some or all of their staked governance tokens in case the bailout mechanism gets activated.
 
 
 ### Liquidation Risk
 
-Minters need to maintain adequate Collateralization Levels in Vaults, otherwise they run the risk of being (partially) liquidated by a third party and paying out a bonus out of their excess collateral.
+Minters need to maintain adequate collateral levels in vaults, otherwise they run the risk of being partially or fully liquidated by a third party and paying out a bonus out of their excess collateral.
 
 
 ### Underlying Reference Asset Risk
@@ -54,21 +53,21 @@ Depending on their nature, reference assets of a stable token may experience str
 
 ### Tracking Risk
 
-The Stable Token has a soft peg and is not guaranteed to track the Target Price exactly at any time. Even though there are mechanisms in place which aim to facilitate a close tracking, the value may diverge above or below the target price for extended periods of time.
+The stable token has a soft peg and it does not guarantee to track the target price exactly at all times. Even though there are mechanisms in place which aim to facilitate a close tracking, the value may diverge above or below the target price for extended periods of time.
 
 
 ### Smart Contract Risk
 
-Smart contracts used for the platform are inherently complex and may contain unexpected errors. There is a formal deployment process with professional care on security relevant issues, however, there is a risk that certain code errors  remain undiscovered. 
+Smart contracts used for the platform are inherently complex and may contain errors. There is a formal deployment process for the smart contracts in place including a professional review. A risk remains, however, that certain code errors are undiscovered. 
 
 
 ### User Risks
 
-There is a risk of user initiated errors. The Platform cannot reverse transactions.
+There is a risk of user initiated errors. The platform cannot reverse transactions.
 
 
 ### Risk of Malicious Operators
 
-There is the risk of malicious hack attacks on the Smart Contracts of the Platform.
+There is the risk of malicious hack attacks on the platform's smart contracts.
 
-Furthermore, the Platform works with economic incentives to encourage certain behaviour from its users. In theory a malicious operator with access to large funds and no intention of making money could ignore the incentive structure of the Platform and create unintended outcomes.
+Furthermore, the platform works with economic incentives to encourage certain user behaviour. In theory, a malicious operator with access to large funds and no intention of making money could ignore the incentive structure of the platform and create unintended outcomes.
