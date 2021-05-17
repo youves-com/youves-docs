@@ -45,7 +45,7 @@ module.exports = {
               items: [
                 "syntheticAssets/lifecycle/Minting-and-Burning",
                 "syntheticAssets/lifecycle/Storage",
-                "syntheticAssets/lifecycle/Transfer-Purchase-and-Sales",
+                //"syntheticAssets/lifecycle/Transfer-Purchase-and-Sales",
               ],
               collapsed: true,
             },
