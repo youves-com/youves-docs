@@ -6,7 +6,7 @@ The platform collects fees from its users as a result of different events and tr
 interest rate on the oustanding stable tokens is 1.56 percent higher than the interest rate on the holders' stable token balance. This difference is claimed by the platform on a regular basis.
 [//]: # "- When conversion rights are exercised, the platform collects a fee of 1.56% of the transaction volume."
 
-This fee revenue is incorporated in the profit calculation whenever it is recognised by the platform. The minting fee is recognized at the act of minting. The amount of interest difference is recognized whenever the platform updates its interest rate calculation. 
+The fees are incorporated in the profit calculation whenever they are recognised by the platform. The minting fee is recognized at the act of minting. The amount of interest difference is recognized whenever the platform updates its interest rate calculation. 
 
 [//]: # "The platform collects fees from its users upon the minting of a new synthetic asset. In addition, the platform applies a higher interest rate on the outstanding stable tokens of minters than on the balances of holders of stable tokens. The spread between the two is a revenue of the platform. Finally, the platform collects fees on the exercise of conversion rights and on the liquidation of undercollateralized vaults."
 
