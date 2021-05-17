@@ -17,7 +17,7 @@ module.exports = {
           ],
           collapsed: true,
         },
-        "platformOverview/Stability-Mechanism",
+        //"platformOverview/Stability-Mechanism",
       ],
       collapsed: true,
     },
@@ -41,9 +41,19 @@ module.exports = {
             "syntheticAssets/stableTokens/Instances-of-Stable-Tokens",
             {
               type: "category",
-              label: "Additional Features",
+              label: "Lifecycle",
               items: [
-                "syntheticAssets/stableTokens/additionalFeatures/Features-Introduction",
+                "syntheticAssets/lifecycle/Minting-and-Burning",
+                "syntheticAssets/lifecycle/Storage",
+                "syntheticAssets/lifecycle/Transfer-Purchase-and-Sales",
+              ],
+              collapsed: true,
+            },
+            {
+              type: "category",
+              label: "Incentive Features",
+              items: [
+                "syntheticAssets/stableTokens/additionalFeatures/Additional-Features-Introduction",
                 {
                   type: "category",
                   label: "Interest Rates",
@@ -74,16 +84,7 @@ module.exports = {
           ],
           collapsed: true,
         },
-        {
-          type: "category",
-          label: "Lifecycle",
-          items: [
-            "syntheticAssets/lifecycle/Minting-and-Burning",
-            "syntheticAssets/lifecycle/Storage",
-            "syntheticAssets/lifecycle/Transfer-Purchase-and-Sales",
-          ],
-          collapsed: true,
-        },
+        
 
         
       ],

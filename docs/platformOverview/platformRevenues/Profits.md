@@ -1,4 +1,4 @@
 
 
-The platform profits are calculated weekly as the revenues minus the costs.
-Furthermore, the profits per staked governance token are calculated on a weekly basis. 
+In theory profits are the revenues minus the expenses, however, as the expenses are currently negligible and covered by the developer, for now the profits are just the revenues.
+This may change in the future, especially if gas and storage costs rise significantly.

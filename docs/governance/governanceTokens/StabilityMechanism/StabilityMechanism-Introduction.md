@@ -2,4 +2,6 @@
 title: Stability Mechanism Introduction
 ---
 
-Holders of Governance Tokens can choose to stake their Governance Tokens in the Bail Out Fund. Doing this allows those Governance Token Holders to claim a share of the Platform Profits. However, in case one or several Vaults become under-collateralized, such that a third party intervention is no longer profitable, Governance Tokens from the Bail Out Fund Vault will be used to collateralise these Vaults.
+This feature is currently not in use.
+
+[//]: # "Holders of governance tokens can choose to stake their governance tokens in the stability mechanism. Doing this allows those governance token holders to claim a share of the platform profits. However, in case one or several vaults become under-collateralized, such that a third party intervention is no longer profitable, governance tokens from the stability mechanism will be used to collateralise these vaults."

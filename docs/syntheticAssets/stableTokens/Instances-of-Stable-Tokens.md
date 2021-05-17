@@ -1,6 +1,6 @@
 
 
-The user may choose between the following instances of Stable Token templates: \
+The user may choose between the following instances of Stable Token templates: 
 
 
 
@@ -21,12 +21,5 @@ The user may choose between the following instances of Stable Token templates: \
    <td>The price of one uUSD measured in USD aims to be 1.0.
    </td>
   </tr>
-  <tr>
-   <td>..
-   </td>
-   <td>
-   </td>
-   <td>
-   </td>
-  </tr>
+  
 </table>
