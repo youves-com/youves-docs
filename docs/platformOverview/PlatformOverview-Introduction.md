@@ -3,8 +3,8 @@ title: Platform Overview Introduction
 ---
 
 youves is a decentralised, self-governing and non-custodial platform for the creation and management of synthetic assets that are secured by eligible collateral. 
-Users can become minters by posting and locking XTZ collateral in a vault and create synthetic assets, initially just a stable token. 
+Users can become minters by posting and locking XTZ as collateral in a vault and create synthetic assets. The first synthetic asset will be a stable token. 
 
-These stable tokens can be sold or transferred to other parties. For minters this opens the possibility for leverage as they can sell the stable tokens against XTZ, which increases the exposure to the XTZ price. Holders of the stable token can diversify their asset allocation away from highly volatile crypto currencies without having to cross over into the fiat currency world.
+The stable tokens can be sold or transferred to other parties. Minters will have the possibility to leverage their XTZ exposure as they can sell their stable tokens against XTZ which increases their exposure to the XTZ price. Holders of the stable tokens can diversify their volatile crypto currency asset exposure without having to access the fiat currency world.
 
-Synthetic assets holders earn a passive income whilst the newly created synthetic asset represents a transparent and new asset on the blockchain.
+Synthetic asset holders earn a passive income. The newly created synthetic asset represents a transparent and new asset on the blockchain.
