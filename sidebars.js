@@ -35,20 +35,21 @@ module.exports = {
       items: [
         {
           type: "category",
+          label: "Lifecycle",
+          items: [
+            "syntheticAssets/lifecycle/Minting-and-Burning",
+            "syntheticAssets/lifecycle/Storage",
+            //"syntheticAssets/lifecycle/Transfer-Purchase-and-Sales",
+          ],
+          collapsed: true,
+        },
+        {
+          type: "category",
           label: "Stable Tokens",
           items: [
             "syntheticAssets/stableTokens/StableToken-Introduction",
             "syntheticAssets/stableTokens/Instances-of-Stable-Tokens",
-            {
-              type: "category",
-              label: "Lifecycle",
-              items: [
-                "syntheticAssets/lifecycle/Minting-and-Burning",
-                "syntheticAssets/lifecycle/Storage",
-                //"syntheticAssets/lifecycle/Transfer-Purchase-and-Sales",
-              ],
-              collapsed: true,
-            },
+            
             {
               type: "category",
               label: "Incentive Features",
@@ -59,11 +60,11 @@ module.exports = {
                   label: "Interest Rates",
                   items: [
                     "syntheticAssets/stableTokens/incentiveFeatures/interestRates/Interest-Rate-Introduction",
-                    "syntheticAssets/stableTokens/incentiveFeatures/interestRates/Interest-Rate-Response",
                     "syntheticAssets/stableTokens/incentiveFeatures/interestRates/Interest-Rate-Calculation",
-                    "syntheticAssets/stableTokens/incentiveFeatures/interestRates/Interest-Rate-applied-to-Stable-Token-Balances",
-                    "syntheticAssets/stableTokens/incentiveFeatures/interestRates/Interest-Rate-applied-to-the-Outstanding-Amounts",
-                    "syntheticAssets/stableTokens/incentiveFeatures/interestRates/Interest-Rate-Spread",
+                    "syntheticAssets/stableTokens/incentiveFeatures/interestRates/Interest-Rate-Response",
+                    "syntheticAssets/stableTokens/incentiveFeatures/interestRates/Interest-Rate-Applied",
+                    //"syntheticAssets/stableTokens/incentiveFeatures/interestRates/Interest-Rate-applied-to-the-Outstanding-Amounts",
+                    //"syntheticAssets/stableTokens/incentiveFeatures/interestRates/Interest-Rate-Spread",
                   ],
                   collapsed: true,
                 },
