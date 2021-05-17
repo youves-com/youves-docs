@@ -4,7 +4,7 @@ title: Applied Interest Rates
 
 ## Asset Interest Rates
 
-Asset interest rate is applied to the balances of stable tokens. The asset interest rate is the result of the calculation explained in [Interest Rate Response](./Interest-Rate-Response). 
+Asset interest rate is applied to the balances of stable tokens. The asset interest rate is the result of the calculation explained in [interest rate response](./Interest-Rate-Response). 
 In order to earn the interest rates on their stable token balances, holders have to stake some or all of their stable tokens in the [minter conversion pool](../userConversionRights/Minter-Conversion-Pool).  
 The application of the rate is done in two steps: At first it is applied to the entirety of balances of stable tokens on the platform. Each time the interest amount on the assets is calculated, it is made available to be claimed by holders who have staked stable tokens in the minter conversion pool. 
 
