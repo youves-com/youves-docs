@@ -6,4 +6,4 @@ The stable token templates on youves have different incentive mechanisms to stre
 
 Furthermore, there is an incentive feature called step in in the [collateral management](collateralManagement/Collateral-Management-Details) which is designed to keep adequate [collateralization ratios](collateralManagement/Collateral-Management-Details) in vaults. 
 
-Finally, the [staking pool of the stability mechanism](/governance/Stability-Mechanism) acts as a last line of defense in case that through unforeseen circumstances, the collateral management features cannot keep up with events.  
+Finally, the [staking pool of the stability mechanism](/governance/Staking-Stability-Mechanism) acts as a last line of defense in case that through unforeseen circumstances, the collateral management features cannot keep up with events.  

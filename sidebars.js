@@ -118,8 +118,8 @@ module.exports = {
       type: "category",
       label: "Governance",
       items: [
-        "governance/GovernanceToken-Introduction",
-        "governance/Stability-Mechanism",
+        "governance/Governance-Token",
+        "governance/Staking-Stability-Mechanism",
         "governance/Voting-Rights",
           
         
