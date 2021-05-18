@@ -1,6 +1,8 @@
 
 
 
+[//]: # (some of the table rows have id tags which are used in links. Do not replace with markdown table.)
+
 <table>
   <tr>
    <td><strong>Term</strong>

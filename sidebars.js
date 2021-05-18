@@ -72,7 +72,7 @@ module.exports = {
                   type: "category",
                   label: "User Conversion Rights",
                   items: [
-                    "syntheticAssets/stableTokens/incentiveFeatures/userConversionRights/UserConversion-Introduction",
+                    "syntheticAssets/stableTokens/incentiveFeatures/userConversionRights/User-Conversion-Introduction",
                     "syntheticAssets/stableTokens/incentiveFeatures/userConversionRights/Minter-Conversion-Right",
                     "syntheticAssets/stableTokens/incentiveFeatures/userConversionRights/Holder-Conversion-Right",
                     "syntheticAssets/stableTokens/incentiveFeatures/userConversionRights/User-Conversion-Terms",
@@ -118,27 +118,11 @@ module.exports = {
       type: "category",
       label: "Governance",
       items: [
+        "governance/GovernanceToken-Introduction",
+        "governance/Stability-Mechanism",
+        "governance/Voting-Rights",
+          
         
-        {
-          type: "category",
-          label: "Governance Tokens",
-          items: [
-            "governance/governanceTokens/GovernanceToken-Introduction",
-            "governance/governanceTokens/Governance-Token-Claims",
-            "governance/governanceTokens/Voting-Rights",
-            {
-              type: "category",
-              label: "Stability Mechanism",
-              items: [
-                "governance/governanceTokens/StabilityMechanism/StabilityMechanism-Introduction",
-                "governance/governanceTokens/StabilityMechanism/Stability-Mechanism",
-                "governance/governanceTokens/StabilityMechanism/Profit-Share",
-              ],
-              collapsed: true,
-            },
-          ],
-          collapsed: true,
-        },
       ],
       collapsed: true,
     },

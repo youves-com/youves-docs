@@ -8,7 +8,7 @@ There are different ways to have synthetic assets backed by collateral.
 
 ### Using Off-chain Assets
 
-A simple way of creating stable synthetic assets is to use off-chain assets held by trusted third parties, for example USD held in a bank account. Tether is probably the most well known example of this set up.
+A simple way of creating synthetic assets which tracks a certain physical-world asset is to use the specific asset off-chain and hold it in custody of a trusted third party, for example USD held in a bank account. Tether is probably the most well known example of this set up.
 
 ### Using Stable Tokens
 

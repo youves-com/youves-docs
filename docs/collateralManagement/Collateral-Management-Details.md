@@ -5,17 +5,16 @@ title: Collateral Management Details
 ## Terms {#terms}
 
 |Term|Description|
----|---
-|Available Collateral
-|The net sum of all collateral in a vault. This includes postings and withdrawals by the minter, baking rewards, changes resulting from [step ins](./Collateral-Management-Types#stepin), changes resulting form [minter conversion rights](/syntheticAssets/stableTokens/incentiveFeatures/userConversionRights/Minter-Conversion-Right) and [holder conversion rights](/syntheticAssets/stableTokens/incentiveFeatures/userConversionRights/Holder-Conversion-Right).|
-|Outstanding Stable Tokens
-|The net sum of all stable tokens which have to be burned by the minter to terminate the vault. This includes [minting and burning](/syntheticAssets/lifecycle/Minting-and-Burning), [liability interest rates](/syntheticAssets/stableTokens/incentiveFeatures/interestRates/Interest-Rate-Applied), changes resulting from [step ins](./Collateral-Management-Types#stepin), changes resulting form [minter conversion rights](/syntheticAssets/stableTokens/incentiveFeatures/userConversionRights/Minter-Conversion-Right) and [holder conversion rights](/syntheticAssets/stableTokens/incentiveFeatures/userConversionRights/Holder-Conversion-Right).  |
-|Collateral Ratio
-|The USD value of available collateral divided by the USD value of outstanding stable tokens.|
-|Target Collateral Ratio
-|Collateral ratio which is enforced by the platform at the time of minting.|
-|Emergency Collateral Ratio
-|If the collateral ratio in a vault is observed at or below the emergency collateral ratio, the vault becomes available for a step in. This remains true until the collateral ratio is observed at or above the target collateral ratio.|
+|:---|:---|
+|Available Collateral|The net sum of all collateral in a vault. This includes postings and withdrawals by the minter, baking rewards, changes resulting from [step ins](./Collateral-Management-Types#stepin), changes resulting form [minter conversion rights](/syntheticAssets/stableTokens/incentiveFeatures/userConversionRights/Minter-Conversion-Right) and [holder conversion rights](/syntheticAssets/stableTokens/incentiveFeatures/userConversionRights/Holder-Conversion-Right).|
+|Outstanding Stable Tokens|The net sum of all stable tokens which have to be burned by the minter to terminate the vault. This includes [minting and burning](/syntheticAssets/lifecycle/Minting-and-Burning), [liability interest rates](/syntheticAssets/stableTokens/incentiveFeatures/interestRates/Interest-Rate-Applied), changes resulting from [step ins](./Collateral-Management-Types#stepin), changes resulting form [minter conversion rights](/syntheticAssets/stableTokens/incentiveFeatures/userConversionRights/Minter-Conversion-Right) and [holder conversion rights](/syntheticAssets/stableTokens/incentiveFeatures/userConversionRights/Holder-Conversion-Right).  |
+|Collateral Ratio|The USD value of available collateral divided by the USD value of outstanding stable tokens.|
+|Target Collateral Ratio|Collateral ratio which is enforced by the platform at the time of minting.|
+|Emergency Collateral Ratio|If the collateral ratio in a vault is observed at or below the emergency collateral ratio, the vault becomes available for a step in. This remains true until the collateral ratio is observed at or above the target collateral ratio.|
+|Step In|Once the collateralization ratio drops below the emergency collateral ratio, the vault becomes available for step in by third parties. They can post and burn a certain amount of stable tokens in order to 1) get the vault back to target collateral ratio and 2) collect a step in bonus out of the excess collateral of the vault. In total a party providing a step in on a vault will collect collateral with a value of `(1 + step in bonus) * posted stable tokens`.   
+|Step In Bonus| 12.50% |
+
+The step in is a crucial aspect of the [incentive features](/syntheticAssets/stableTokens/incentiveFeatures/Incentive-Features-Introduction) of the platform to ensure adequate collateral backing. |
 
 ## Eligible Collateral {#eligibleCollateral}
 
@@ -23,7 +22,7 @@ The user may choose between the following eligible collateral types:
 
 
 |#|Ticker|Description|Target Collateral Ratio|Emergency Collateral Ratio|
----|---|---|---|---
+|:---|:---|:---|:---|:---|
 |1|XTZ or tez|The native currency of the Tezos Blockchain.|300%|200%|
 
 
@@ -36,7 +35,7 @@ The user may choose between the following eligible collateral types:
 The user may bake the following eligible collateral:
 
 |#|Ticker|Description|
----|---|---
+|:---|:---|:---|
 |1|XTZ or tez|The native currency of the Tezos Blockchain.|
 
 
