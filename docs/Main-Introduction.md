@@ -1,7 +1,8 @@
 ---
 title: Documentation Introduction
-slug: /
 ---
+
+[//]: # (slug: /)
 
 
 

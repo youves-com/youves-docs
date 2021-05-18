@@ -1,6 +1,7 @@
 ---
 title: Collateral Management Details
 ---
+import useBaseUrl from "@docusaurus/useBaseUrl"
 
 ## Terms {#terms}
 
@@ -15,6 +16,10 @@ title: Collateral Management Details
 |Step In Bonus| 12.50% |
 
 The step in is a crucial aspect of the [incentive features](/syntheticAssets/stableTokens/incentiveFeatures/Incentive-Features-Introduction) of the platform to ensure adequate collateral backing. |
+
+## Collateral Management Example
+
+<img src="/img/collateral_ratios.png" alt="Collateral Ratios"/>
 
 ## Eligible Collateral {#eligibleCollateral}
 

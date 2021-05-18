@@ -18,3 +18,24 @@ On a weekly basis the interest rate response is added to the previously applied 
 
 The benefit of this two step approach is, that an equilibrium interest rate can be found by the algorithm without the developers knowing in advance what it is.
 
+## Translation Interest Rates 
+
+Using compounding.
+
+|per annum (52 weeks)|per second|
+|:---|:---|
+|15.00%|4.44E-09|
+|14.00%|4.17E-09|
+|13.00%|3.89E-09|
+|12.00%|3.60E-09|
+|11.00%|3.32E-09|
+|10.00%|3.03E-09|
+|9.00%|2.74E-09|
+|8.00%|2.45E-09|
+|7.00%|2.15E-09|
+|6.00%|1.85E-09|
+|5.00%|1.55E-09|
+|4.00%|1.25E-09|
+|3.00%|9.40E-10|
+|2.00%|6.30E-10|
+|1.00%|3.16E-10|

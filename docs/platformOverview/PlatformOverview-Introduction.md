@@ -1,5 +1,6 @@
 ---
 title: Platform Introduction
+slug: /
 ---
 
 youves is a decentralised, self-governing and non-custodial platform for the creation and management of synthetic assets that are secured by eligible collateral. 

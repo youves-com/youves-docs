@@ -1,6 +1,6 @@
 module.exports = {
   docs: [
-    "Main-Introduction",
+    //"Main-Introduction",
     {
       type: "category",
       label: "Platform Overview",
@@ -49,7 +49,6 @@ module.exports = {
           items: [
             "syntheticAssets/stableTokens/StableToken-Introduction",
             "syntheticAssets/stableTokens/Instances-of-Stable-Tokens",
-            
             {
               type: "category",
               label: "Incentive Features",
