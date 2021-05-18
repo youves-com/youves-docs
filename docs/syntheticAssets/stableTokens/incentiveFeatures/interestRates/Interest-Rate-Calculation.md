@@ -6,13 +6,13 @@ The calculation of interest rates is done in one second time steps. As computati
 ## Formulas
 
 ### 1-Period Case
-The 1 period case is trivial:
+In the 1 period case there is no distinction between the simple and the compounding interest rate calculation:
 
     Asset[t1] = Asset[t0] * (1 + Interest_Rate)
 
 ### n-Period Case
 
-For the n-period case, there are two ways of doing the calculation. In any case, this only works if the interest rate does not change. Otherwise two or more different  shorter period calculations have to be made.
+For the n-period case, there are two ways of doing the calculation. In any case, this only works if the interest rate does not change during the n periods. Otherwise two or more shorter period calculations, each with a constant interest rates, have to be made.
 
 #### n-Period Simple Interest Rate Calculation
 The simple interest rate calculation has the advantage that it is less computationally demanding, especially over a larger number of periods and hence saves on gas and storage fees. However, it is also a little bit less correct as it ignores compounding effects.

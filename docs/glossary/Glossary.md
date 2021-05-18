@@ -56,7 +56,7 @@
    <td>Decentralised Exchange that runs on a blockchain protocol
    </td>
   </tr>
-  <tr>
+  <tr id="fungible">
    <td>fungible
    </td>
    <td>Something of such a nature that one part or quantity may be replaced by another equal part or quantity
