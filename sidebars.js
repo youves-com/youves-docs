@@ -96,8 +96,8 @@ module.exports = {
       type: "category",
       label: "Collateral Management",
       items: [
-        "collateralManagement/CollateralManagement-Introduction",
-        "collateralManagement/CollateralManagement-Terms",
+        "collateralManagement/Collateral-Management-Introduction",
+        "collateralManagement/Collateral-Management-Details",
         "collateralManagement/Collateral-Management-Types",
       ],
       collapsed: true,

@@ -18,7 +18,7 @@ The goal is to use the [stable tokens](/syntheticAssets/stableTokens/Instances-o
 
 ## Dynamically Managed 
 
-Stable tokens use a dynamically managed over-collateralization with eligible collateral to back the target value. Minters are required to maintain the collateralization ratio above the [emergency collateral ratio](./CollateralManagement-Terms). They can do this by either posting more [eligible collateral](./CollateralManagement-Terms) to the vault or by [burning](/syntheticAssets/lifecycle/Minting-and-Burning) some or all of the stable tokens. 
+Stable tokens use a dynamically managed over-collateralization with eligible collateral to back the target value. Minters are required to maintain the collateralization ratio above the [emergency collateral ratio](./Collateral-Management-Details#Terms). They can do this by either posting more [eligible collateral](./Collateral-Management-Details#Terms) to the vault or by [burning](/syntheticAssets/lifecycle/Minting-and-Burning) some or all of the stable tokens. 
 
 An advantage of this kind of setup is the ability to use any kind of collateral on the blockchain, so that there is no need to stable tokens as collateral or to have centralised off-chain assets held by trusted third parties. The disadvantage is that the dynamic collateral manegement is more complex than just storing, say USD, in a bank account.
 
@@ -27,6 +27,6 @@ This is the setup chosen for the [stable tokens](/syntheticAssets/stableTokens/I
 
 ### Step In {#stepin}
 
-Once the collateralization ratio drops below the [emergency collateral ratio](./CollateralManagement-Terms), the vault becomes available for step in by third parties. They can post and burn a certain amount of stable tokens in order to 1) get the vault back to target collateral ratio and 2) collect a bonus out of the excess collateral of the vault. 
+Once the collateralization ratio drops below the [emergency collateral ratio](./Collateral-Management-Details#Terms), the vault becomes available for step in by third parties. They can post and burn a certain amount of stable tokens in order to 1) get the vault back to target collateral ratio and 2) collect a bonus out of the excess collateral of the vault. 
 
 The step in is a crucial aspect of the [incentive features](/syntheticAssets/stableTokens/incentiveFeatures/Incentive-Features-Introduction) of the platform to ensure adequate collateral backing. 
