@@ -65,7 +65,7 @@
   <tr>
    <td>gap risk, gap events
    </td>
-   <td>A large, adverse market movement which happens too quick for people and/or algorithms to react
+   <td>A large, adverse market movement which happens too quickly for people and/or algorithms to react
    </td>
   </tr>
   <tr>
