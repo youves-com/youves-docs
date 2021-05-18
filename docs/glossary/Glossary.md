@@ -11,17 +11,12 @@
    </td>
   </tr>
   <tr>
-   <td>Bail Out Fund
+   <td>Stability Mechanism Staking Pool
    </td>
-   <td>Fund that accumulates in a smart contract for the purpose to reinstate undercollateralised vaults
-   </td>
-  </tr>
-  <tr>
-   <td>Bail Out Mechanism
-   </td>
-   <td>Mechanism where YOU token are sold against eligible collateral to reinstate undercollateralised vaults
+   <td>Pool of governance tokens which cna be used for the purpose to reinstate undercollateralised vaults
    </td>
   </tr>
+ 
   <tr>
    <td>Baker, baking
    </td>
@@ -37,7 +32,7 @@
   <tr>
    <td>claim
    </td>
-   <td>Activity reuqired to request tokens from a smart contract
+   <td>Activity required to request tokens from a smart contract
    </td>
   </tr>
   <tr>
