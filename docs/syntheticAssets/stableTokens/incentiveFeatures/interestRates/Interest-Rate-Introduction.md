@@ -2,4 +2,4 @@
 title: Interest-Rates Introduction 
 ---
 
-The interest rate feature aims to fine tune the supply and demand so that the price of the stable tokens closely matches the target price. There is an interest rate applied to the balances of the holders of stable tokens and a higher interest rate is applied to the balances of outstanding stable tokens of vaults.
+Youves' interest rate feature aims to fine tune the supply and demand of the synthetic assets so that the price of e.g. a stable token closely matches its reference price. An interest rate applies to the holders of stable tokens and a higher interest rate applies to the balance of outstanding stable tokens in vaults.
