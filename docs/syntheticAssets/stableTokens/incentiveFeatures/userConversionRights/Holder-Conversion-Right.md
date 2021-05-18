@@ -1,7 +1,7 @@
 
 
-Prices of the Stable Tokens way lower than the target price are a problem for Holders.In order to protect Holders from low market prices of the Stable Tokens, there is the possibility for Holders to announce their intention to sell an amount of Stable Tokens up to the held amount in their vault at a fixed price below the target price (the holder conversion right strike price). There is a 24h waiting period during which a Minter can volunteer and buy the amount of Stable Tokens from the Holder exercising the conversion right at a fixed price slightly above the Strike Price (but still below the Target Price).
+Prices of the stable tokens way lower than the target price undermine the trust of the stable token and reduce the purchase power of holders. In order to protect them from low market prices of the stable tokens, there is the possibility for holders to announce their intention to sell an amount of stable tokens up to the held amount in their vault at the [holder conversion price](./User-Conversion-Terms). There is an [announcement period](./User-Conversion-Terms) during which any minter can [volunteer](./User-Conversion-Terms) and buy the amount of stable tokens from the holder exercising the conversion right at the holder conversion price.
 
-If there is no volunteer, then the Holder can sell the amount of stable tokens to a Minter of their choice at the strike price.
+If there is no volunteer, then the holder can sell the amount of stable tokens to a minter selected by the platform at the strike price.
 
-Besides the protection from low prices, the Holder conversion right also serves as a means to make the collateral backing of the Stable Token tangible for a Holder.
+Besides the protection from low prices, the holder conversion right also serves as a means to make the collateral backing of the stable token tangible for a holder.

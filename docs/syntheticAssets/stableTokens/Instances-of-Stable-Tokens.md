@@ -1,7 +1,6 @@
 
 
-[//]: # "The user may choose between the following instances of Stable Token templates: "
-Currently there is just the uUSD which has a soft peg to the USD. 
+The following instances of stable tokens are available. 
 
 <table>
   <tr>

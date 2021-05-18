@@ -75,9 +75,9 @@
    </td>
   </tr>
   <tr>
-   <td>mint, Minter
+   <td id="mint">mint, Minter
    </td>
-   <td>A person opening a vault and minting synthetic assets
+   <td>The act of creating synthetic assets, a person opening a vault and minting synthetic assets
    </td>
   </tr>
   <tr>
@@ -92,7 +92,7 @@
    <td>Third party or decentralized data feed services that provide external data / off-chain data it onto the blockchain.
    </td>
   </tr>
-  <tr>
+  <tr id="perpetual">
    <td>perpetual
    </td>
    <td>never ending, without a defined maturity date
@@ -105,9 +105,21 @@
    </td>
   </tr>
   <tr>
-   <td>Reference asset
+   <td>Reference Asset
    </td>
    <td>For stable tokens the asset which is the target of the soft peg.
+   </td>
+  </tr>
+  <tr id="short">
+   <td>Short, Short Position
+   </td>
+   <td>A short, or a short position, is created when a person sells an asset first with the intention of repurchasing it at a later time. It is also occurring whenever a person has an obligation to deliver a certain quantitiy of asset that the person does not currently hold at a time in the future, say a delivery of 100 barrels of oil in three months time. In the financial world this is often done explicitly with the expectation of future lower prices, so that the person can <i>sell high and buy low</i>. 
+   </td>
+  </tr>
+  <tr id="shortsqueeze">
+   <td>Short Squeeze
+   </td>
+   <td>A short squeeze occurs when an asset jumps sharply higher, forcing people with short positions to buy it at a loss in order to prevent even greater losses. Their necessity to buy only adds to the upward pressure on the asset's price.
    </td>
   </tr>
   <tr>

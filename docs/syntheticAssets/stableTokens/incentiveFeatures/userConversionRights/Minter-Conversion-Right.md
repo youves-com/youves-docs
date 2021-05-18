@@ -1,2 +1,9 @@
 
-Prices of the Stable Tokens which are much higher than the Target Price are a problem for Minters that want to close out their vault for any reason. To protect Minters from high buyback prices of the Stable Tokens, there is the possibility for Minters to buy back an amount of Stable Tokens out of the Minter Conversion Pool up to the outstanding amount in their vault at a fixed price above the target price (the minter conversion right strike price). 
+
+## Minter Conversion Pool
+
+Holders of the stable tokens have the possibility to put their stable tokens into the minter conversion pool. Only these posted tokens will be available for exercise of the minter conversion right. The posted tokens will also be eligible for collecting the [interest rate](../interestRates/Interest-Rate-Applied) on the balances of the holders. 
+
+## Minter Conversion Right
+
+Prices of the stable tokens which are much higher than the target price are a problem for minters. In effect minters are [short](/glossary/Glossary#short) the stable tokens and are vulnerable to [short squeezes](/glossary/Glossary#shortsqueeze). Also if they want to close out their vaults during high prices for any reason they take a financial hit. To protect minters from execessively high prices of the stable tokens, there is the possibility for minters to buy back an amount of stable tokens out of the minter conversion pool. They can buy back up to the outstanding stable token amount in their vault at the [minter conversion price](./User-Conversion-Terms). The advantage of this setup with the minter conversion pool is that it allows for a conversion right, while at the same time ensuring that stable tokens which are used for other purposes are not subject to a sudden potential conversion by a minter.

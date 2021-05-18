@@ -6,7 +6,7 @@ The calculation of interest rates is done in one second time steps. As computati
 ## Formulas
 
 ### 1-Period Case
-In the 1 period case there is no distinction between the simple and the compounding interest rate calculation:
+In the 1 period case there is no distinction between the simple and the compounding interest rate calculation.
 
     Asset[t1] = Asset[t0] * (1 + Interest_Rate)
 
@@ -15,7 +15,7 @@ In the 1 period case there is no distinction between the simple and the compound
 For the n-period case, there are two ways of doing the calculation. In any case, this only works if the interest rate does not change during the n periods. Otherwise two or more shorter period calculations, each with a constant interest rates, have to be made.
 
 #### n-Period Simple Interest Rate Calculation
-The simple interest rate calculation has the advantage that it is less computationally demanding, especially over a larger number of periods and hence saves on gas and storage fees. However, it is also a little bit less correct as it ignores compounding effects.
+The simple interest rate calculation has the advantage that it is less computationally demanding, especially over a larger number of periods and hence saves on gas and storage fees. Unfortunately this shortcut ignores compounding effects. However, whenever the calculation is performed and a new result is calculated (`Asset[t_n]`below) and used as a basis for further calculations, there is implicit compounding. The platform ensures that such a calculation step is done at least once a week and so the difference to a pure compounding method will remain small.
 
     Asset[t_n] = Asset[t_0] * (1 + n * Interest_Rate)
 

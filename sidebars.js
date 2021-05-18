@@ -73,9 +73,9 @@ module.exports = {
                   label: "User Conversion Rights",
                   items: [
                     "syntheticAssets/stableTokens/incentiveFeatures/userConversionRights/UserConversion-Introduction",
-                    "syntheticAssets/stableTokens/incentiveFeatures/userConversionRights/Minter-Conversion-Pool",
                     "syntheticAssets/stableTokens/incentiveFeatures/userConversionRights/Minter-Conversion-Right",
                     "syntheticAssets/stableTokens/incentiveFeatures/userConversionRights/Holder-Conversion-Right",
+                    "syntheticAssets/stableTokens/incentiveFeatures/userConversionRights/User-Conversion-Terms",
                   ],
                   collapsed: true,
                 },
