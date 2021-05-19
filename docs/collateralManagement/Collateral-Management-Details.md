@@ -8,6 +8,7 @@ import useBaseUrl from "@docusaurus/useBaseUrl"
 |Term|Description|
 |:---|:---|
 |Available Collateral|The net sum of all collateral in a vault. This includes postings and withdrawals by the minter, baking rewards, changes resulting from [step ins](./Collateral-Management-Types#stepin), changes resulting form [minter conversion rights](/syntheticAssets/stableTokens/incentiveFeatures/userConversionRights/Minter-Conversion-Right) and [holder conversion rights](/syntheticAssets/stableTokens/incentiveFeatures/userConversionRights/Holder-Conversion-Right).|
+|Collateral Value|The current USD value of the available collateral.|
 |Outstanding Stable Tokens|The net sum of all stable tokens which have to be burned by the minter to terminate the vault. This includes [minting and burning](/syntheticAssets/lifecycle/Minting-and-Burning), [liability interest rates](/syntheticAssets/stableTokens/incentiveFeatures/interestRates/Interest-Rate-Applied), changes resulting from [step ins](./Collateral-Management-Types#stepin), changes resulting form [minter conversion rights](/syntheticAssets/stableTokens/incentiveFeatures/userConversionRights/Minter-Conversion-Right) and [holder conversion rights](/syntheticAssets/stableTokens/incentiveFeatures/userConversionRights/Holder-Conversion-Right).  |
 |Collateral Ratio|The USD value of available collateral divided by the USD value of outstanding stable tokens.|
 |Collateral FX, Collateral Exchange Rate| The value of one unit of collateral measured in reference currency|

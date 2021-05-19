@@ -6,6 +6,7 @@ module.exports = {
       label: "Platform Overview",
       items: [
         "platformOverview/PlatformOverview-Introduction",
+        "platformOverview/PlatformOverview-Details",
         {
           type: "category",
           label: "Platform Revenues",
