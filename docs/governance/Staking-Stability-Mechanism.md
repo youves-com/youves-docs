@@ -4,7 +4,7 @@ title: Staking and Stability Mechanism
 
 ## Governance Token Staking
 
-Holders of governance tokens can choose to stake their governance tokens in the staking pool of the stability mechanism. Doing this allows those governance token holders to claim a share of the platform profits in proportion to their share of the staking pool. Each second the platform [profit](/platformOverview/platformRevenues/Profit-Claims) is allocated to the holders of staked governance tokens.
+Holders of governance tokens can choose to stake their governance tokens in the staking pool of the stability mechanism. Doing this allows those governance token holders to claim a share of the platform profits in proportion to their share of the staking pool. Each second the platform [profit](/platformOverview/PlatformOverview-Revenues) is allocated to the holders of staked governance tokens.
 
 
 
