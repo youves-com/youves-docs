@@ -8,7 +8,7 @@ module.exports = {
   organizationName: "youves-com",
   onBrokenLinks: "throw",
   onBrokenMarkdownLinks: "warn",
-  favicon: "img/favicon.svg",
+  favicon: "img/favicon.ico",
   projectName: "youves-docs",
   themeConfig: {
     navbar: {
