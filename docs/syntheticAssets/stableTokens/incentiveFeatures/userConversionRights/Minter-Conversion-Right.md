@@ -1,4 +1,6 @@
-
+---
+title: Minter Conversion Right
+---
 
 ## Minter Conversion Pool
 

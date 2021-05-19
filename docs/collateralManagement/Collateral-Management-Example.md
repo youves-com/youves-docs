@@ -16,7 +16,7 @@ In short the following rules apply:
     - If the collateral ratio was last observed to be at or above the target collateral ratio, then the vault is in adequately collateralized and not open for step ins.
     - If the collateral ratio was last observed to be at or below the emergency collateral ratio, then the vault is in NOT adequately collateralized and it is open for step ins.
 
-A vault starts with minting the maximum amount of stable tokens, 
+A vault starts with minting the maximum amount of stable tokens, the collateral FX moves slightly up afterwards. 
 
 <img alt="test" src="/img/collateralStory_1.png"/>
 

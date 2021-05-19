@@ -1,5 +1,5 @@
 ---
-title: User-Conversion-Rights Introduction
+title: User Conversion Rights Introduction
 ---
 
 The user conversion rights aim to prevent the stable token from moving too far from its target price. 

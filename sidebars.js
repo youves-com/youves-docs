@@ -98,6 +98,7 @@ module.exports = {
         "collateralManagement/Collateral-Management-Introduction",
         "collateralManagement/Collateral-Management-Details",
         "collateralManagement/Collateral-Management-Types",
+        "collateralManagement/Collateral-Management-Example",
       ],
       collapsed: true,
     },
