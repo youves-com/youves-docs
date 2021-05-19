@@ -1,0 +1,41 @@
+---
+title: Collateral Management Example
+---
+
+This section aims to illustrate the path dependent nature of the states of vaults. As smart contracts do not automatically run computation without off-chain input, the level of the collateral ratio needs to be actively calculated and observed through an action of a user, in order to influence the state of a vault. So if a certain level is not observed, for the vault it did not happen.
+
+The [collateral ratio](./Collateral-Management-Details) in a vault is influenced by a number of factors: Posting and withdrawing collateral by the minter, baking reqards, changes in the collateral FX
+
+Minters need to closely monitor the [collateral ratio](./Collateral-Management-Details) in order retain adequate levels and avoid a [step in](./Collateral-Management-Details) by a third party. 
+
+In short the following rules apply:
+
+1. If the collateral ratio in a vault is observed by a user at or above the [target collateral ratio](./Collateral-Management-Details), then the vault is in adequately collateralized and not open for step ins.
+2. If the collateral ratio in a vault is observed by a user at or below the [emergency collateral ratio](./Collateral-Management-Details), then the vault is in NOT adequately collateralized and it is open for step ins.
+3. If the collateral ratio in a vault is observed by a user below the target collateral ratio and above the emergency collateral ratio, then the state of the vault depends on which of the two collateral ratios was last observed to be touched or breached. 
+    - If the collateral ratio was last observed to be at or above the target collateral ratio, then the vault is in adequately collateralized and not open for step ins.
+    - If the collateral ratio was last observed to be at or below the emergency collateral ratio, then the vault is in NOT adequately collateralized and it is open for step ins.
+
+A vault starts with minting the maximum amount of stable tokens, 
+
+<img alt="test" src="/img/collateralStory_1.png"/>
+
+
+
+<img alt="test" src="/img/collateralStory_2.png"/>
+
+
+
+<img alt="test" src="/img/collateralStory_3.png"/>
+
+
+
+<img alt="test" src="/img/collateralStory_4.png"/>
+
+
+
+<img alt="test" src="/img/collateralStory_5.png"/>
+
+
+
+<img alt="test" src="/img/collateralStory_6.png"/>
