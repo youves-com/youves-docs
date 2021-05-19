@@ -7,17 +7,8 @@ module.exports = {
       items: [
         "platformOverview/PlatformOverview-Introduction",
         "platformOverview/PlatformOverview-Details",
-        {
-          type: "category",
-          label: "Platform Revenues",
-          items: [
-            "platformOverview/platformRevenues/Income",
-            "platformOverview/platformRevenues/Costs",
-            "platformOverview/platformRevenues/Profits",
-            "platformOverview/platformRevenues/Profit-Claims",
-          ],
-          collapsed: true,
-        },
+        "platformOverview/PlatformOverview-Revenues"
+        
         //"platformOverview/Stability-Mechanism",
       ],
       collapsed: true,
