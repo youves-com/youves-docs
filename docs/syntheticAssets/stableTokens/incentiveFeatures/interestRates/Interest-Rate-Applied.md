@@ -4,11 +4,11 @@ title: Applied Interest Rates
 
 ## Asset Interest Rates
 
-Asset interest rate is applied to the balances of stable tokens. The asset interest rate is the result of the calculation explained in [interest rate response](./Interest-Rate-Response). 
-In order to earn the interest rates on their stable token balances, holders have to stake some or all of their stable tokens in the [minter conversion pool](../userConversionRights/Minter-Conversion-Right).  
-The application of the rate is done in two steps: At first it is applied to the entirety of balances of stable tokens on the platform. Each time the interest amount on the assets is calculated, it is made available to be claimed by holders who have staked stable tokens in the minter conversion pool. 
+An asset interest rate is applied to the balance of stable tokens. The asset interest rate is the result of the calculation explained in [interest rate response](./Interest-Rate-Response). 
+In order to earn the interest rate on their stable token balances, holders have to stake stable tokens in the [minter conversion pool](../userConversionRights/Minter-Conversion-Right).  
+The application of the rate is done in two steps: At first it is applied to all stable tokens on the platform. Each time the interest amount is calculated, it is made available to holders who have staked stable tokens in the minter conversion pool to which the rate will apply. 
 
-As an example, if the total amount of stable token balances was 100,000 and the total interest rate over the period of a week was 0.10%, then the interest amount would be 100. These 100 would be made available to claim by holders with stable tokens in the minter conversion pool. The fewer stable tokens are staked, the higher the per token interest income. 
+Example: If the total amount of stable token balances is 100,000 and the total interest rate over the period of a week is 0.10%, then the resulting interest amount is 100. These 100 can be claimed by holders with stable tokens in the minter conversion pool. The fewer stable tokens are staked, the higher the interest income per token. 
 
 ## Liability Interest Rates
 
@@ -16,4 +16,4 @@ The liability interest rate is applied to outstanding stable tokens in vaults. I
 
 ## Platform Interest Income
 
-The difference in interest rates which is applied to assets and liabilities comproises the interest rate income of the platform. 
+The difference in interest rates which is applied to assets and liabilities comprises the interest rate income of the platform. 
