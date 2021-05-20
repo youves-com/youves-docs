@@ -112,7 +112,7 @@ module.exports = {
       items: [
         "governance/Governance-Token",
         "governance/Staking-Stability-Mechanism",
-        "governance/Voting-Rights",
+        "governance/Governance-Mechanism",
           
         
       ],

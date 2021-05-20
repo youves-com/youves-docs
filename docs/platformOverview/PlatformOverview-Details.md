@@ -20,5 +20,7 @@ title: Platform Details
 | Maximum Mintable uUSD | The total amount uUSD which, given the current [available collateral](/collateralManagement/Collateral-Management-Details), would result in a [collateral ratio](/collateralManagement/Collateral-Management-Details) equal to the [target collateral ratio](/collateralManagement/Collateral-Management-Details) at the current [collateral FX](/collateralManagement/Collateral-Management-Details) rate. |
 | Minted uUSD | The [outstanding stable tokens](/collateralManagement/Collateral-Management-Details). |
 |Mintable uUSD | The additional amount uUSD t which, given the current [available collateral](/collateralManagement/Collateral-Management-Details), would result in a [collateral ratio](/collateralManagement/Collateral-Management-Details) equal to the [target collateral ratio](/collateralManagement/Collateral-Management-Details) at the current [collateral FX](/collateralManagement/Collateral-Management-Details) rate. |
+|Accumulated YOU Tokens|You tokens available for [claim](/governance/Governance-Token) by user.|
+
 
 

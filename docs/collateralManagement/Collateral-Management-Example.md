@@ -16,31 +16,33 @@ In short the following rules apply:
     - If the collateral ratio was last observed to be at or above the target collateral ratio, then the vault is in adequately collateralized and not open for step ins.
     - If the collateral ratio was last observed to be at or below the emergency collateral ratio, then the vault is in NOT adequately collateralized and it is open for step ins.
 
+<img alt="flow chart" src="/img/flowchart_collateral.png"/>
+
 ### Collateral Ratio Example
 
 For this example it is assumed, that all moves in collateral ratio are caused by moves in collateral FX. 
 
 A vault starts with minting the maximum amount of stable tokens, the collateral FX is pbserved to move slightly up afterwards. 
 
-<img alt="test" src="/img/collateralStory_1.png"/>
+<img alt="collateral story 1" src="/img/collateralStory_1.png"/>
 
 The collateral FX moves then such that the collateral ratio is observed to breach the target collateral ratio at (1) and drops between the target- and the emergency collateral level. The vault is not open to step ins. 
 
-<img alt="test" src="/img/collateralStory_2.png"/>
+<img alt="collateral story 2" src="/img/collateralStory_2.png"/>
 
 Next the collateral FX drops so that the collateral ratio is observed to breach the emergency level at (2). The vault is not open for a step in.
 Any step in would lead the vault to be back at target collateral ratio again.
 
-<img alt="test" src="/img/collateralStory_3.png"/>
+<img alt="collateral story 3" src="/img/collateralStory_3.png"/>
 
 Then the collateral FX moves up again so that the collateral ratio is observed to be in-between the target- and the emergency collateral level. The vault remains open for a step in.
 
-<img alt="test" src="/img/collateralStory_4.png"/>
+<img alt="collateral story 4" src="/img/collateralStory_4.png"/>
 
 The collateral FX moves now such that the collateral ratio is observed breach the target collateral level at (3) to the upside. The vault is no longer open for a step in.
 
-<img alt="test" src="/img/collateralStory_5.png"/>
+<img alt="collateral story 5" src="/img/collateralStory_5.png"/>
 
 Finally, the collateral FX moves down again, so that the collateral ratio is observed to breach the target collateral level to the downside. This does not change the state of the vault. It is not open for a step in.
 
-<img alt="test" src="/img/collateralStory_6.png"/>
+<img alt="collateral story 6" src="/img/collateralStory_6.png"/>

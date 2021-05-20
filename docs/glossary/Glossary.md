@@ -38,4 +38,5 @@
   <tr id="xtz"><td>XTZ, tez</td><td>The native currency of the Tezos Blockchain.</td></tr>
   <tr id="you"><td>YOU</td><td>The governance token of the youves platform.</td></tr>
   <tr id="youves"><td>youves</td><td>youves or the Platform a non-custodial and decentralised software built on Tezos and owned by its users.</td></tr>
+  <tr id="multisig"><td>multisig, multisignature</td><td>Multisignature (multi-signature) is a digital signature scheme which allows a group of users to sign a single document. Usually, a multisignature algorithm produces a joint signature that is more compact than a collection of distinct signatures from all users.</td></tr>
 </table>
