@@ -17,7 +17,7 @@ import useBaseUrl from "@docusaurus/useBaseUrl"
 |Step In|Once the collateralization ratio drops below the emergency collateral ratio, the vault becomes available for step in by third parties. They can post and burn a certain amount of stable tokens in order to 1) get the vault back to target collateral ratio and 2) collect a step in bonus out of the excess collateral of the vault. In total a party providing a step in on a vault will collect collateral with a value of `(1 + step in bonus) * posted stable tokens`. The step in is a crucial aspect of the [incentive features](/syntheticAssets/stableTokens/incentiveFeatures/Incentive-Features-Introduction) of the platform to ensure adequate collateral backing.|  
 |Step In Bonus| 12.50% |
 |Reference Currency| USD |
-Target Stable Token Value||
+|Target Stable Token Value| The outstanding stable tokens times the target price |
 
 
 
