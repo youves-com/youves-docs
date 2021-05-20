@@ -8,11 +8,11 @@ There are different ways to have synthetic assets backed by collateral.
 
 ### Using Off-chain Assets
 
-A simple way of creating synthetic assets which tracks a certain physical-world asset is to use the specific asset off-chain and hold it in custody of a trusted third party, for example USD held in a bank account. Tether is probably the most well known example of this set up.
+A simple way of creating synthetic assets tracking a certain physical-world asset is to use the specific asset off-chain and hold it in custody of a trusted third party, for example USD held in a bank account. Tether is probably the most well known example of this set up.
 
 ### Using Stable Tokens
 
-An alternative way is to use stable tokens as collateral, regardless of how the peg is managed. This outsources some of the complexity. However, if the tokens are created by another DeFi provider, it adds another set of moving parts and does not reduce the overall complexity, especially in terms of risk management.
+An alternative way is to use stable tokens as collateral, regardless how the peg is managed. This outsources some of the complexity. However, if the tokens are created by another DeFi provider, it adds another set of moving parts and does not reduce the overall complexity, especially in terms of risk management.
 
 The goal is to use the [stable tokens](/syntheticAssets/stableTokens/Instances-of-Stable-Tokens) of this platform to create more complex synthetic assets.
 
