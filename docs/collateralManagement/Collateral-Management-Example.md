@@ -2,9 +2,9 @@
 title: Collateral Management Explanations
 ---
 
-This section aims to illustrate the path dependent nature of the states of vaults. As smart contracts do not automatically run computation without off-chain input, the level of the collateral ratio needs to be actively calculated and observed through an action of a user, in order to influence the state of a vault. So if a certain level is not observed, for the vault it did not happen.
+This section aims to illustrate the path dependent nature of the states of vaults. As smart contracts do not automatically run computation without off-chain input, the level of the collateral ratio needs to be actively calculated and observed through an action of a user in order to influence the state of a vault. Therefore, without a user interaction, the vault will not note if a certain collateral ratio is not observed.
 
-The [collateral ratio](./Collateral-Management-Details) in a vault is influenced by a number of factors: Posting and withdrawing collateral by the minter, baking reqards, changes in the collateral FX
+The [collateral ratio](./Collateral-Management-Details) in a vault is influenced by a number of factors: Posting and withdrawing collateral by the minter, baking rewards and changes in the collateral FX.
 
 Minters need to closely monitor the [collateral ratio](./Collateral-Management-Details) in order retain adequate levels and avoid a [step in](./Collateral-Management-Details) by a third party. 
 
