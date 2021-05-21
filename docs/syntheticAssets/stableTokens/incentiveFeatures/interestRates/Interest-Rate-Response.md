@@ -10,7 +10,7 @@ The smart contracts calculate this interest rate response in a non-linear fashio
 
 As the interest rates are calculated by second, the actual numbers are very small. The interest rate response currently runs from +1.85\*10^-9 to -1.85\*10^-9, which is roughly equivalent to +6.0% and -5.6% per annum respectively.
 
-<img alt="test" src={useBaseUrl("/img/interestRateResponse.png")} />
+<img alt="Interest Rate Response" src={useBaseUrl("/img/interestRateResponse.png")} />
 
 ## Asset Interest Rate 
 
