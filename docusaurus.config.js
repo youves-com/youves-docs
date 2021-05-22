@@ -16,6 +16,7 @@ module.exports = {
       logo: {
         alt: "youves",
         src: "img/youves-logo.svg",
+        srcDark: "img/youves-white.svg",
       },
       items: [],
     },
