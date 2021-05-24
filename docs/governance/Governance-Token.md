@@ -6,7 +6,7 @@ title: Governance Tokens
 
 The platform includes a governance token which users of the platform may solicit under certain conditions. No purchase price is due and the token does not represent a claim against an issuer. The governance token is used to vote on governance items of the platform and to distribute platform profits. 
 
-## Gocernance Token Claims
+## Governance Token Claims
 
 There is a given number of governance tokens available that minters can claim every second. The number of available governance tokens is defined by a schedule. In the first 52 weeks after the launch of the platform two tokens can be claimed every second, 10% of which go to ubinetic AG for the maintenance of the platform. The weekly number is reduced by 50% after every 52 week span (e.g., one per week in weeks 53 - 104 and 0.5 per week in weeks 105 - 156). 
 
