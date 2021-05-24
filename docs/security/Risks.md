@@ -12,9 +12,9 @@ The platform and its smart contracts are built on the Tezos blockchain. Therefor
 Besides the functioning of the Tezos blockchain, an orderly interaction with the platform depends on a number of aspects, such as sufficient internet access.
 
 
-### Economic Incentiv Risks
+### Economic Incentive Risks
 
-Great care has been put into the design and functioning of the platform. It cannot be excluded, however, that unforeseen combinations of economic events create situations in which the platform's incentive structure does no longer support the continuous operation of the platform.
+Great care has been put into the design and functioning of the platform. It cannot be excluded, however, that unforeseen combinations of various events create situations in which the platform's incentive structure does no longer support the continuous operation of the platform.
 
 
 ### Market Risk
