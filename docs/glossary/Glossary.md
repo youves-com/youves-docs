@@ -7,7 +7,7 @@
 
 <table>
   <tr><th>Term</th><th>Description</th></tr>
-  <tr id="baker"><td>baker, baking</td><td>Validators of the Tezos blockchain are called bakers, baking XTZ means staking in the Tezos context.</td></tr>
+  <tr id="baker"><td>baker, baking</td><td>Validators of the Tezos blockchain are called bakers; baking XTZ means staking in the Tezos context.</td></tr>
   <tr id="burn"><td>burn</td><td>To delete or terminate existing tokens.</td></tr>
   <tr id="claim"><td>claim</td><td>Activity required to request tokens from a smart contract.</td></tr>
   <tr id="collateral"><td>collateral</td><td>Assets pledged in youves vaults as security for the value of the minted and outstanding synthetic assets.</td></tr>
@@ -23,7 +23,7 @@
   <tr id="platform"><td>platform</td><td>youves or the platform a non-custodial and decentralised software built on Tezos and owned by its users.</td></tr>
   <tr id="referenceasset"><td>Reference Asset</td><td>For stable tokens the asset which is the target of the soft peg.</td></tr>
   <tr id="shortsqueeze"><td>short squeeze</td><td>A short squeeze occurs when an asset jumps sharply higher, forcing people with short positions to buy it at a loss in order to prevent even greater losses. Their necessity to buy only adds to the upward pressure on the asset's price.</td></tr>
-  <tr id="short"><td>Short, short position</td><td>A short, or a short position, is created when a person sells an asset first with the intention of repurchasing it at a later time. It is also occurring whenever a person has an obligation to deliver a certain quantitiy of asset that the person does not currently hold at a time in the future, say a delivery of 100 barrels of oil in three months time. In the financial world this is often done explicitly with the expectation of future lower prices, so that the person can sell high and buy low.</td></tr>
+  <tr id="short"><td>short, short position</td><td>A short, or a short position, is created when a person sells an asset first with the intention of repurchasing it at a later time. It is also occurring whenever a person has an obligation to deliver a certain quantitiy of asset that the person does not currently hold at a time in the future, say a delivery of 100 barrels of oil in three months time. In the financial world this is often done explicitly with the expectation of future lower prices, so that the person can sell high and buy low.</td></tr>
   <tr id="smartcontracts"><td>smart contracts</td><td>A smart contract is a computer program or a transaction protocol which is intended to automatically execute, control or document legally relevant events and actions according to the terms of a contract or an agreement.</td></tr>
   <tr id="softpeg"><td>soft peg</td><td>A method of aiming to match a target price of a tracker/stable token without actively buying and/or selling in the market.</td></tr>
   <tr id="stabilitymechanismstakingpool"><td>stability mechanism staking pool</td><td>Pool of governance tokens which cna be used for the purpose to reinstate undercollateralised vaults.</td></tr>
@@ -35,8 +35,8 @@
   <tr id="tracking"><td>Tracking</td><td>The act of aiming to closely follow the price of a reference asset.</td></tr>
   <tr id="uusd"><td>uUSD</td><td>synthetic asset stable token on youves with a soft peg to the US Dollar.</td></tr>
   <tr id="vault"><td>vault</td><td>An instance of a smart contract which allows users to post collateral and create synthetic assets.</td></tr>
-  <tr id="xtz"><td>XTZ, tez</td><td>the native currency of the Tezos Blockchain.</td></tr>
-  <tr id="you"><td>YOU</td><td>the governance token of the youves platform.</td></tr>
+  <tr id="xtz"><td>XTZ, tez</td><td>The native currency of the Tezos Blockchain.</td></tr>
+  <tr id="you"><td>YOU</td><td>The governance token of the youves platform.</td></tr>
   <tr id="youves"><td>youves</td><td>youves or the Platform a non-custodial and decentralised software built on Tezos and owned by its users.</td></tr>
   <tr id="multisig"><td>multisig, multisignature</td><td>Multisignature (multi-signature) is a digital signature scheme which allows a group of users to sign a single document. Usually, a multisignature algorithm produces a joint signature that is more compact than a collection of distinct signatures from all users.</td></tr>
 </table>
