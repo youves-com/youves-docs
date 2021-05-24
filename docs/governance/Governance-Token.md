@@ -4,13 +4,13 @@ title: Governance Tokens
 
 ## Introduction
 
-The platform includes a governance token which users of the platform may solicit under certain conditions. No purchase price is due and the token does not represent a claim against an issuer.. The governance token is used to vote on governance items on the Platform and to distribute platform profits. It is freely tradeable and fungible.
+The platform includes a governance token which users of the platform may solicit under certain conditions. No purchase price is due and the token does not represent a claim against an issuer. The governance token is used to vote on governance items of the platform and to distribute platform profits. 
 
 ## Gocernance Token Claims
 
-There are a given number of governance tokens available to claim every second. The number of available governance tokens is defined by a schedule. In the first 52 weeks this number is 2 per second, 10% of which go to ubinetic AG for the maintenance of the platform. The weekly number is reduced by 50% after every 52 week span. E.g. 1 per week in weeks 53 - 104 and 0.5 per week in weeks 105 - 156 etc. 
+There is a given number of governance tokens available that can be claimed every second. The number of available governance tokens is defined by a schedule. In the first 52 weeks after the launch of the platform two tokens can be claimed every second, 10% of which go to ubinetic AG for the maintenance of the platform. The weekly number is reduced by 50% after every 52 week span (e.g., one per week in weeks 53 - 104 and 0.5 per week in weeks 105 - 156). 
 
-Governance tokens are awarded at no cost to minters based upon locked collateral in Vaults. They can be solicited by minters in intervals of their choice. However, minters have no obligation to actually collect them. Unclaimed governance tokens will remain reserved for future claim from those minters without any expiration date.
+Governance tokens are awarded at no cost to minters based upon minters' locked-up collateral. They can be solicited by minters in intervals of their choice. Minters have, however, no obligation to actually collect them. Unclaimed governance tokens have no expiration date and minters can claim them even years later.
 
 |52 week range|Governance Tokens per second|Governance Tokens per 52 weeks|
 |:---|:---|:---|
