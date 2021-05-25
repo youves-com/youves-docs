@@ -1,91 +1,16 @@
+---
+title: Markets and Data
+---
 
+## Quotation Conventions
 
+|#|Asset Ticker|Num&eacute;raire Ticker|FX Pair Quotation[^1]|Quotation Convention|
+|:---|:---|:---|:---|:---|
+|1|XTZ, tez|USD|XTZ/USD|The price of one XTZ measured in USD|
+|2|uUSD|USD|uUSD/USD|The price of one uUSD measured in USD|
+|3|XTZ|uUSD|XTZ/uUSD|The price of one XTZ measured in uUSD|
+|4|XTZ|YOU|XTZ/YOU|The price of one XTZ measured in uUSD|
+|5|YOU|uUSD|YOU/uUSD|The price of one YOU measured in uUSD|
+|6|YOU|USD|YOU/USD|The price of one YOU measured in USD|
 
-<table>
-  <tr>
-   <td><strong>#</strong>
-   </td>
-   <td><strong>Asset Ticker</strong>
-   </td>
-   <td><strong>Numéraire Ticker</strong>
-   </td>
-   <td><strong>FX Pair Quotation</strong>
-   </td>
-   <td><strong>Quotation Convention</strong>
-   </td>
-  </tr>
-  <tr>
-   <td>1
-   </td>
-   <td>XTZ, tez
-   </td>
-   <td>USD
-   </td>
-   <td>XTZUSD
-   </td>
-   <td>The price of one XTZ measured in USD
-   </td>
-  </tr>
-  <tr>
-   <td>2
-   </td>
-   <td>uUSD
-   </td>
-   <td>USD
-   </td>
-   <td>uUSDUSD
-   </td>
-   <td>The price of one uUSD measured in USD
-   </td>
-  </tr>
-  <tr>
-   <td>3
-   </td>
-   <td>XTZ
-   </td>
-   <td>uUSD
-   </td>
-   <td>XTZuUSD
-   </td>
-   <td>The price of one XTZ measured in uUSD
-   </td>
-  </tr>
-  <tr>
-   <td>4
-   </td>
-   <td>XTZ
-   </td>
-   <td>YOU
-   </td>
-   <td>XTZYOU
-   </td>
-   <td>The price of one XTZ measured in uUSD
-   </td>
-  </tr>
-  <tr>
-   <td>5
-   </td>
-   <td>YOU
-   </td>
-   <td>uUSD
-   </td>
-   <td>YOUuUSD
-   </td>
-   <td>The price of one YOU measured in uUSD
-   </td>
-  </tr>
-  <tr>
-   <td>6
-   </td>
-   <td>YOU
-   </td>
-   <td>USD
-   </td>
-   <td>YOUUSD
-   </td>
-   <td>The price of one YOU measured in USD
-   </td>
-  </tr>
-</table>
-
-
+[^1] The "/" of an FX pair does not imply a division in the stated order. The quotation is number of units of num&eacute;raire per one unit of asset as is standard in foreign exchange markets.
