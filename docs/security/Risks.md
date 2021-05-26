@@ -26,6 +26,12 @@ Using a vault to mint and sell stable tokens allows for the build-up of leverage
 There is a risk of gap events in the price of the involved assets, meaning that the prices could experience sudden material, discontinuous and adverse changes. These kind of changes could prove to be too fast and too large for the safety measures of the platform to react.
 
 
+### Oracle Risk
+
+Oracles are the interface through which smart contracts receive information about the real world, basically anything which is not purely on-chain. Specifically any kind of price information.
+As such they are a potential single point of failure. If a smart contract receives stale and/or incorrect information from an oracle, its proper functioning is in jeopardy. It is also near impossible to catch this type of malfunction without additional data sources.
+At the same time the computational limits of smart contracts create a strong incentive to place as much program logic off-chain into the oracle, which only exacerbates the issue. Hence the careful design of oracles is of critical importance.
+
 ### Risk of Holder Conversion Rights for Minters
 
 Minters run the risk that holders of stable tokens ask them to deliver collateral in the value of the holder's conversion right strike price times the number of stable tokens exercised by the holder which is below the target price. Right before exercising the conversion right, the stable token will likely be worth less than the strike price, so the selected minter will probably pay more for the stable token than the prevailing market price.
