@@ -28,8 +28,8 @@ There is a risk of gap events in the price of the involved assets, meaning that 
 
 ### Oracle Risk
 
-Oracles are the interface through which smart contracts receive information about the real world, basically anything which is not purely on-chain. Specifically any kind of price information.
-As such they are a potential single point of failure. If a smart contract receives stale and/or incorrect information from an oracle, its proper functioning is in jeopardy. It is also near impossible to catch this type of malfunction without additional data sources.
+Oracles are the interface through which smart contracts receive data from the real world. This includes about any data input which is not purely on-chain originated and in particular price information into the blockchain world.
+Oracles are a potential single point of failure. If a smart contract receives stale and/or incorrect information from an oracle, its proper functioning is in jeopardy. It is also very difficult to catch this type of malfunction without additional data sources.
 At the same time the computational limits of smart contracts create a strong incentive to place as much program logic off-chain into the oracle, which only exacerbates the issue. Hence the careful design of oracles is of critical importance.
 
 ### Risk of Holder Conversion Rights for Minters
