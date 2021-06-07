@@ -8,7 +8,7 @@ The platform includes a governance token which users of the platform may solicit
 
 ## Governance Token Claims
 
-There is a given number of governance tokens available that minters can claim every second. The number of available governance tokens is defined by a schedule. In the first 52 weeks after the launch of the platform two tokens can be claimed every second, 10% of which go to ubinetic AG for the maintenance of the platform. The weekly number is reduced by 50% after every 52 week span (e.g., one per week in weeks 53 - 104 and 0.5 per week in weeks 105 - 156). 
+There is a given number of governance tokens (YOU tokens) available that minters can claim every second. The number of available governance tokens is defined by a schedule. In the first 52 weeks after the launch of the platform two tokens can be claimed every second, 10% of which go to ubinetic AG for the maintenance of the platform. The weekly number is reduced by 50% after every 52 week span (e.g., one per week in weeks 53 - 104 and 0.5 per week in weeks 105 - 156). 
 
 Governance tokens are awarded at no cost to minters based upon the amount of minters' locked-up collateral. They can be solicited by minters in intervals of their choice. Minters have, however, no obligation to actually collect them. Unclaimed governance tokens have no expiration date and minters can claim them even years later.
 

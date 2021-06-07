@@ -12,7 +12,7 @@ The outstanding stable tokens in a vault are subject to an [interest rate](/synt
 
 The stable tokens can be transferred, purchased and sold.
 
-Minters will receive 100% of the baking rewards on the collateral after deduction of 3rd party fees.
+Minters will receive 100% of the baking rewards on the collateral after deduction of 3rd party fees for baking, which are directly deducted by the respective 3rd party baker.
 
 If minters want to retrieve the locked collateral, they can post the outstanding synthetic assets into the vault and burn the tokens. The collateral will then be released.
  

@@ -22,7 +22,7 @@ title: Platform Details
 | Mintable uUSD | The additional amount uUSD t which, given the current [available collateral](/collateralManagement/Collateral-Management-Details), would result in a [collateral ratio](/collateralManagement/Collateral-Management-Details) equal to the [target collateral ratio](/collateralManagement/Collateral-Management-Details) at the current [collateral FX](/collateralManagement/Collateral-Management-Details) rate. |
 |Accumulated YOU Tokens | You tokens available for [claim](/governance/Governance-Token) by user.|
 |Yearly Interest Rate | The interest rate transformed into a yearly figure by compounding. |
-| Staked Stable Tokens | The number of stable tokens staked in the minter conversion pool. |
+| Staked Stable Tokens | The number of stable tokens staked in the [minter conversion pool](/syntheticAssets/stableTokens/incentiveFeatures/userConversionRights/Minter-Conversion-Right). |
 | Staking Ratio | Staked stable tokens divided by the total outstanding stable tokens. |
 | Staking Pool Yearly Interest Rate | The yearly interest rate divided by the staking ratio. |
 | Staking Pool Yearly Return | Staking pool yearly interest rate times staked stable tokens. |

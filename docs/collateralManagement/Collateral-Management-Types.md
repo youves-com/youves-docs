@@ -8,19 +8,19 @@ There are different ways to have synthetic assets backed by collateral.
 
 ### Using Off-chain Assets
 
-A simple way of creating synthetic assets tracking a certain physical-world asset is to use the specific asset off-chain and hold it in custody of a trusted third party, for example USD held in a bank account. Tether is probably the most well known example of this set up.
+A simple way of creating synthetic assets tracking a certain physical-world asset is to use the specific asset off-chain and hold it in custody of a trusted third party, for example USD held in a bank account. Tether is probably the most well-known example of this set up.
 
 ### Using Stable Tokens
 
 An alternative way is to use stable tokens as collateral, regardless how the peg is managed. This outsources some of the complexity. However, if the tokens are created by another DeFi provider, it adds another set of moving parts and does not reduce the overall complexity, especially in terms of risk management.
 
-The goal is to use the [stable tokens](/syntheticAssets/stableTokens/Instances-of-Stable-Tokens) of this platform to create more complex synthetic assets.
+Thus, the goal is to use the [stable tokens](/syntheticAssets/stableTokens/Instances-of-Stable-Tokens) of this platform to create more complex synthetic assets.
 
 ## Dynamically Managed 
 
 Stable tokens use a dynamically managed over-collateralization with eligible collateral to back the target value. Minters are required to maintain the collateralization ratio above the [emergency collateral ratio](./Collateral-Management-Details#Terms). They can do this by either posting more [eligible collateral](./Collateral-Management-Details#Terms) to the vault or by [burning](/syntheticAssets/lifecycle/Minting-and-Burning) some or all of the stable tokens. 
 
-An advantage of this kind of setup is the ability to use any kind of collateral on the blockchain, so that there is no need to stable tokens as collateral or to have centralised off-chain assets held by trusted third parties. The disadvantage is that the dynamic collateral manegement is more complex than just storing, say USD, in a bank account.
+An advantage of this kind of setup is the ability to use any kind of collateral on the blockchain, so that there is no need to have stable tokens as collateral or to have centralised off-chain assets held by trusted third parties. The disadvantage is that dynamic collateral management is more complex than just storing, say USD, in a bank account.
 
 This is the setup chosen for the [stable tokens](/syntheticAssets/stableTokens/Instances-of-Stable-Tokens) on this platform.
 

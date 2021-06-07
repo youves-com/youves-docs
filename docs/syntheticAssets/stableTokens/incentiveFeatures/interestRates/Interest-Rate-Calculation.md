@@ -1,12 +1,12 @@
 
 ## Compounding vs. Linear
 
-The length of an interest rate calculation period is one second. As the computation power in smart contracts should be efficient to limit gas fees, the interest rate feature of the stable tokens uses a mixed approach between simple interest rates and compounded interest rates. The simple interest rate is applied during one interest rate period between calculations. Whenever there is a calculation of interest rate amounts, however, these amounts get added to the balances which are used as basis for the calculation. In effect this mimics a compounding feature. At the end of an interest rate period, the final value of this period is calculated and added to the balance. Therefore, from one interest rate period to the next compounding is applied. The exact mix of a simple interest rate and a compounding rate will be the same on both balances of holders and also on the outstanding amount of vaults, as any calculation will always be done on both sides.
+The length of an interest rate calculation period is one second. As the computation power in smart contracts should be efficient to limit gas fees, the interest rate feature of the stable tokens uses a mixed approach between simple interest rates and compounded interest rates. The simple interest rate is applied during one interest rate period between calculations. Whenever there is a calculation of interest rate amounts, however, these amounts get added to the balances which are used as the basis for the calculation. In effect this mimics a compounding feature. At the end of an interest rate period, the final value of this period is calculated and added to the balance. Therefore, from one interest rate period to the next compounding is applied. The exact mix of a simple interest rate and a compounding rate will be the same on both balances of holders and also on the outstanding amount of vaults, as any calculation will always be done on both sides.
 
 ## Formulas
 
 ### 1-Period Case
-In the 1 period case there is no distinction between the simple and the compounding interest rate calculation.
+In the 1-period case there is no distinction between the simple and the compounding interest rate calculation.
 
     Asset[t1] = Asset[t0] * (1 + Interest_Rate)
 
@@ -19,7 +19,7 @@ The simple interest rate calculation has the advantage that it is less computati
 
     Asset[t_n] = Asset[t_0] * (1 + n * Interest_Rate)
 
-#### n-Period Compunding Interest Rate Calculation
+#### n-Period Compounding Interest Rate Calculation
 The compounding interest rate calculation is computationally more demanding.
 
     Asset[t_n] = Asset[t_n-1] * (1 + Interest_Rate) = Asset[t_0] * (1 + Interest_Rate)^n

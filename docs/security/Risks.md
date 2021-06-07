@@ -14,7 +14,7 @@ Besides the functioning of the Tezos blockchain, an orderly interaction with the
 
 ### Economic Incentive Risks
 
-Great care has been put into the design and functioning of the platform. It cannot be excluded, however, that unforeseen combinations of various events create situations in which the platform's incentive structure does no longer support the continuous operation of the platform.
+Great care has been put into the design and functioning of the platform. It cannot be excluded, however, that unforeseen combinations of various events create situations in which the platform's incentive structure no longer supports the continuous operation of the platform.
 
 
 ### Market Risk
@@ -23,12 +23,12 @@ Markets in crypto currencies are volatile and an exposure to these assets is inh
 
 Using a vault to mint and sell stable tokens allows for the build-up of leverage in the underlying collateral. This leverage will amplify both positive and negative market movements.
 
-There is a risk of gap events in the price of the involved assets, meaning that the prices could experience sudden material, discontinuous and adverse changes. These kind of changes could prove to be too fast and too large for the safety measures of the platform to react.
+There is a risk of gap events in the price of the involved assets, meaning that the prices could experience sudden material, discontinuous and adverse changes. These kinds of changes could prove to be too fast and too large for the safety measures of the platform to react.
 
 
 ### Oracle Risk
 
-Oracles are the interface through which smart contracts receive data from the real world. This includes about any data input which is not purely on-chain originated and in particular price information into the blockchain world.
+Oracles are the interface through which smart contracts receive data from the real world. This includes any data input which is not purely on-chain originated and in particular price information into the blockchain world.
 Oracles are a potential single point of failure. If a smart contract receives stale and/or incorrect information from an oracle, its proper functioning is in jeopardy. It is also very difficult to catch this type of malfunction without additional data sources.
 At the same time the computational limits of smart contracts create a strong incentive to place as much program logic off-chain into the oracle, which only exacerbates the issue. Hence the careful design of oracles is of critical importance.
 
@@ -59,7 +59,7 @@ Depending on their nature, reference assets of a stable token may experience str
 
 ### Tracking Risk
 
-The stable token has a soft peg and it does not guarantee to track the target price exactly at all times. Even though there are mechanisms in place which aim to facilitate a close tracking, the value may diverge above or below the target price for extended periods of time.
+The stable token has a soft peg and it does not guarantee to track the target price exactly at all times. Even though there are mechanisms in place which aim to facilitate close tracking, the value may diverge above or below the target price for extended periods of time.
 
 
 ### Smart Contract Risk
@@ -69,7 +69,7 @@ Smart contracts used for the platform are inherently complex and may contain err
 
 ### User Risks
 
-There is a risk of user initiated errors. The platform cannot reverse transactions.
+There is a risk of user-initiated errors. The platform cannot reverse transactions.
 
 
 ### Risk of Malicious Operators
