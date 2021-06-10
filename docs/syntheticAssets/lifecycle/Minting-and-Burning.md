@@ -1,6 +1,7 @@
 ---
 title: Minting and Burning
 ---
+import useBaseUrl from "@docusaurus/useBaseUrl";
 
 The acts of creating and terminating synthetic assets on the platform are called minting and burning. This works as follows: 
 
@@ -16,3 +17,4 @@ Minters will receive 100% of the baking rewards on the collateral after deductio
 
 If minters want to retrieve the locked collateral, they can post the outstanding synthetic assets into the vault and burn the tokens. The collateral will then be released.
  
+<img alt="Minting Process" src={useBaseUrl("/img/minting.svg")} />

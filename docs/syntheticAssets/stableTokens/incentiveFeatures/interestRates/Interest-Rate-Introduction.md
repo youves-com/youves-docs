@@ -1,5 +1,5 @@
 ---
-title: Interest-Rates Introduction 
+title: Interest Rates Introduction 
 ---
 
 youves' interest rate feature aims to fine-tune the supply and demand of the stable tokens so that the price of for example a stable token closely matches its reference price. 

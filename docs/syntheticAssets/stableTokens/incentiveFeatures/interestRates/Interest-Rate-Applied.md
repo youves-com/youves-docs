@@ -1,6 +1,7 @@
 ---
 title: Applied Interest Rates
 ---
+import useBaseUrl from "@docusaurus/useBaseUrl";
 
 ## Asset Interest Rates
 
@@ -17,3 +18,5 @@ The liability interest rate is applied to outstanding stable tokens in vaults. I
 ## Platform Interest Income
 
 The difference in interest rates which is applied to assets and liabilities comprises the interest rate income of the platform. 
+
+<img alt="Minting Process" src={useBaseUrl("/img/interest_rates.svg")} />
