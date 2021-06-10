@@ -4,7 +4,7 @@ title: Platform Revenues, Expenses and Profits
 
 ## Revenues
 
-The platform collects fees from its users as a result of different events and transactions. When minting stable tokens, 1.56 percent of the price of the minted stable token is deducted from the minter's wallet. Furthermore, the platform applies an interest rate on both the outstanding stable tokens of minters and also on the stable token balance of holders. The interest rate on the outstanding stable tokens is 1.56 percent higher than the interest rate on the holders' stable token balance. This difference is claimed by the platform on a regular basis.
+The platform collects fees from its users as a result of different events and transactions. When [minting](/syntheticAssets/lifecycle/Minting-and-Burning/) stable tokens, 1.56 percent of the price of the minted stable token is deducted from the minter's wallet. Furthermore, the platform applies an interest rate on both the outstanding stable tokens of minters and also on the stable token balance of holders. The interest rate on the outstanding stable tokens is 1.56 percent higher than the interest rate on the holders' stable token balance. This difference is claimed by the platform on a regular basis.
 
 The fees are incorporated in the profit calculation whenever they are recognised by the platform. The minting fee is recognized at the act of minting. The amount of interest difference is recognized whenever the platform updates its interest rate calculation. 
 
@@ -19,7 +19,9 @@ This may change in the future, especially if gas and storage costs rise signific
 
 ## Profit Claims
 
-Minters may claim free governance tokens (YOU tokens) depending on the volume of their minting activity. Besides voting on the further development of the platform, holders of YOU tokens can stake their YOU tokens to participate in the profit sharing feature of the platform. In each second, the platform observes the recognised profits vs. the number of staked YOU tokens, calculates the profits per staked YOU token and allocates the profit share to each holder with staked YOU tokens. 
-This profit share model remains available to holders with staked YOU tokens without expiry date and can be claimed at any point in time in the future.
+Minters may claim free governance tokens ([YOU tokens](/governance/Governance-Token)) depending on the volume of their minting activity or they can buy them on the secondary market. 
+
+Besides voting on the further development of the platform, holders of YOU tokens have the possibility to stake their YOU tokens to participate in the profit sharing feature of the platform. In each second, the platform observes the recognised profits vs. the number of staked YOU tokens, calculates the profits per staked YOU token and allocates the profit share to each holder with staked YOU tokens. 
+These allocated profits remain available to holders with staked YOU tokens without expiry date and can be claimed at any point in time in the future.
 
 The governance model is further described in section [Governance](/governance/Governance-Token.md).

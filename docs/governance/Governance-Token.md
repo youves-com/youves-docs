@@ -4,7 +4,7 @@ title: Governance Tokens
 
 ## Introduction
 
-The platform includes a governance token which users of the platform may solicit under certain conditions. No purchase price is due and the token does not represent a claim against an issuer. The governance token is used to vote on governance items of the platform and to distribute platform profits. 
+The platform includes the YOU governance token, which users of the platform may solicit under certain conditions. No purchase price is due and the token does not represent a claim against an issuer. The governance token is used to vote on governance items of the platform and to distribute platform profits. 
 
 ## Governance Token Claims
 

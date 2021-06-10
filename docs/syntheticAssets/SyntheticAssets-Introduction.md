@@ -1,0 +1,4 @@
+---
+title: Syntheric Asset Introduction
+---
+The platform allows for the creation of synthetic assets. In theory these can replicate almost any payoff based on an arbitrary number of reference assets. For the time being there focus is on [stable tokens](/syntheticAssets/stableTokens/StableToken-Introduction).

@@ -25,6 +25,7 @@ module.exports = {
       type: "category",
       label: "Synthetic Assets",
       items: [
+        "syntheticAssets/SyntheticAssets-Introduction",
         {
           type: "category",
           label: "Lifecycle",
