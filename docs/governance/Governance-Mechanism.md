@@ -2,7 +2,7 @@
 title: Governance Mechanism
 ---
 
-For the purpose of governing and updating the platform, there is a governance process in place which is controlled by a group of keyholders that have an interest in the success of the platform. Two keys are held by ubinetic AG and five keys by parties that are completely independent of ubinetic AG. The independent keyholders shall be significant holders of governance tokens, which they have acquired either by [claiming](/governance/Governance-Token) or through alternative channels.
+For the purpose of governing and updating the platform, there is a governance process in place which is controlled by a group of keyholders that have an interest in the success of the platform. Two keys are held by ubinetic AG and five keys by parties that are completely independent of ubinetic AG. The independent keyholders are encouraged to be significant holders of governance tokens, which they can acquire by either the [claiming process](/governance/Governance-Token) or through alternative channels.
 
 The keyholders are members of a multisig contract, requiring any action to be approved by four of the seven members. A change of the configuration of the multisig requires the same quorum.
 
