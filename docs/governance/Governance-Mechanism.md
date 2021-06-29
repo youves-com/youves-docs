@@ -10,4 +10,4 @@ Any decisions on actions, updates and changes are made ordinarily on an annual b
 
 Subsequently, elements which require frequent adjustment will be moved to a voting system which is open to everyone and is purely based on governance token holdings. Examples are the selection of available oracles or other matters raised by the youves community. These votes will likely be done in a six-month rhythm.
 
-In any case, suggestions and planned changes will be discussed on the community discord server.
+In any case, suggestions and planned changes will be discussed on the community discord server. 

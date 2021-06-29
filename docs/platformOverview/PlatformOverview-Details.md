@@ -2,7 +2,7 @@
 title: Platform Details
 ---
 
-## Terms
+## Terms 
 
 | Term | Description |
 | :--- | :--- |
