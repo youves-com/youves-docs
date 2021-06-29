@@ -10,7 +10,7 @@ The length of an interest rate calculation period is one second. As the computat
 ### 1-Period Case
 In the 1-period case there is no distinction between the simple and the compounding interest rate calculation.
 
-    Asset[t1] = Asset[t0] * (1 + Interest_Rate)
+    Asset[t_1] = Asset[t_0] * (1 + Interest_Rate)
 
 ### n-Period Case
 
@@ -29,15 +29,17 @@ This would be the correct method to used for an n-period calculation. However, i
 ## Example
 
 For this example we use only 2 decimals to keep it legible. The precision in the platform is higher. 
-- The interest rate per second is 1.55E-9, i.e. 5% p.a.
-- The asset at time 0 is set to 100,000.
+The interest rate per second is 1.55E-9, i.e. 5% p.a.
+The asset at time 0 is set to 100,000.
 
     Asset[t_0] = 100,000
-- After 3,600 seconds (one hour), interest rate calculation is done. We get
+
+After 3,600 seconds (one hour), the first interest rate calculation is done. We get
 
     Asset[t_3600] = Asset[t_0] * (1 + n * Interest_Rate) = 
-    100,000 * (1 + 3600 * 1.55E-9) =  100,000.56 
--After another 400 seconds, another calculation is done. We get 
+    100,000 * (1 + 3600 * 1.55E-9) =  100,000.56
+
+After another 400 seconds, another calculation is done. We get 
     
     Asset[t_4000] = Asset[t_3600] * (1 + n * Interest_Rate) = 
     100,000.56 * (1 + 400 * 1.55E-9) = 100,000.62 
