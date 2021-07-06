@@ -16,7 +16,7 @@ In short the following rules apply:
     - If the collateral ratio was last observed to be at or above the target collateral ratio, then the vault is adequately collateralized and not open for step ins.
     - If the collateral ratio was last observed to be at or below the emergency collateral ratio, then the vault is in NOT adequately collateralized and it is open for step ins.
 
-<img alt="flow chart" src="/img/flowchart_collateral.png"/>
+<img alt="flow chart" src="/img/flowchart_collateral.svg"/>
 
 ### Collateral Ratio Example
 
@@ -24,25 +24,53 @@ For this example, it is assumed that all moves in collateral ratio are caused by
 
 A vault starts with minting the maximum amount of stable tokens, the collateral FX is observed to move slightly up afterwards. 
 
-<img alt="collateral story 1" src="/img/collateralStory_1.png"/>
+<img alt="collateral story 1" src="/img/collateral_story_1.svg"/>
 
 The collateral FX moves then such that the collateral ratio is observed to breach the target collateral ratio at (1) and drops between the target- and the emergency collateral level. The vault is not open to step ins. 
 
-<img alt="collateral story 2" src="/img/collateralStory_2.png"/>
+<img alt="collateral story 2" src="/img/collateral_story_2.svg"/>
 
 Next the collateral FX drops so that the collateral ratio is observed to breach the emergency level at (2). The vault is now open for a step in.
 Any step in would lead the vault to be back at target collateral ratio again.
 
-<img alt="collateral story 3" src="/img/collateralStory_3.png"/>
+<img alt="collateral story 3" src="/img/collateral_story_3.svg"/>
 
 Then the collateral FX moves up again so that the collateral ratio is observed to be in-between the target- and the emergency collateral level. The vault remains open for a step in.
 
-<img alt="collateral story 4" src="/img/collateralStory_4.png"/>
+<img alt="collateral story 4" src="/img/collateral_story_4.svg"/>
 
 The collateral FX moves now such that the collateral ratio is observed breaching the target collateral level at (3) to the upside. The vault is no longer open for a step in.
 
-<img alt="collateral story 5" src="/img/collateralStory_5.png"/>
+<img alt="collateral story 5" src="/img/collateral_story_5.svg"/>
 
 Finally, the collateral FX moves down again, so that the collateral ratio is observed to breach the target collateral level to the downside. This does not change the state of the vault. It is not open for a step in.
 
-<img alt="collateral story 6" src="/img/collateralStory_6.png"/>
+<img alt="collateral story 6" src="/img/collateral_story_6.svg"/>
+
+### Step In Numerical Example
+
+1. We start with the following assumptions.
+    - We only look at full step ins. Partial step ins are ignored for now.
+    - For these calculations, the platform assumes the price of one uUSD to be one USD at all times.
+    - The initial XTZ/USD exchange rate was at 3.0.
+    - Minter a posted XTZ 100 into a vault. The equivalent value of the XTZ collateral in USD is 300. 
+    - Minter a minted uUSD 100, attaining a collateral ratio of 300%.
+    - We ignore the growth of outstanding stable tokens through the liability interest rate for simplicity, so the outstanding stable tokens remain at 300.
+    - Over time, the XTZ/USD exchange rate drops to 2.0, implying a collateral ratio of 200%, which is at the emergency level.
+    - This triggers the vault to be open for a step in.
+    - The FX rate eventually recovers to 2.20. 
+    - Minter a is late in reacting to the state of the vault, so party b steps in.
+2. The value of the collateral is now uUSD 220.
+3. To reach a collateral ratio of 300%, the minted amount should be at uUSD 73.33. 
+3. The excess minted amount is uUSD 26.67.
+    - Posting and burning uUSD 133.33 would bring the vault back to a collateral ratio of 300%
+    - The vault pays out a bonus of 12.50% of the step in amount to the party stepping in. 
+    - The vault should be at target collateral ratio after paying out the bonus.
+    - As a consequence, the step in amount to post and burn needs to be higher than uUSD 26.67, otherwise there would not be any excess collateral to pay out a bonus while maintining the target collateral ratio.
+3. Party b can either use uUSD from its wallet, buy them from another source like a DEX or mint new uUSD.
+4. Party b posts and burns uUSD 91.43 and receives XTZ 46.75, which are worth USD 102.86 at the time, 1.125 times higher than the value of the posted uUSD amount.
+5. The remaining collateral is XTZ 53.25, worth  117.14.  
+ 
+
+ 
+

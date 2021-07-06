@@ -239,7 +239,7 @@ The interest rate calculation on Outstanding Stable Token Amounts is applied to 
 
 The Stable Token is algorithmically backed by Eligible Collateral. At inception of a Vault, the value of the required collateral is a multitude of value of the minted Stable Tokens, the Vault is over-collateralized. The over-collateralization ratio is chosen in such a way that it is unlikely that sudden drops in the price of the collateral units lead to the value of the collateral being at or below the nominal value of the minted Stable Tokens in a Vault.
 
-If the collateralization level of a Vault falls to or below a defined Emergency Level, then the vault becomes available for a Step In by a third party. In such an event, the party stepping in will receive a bonus paid out of the excess collateral of the Vault.
+If the collateralization level of a Vault falls to or below a defined Emergency Level, then the vault becomes available for a step in by a third party. In such an event, the party stepping in will receive a bonus paid out of the excess collateral of the Vault.
 
 
 ### Eligible Collateral
