@@ -9,4 +9,4 @@ The following decentralized exchanges are currently available as price providers
 
 During the testing phase, make sure you are on 'Florencenet'.
 
-[^1] The "/" of an FX pair does not imply a division in the stated order. The quotation is number of units of num&eacute;raire per one unit of asset as is standard in foreign exchange markets.
+[^1] The "/" of an FX pair does not imply a division in the stated order. The quotation is number of units of num&eacute;raire (after the "/") per one unit of asset (before the "/") as is standard in foreign exchange markets.
