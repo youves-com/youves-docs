@@ -2,7 +2,6 @@
 title: Platform Feature Overview
 ---
 
-## Feature Overview
 
 The following overview of three features should shed some light on similar, yet different aspects of the platform.
 
