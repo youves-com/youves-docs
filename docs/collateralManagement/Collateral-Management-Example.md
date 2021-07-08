@@ -39,7 +39,7 @@ Then the collateral FX moves up again so that the collateral ratio is observed t
 
 <img alt="collateral story 4" src="/img/collateral_story_4.svg"/>
 
-The collateral FX moves now such that the collateral ratio is observed breaching the target collateral level at (3) to the upside. The vault is no longer open for a step in.
+The collateral FX moves now such that the collateral ratio is observed breaching the target collateral level at (3) to the upside. The vault is no longer open for a step in. There is a tolerance of 5%-age points to reach the target.
 
 <img alt="collateral story 5" src="/img/collateral_story_5.svg"/>
 
