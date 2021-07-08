@@ -17,7 +17,8 @@
   <tr id="gaprisk"><td>gap risk, gap events</td><td>A large, adverse market movement which happens too quickly for people and/or algorithms to react.</td></tr>
   <tr id="gasandstorage"><td>gas and storage</td><td>Transaction cost and storage cost on a blockchain, here on Tezos.</td></tr>
   <tr id="mint"><td>mint, minter</td><td>The act of creating synthetic assets, a person opening a vault and minting synthetic assets.</td></tr>
-  <tr id="non-custodial"><td>non-custodial</td><td>A person opening a vault, posting collateral and minting synthetic assets.</td></tr>
+  <tr id="multisig"><td>multisig, multisignature</td><td>Multisignature (multi-signature) is a digital signature scheme which allows a group of users to sign a single document. Typically, a multisignature algorithm produces a joint signature that is more compact than a collection of distinct signatures from all users.</td></tr>
+  <tr id="noncustodial"><td>non-custodial</td><td>A person opening a vault, posting collateral and minting synthetic assets.</td></tr>
   <tr id="oracle"><td>oracle</td><td>Third party or decentralized data feed services that provide external data / off-chain data it onto the blockchain.</td></tr>
   <tr id="perpetual"><td>perpetual</td><td>never ending, without a defined maturity date.</td></tr>
   <tr id="platform"><td>platform</td><td>youves or the platform a non-custodial and decentralised software built on Tezos and owned by its users.</td></tr>
@@ -38,5 +39,5 @@
   <tr id="xtz"><td>XTZ, tez</td><td>The native currency of the Tezos Blockchain.</td></tr>
   <tr id="you"><td>YOU</td><td>The governance token of the youves platform.</td></tr>
   <tr id="youves"><td>youves</td><td>youves or the Platform a non-custodial and decentralised software built on Tezos and owned by its users.</td></tr>
-  <tr id="multisig"><td>multisig, multisignature</td><td>Multisignature (multi-signature) is a digital signature scheme which allows a group of users to sign a single document. Typically, a multisignature algorithm produces a joint signature that is more compact than a collection of distinct signatures from all users.</td></tr>
+  
 </table>
