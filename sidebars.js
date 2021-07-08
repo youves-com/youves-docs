@@ -7,7 +7,8 @@ module.exports = {
       items: [
         "platformOverview/PlatformOverview-Introduction",
         "platformOverview/PlatformOverview-Details",
-        "platformOverview/PlatformOverview-Revenues"
+        "platformOverview/PlatformOverview-Revenues",
+        "platformOverview/PlatformOverview-Features",
         
         //"platformOverview/Stability-Mechanism",
       ],

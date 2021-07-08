@@ -58,18 +58,17 @@ Finally, the collateral FX moves down again, so that the collateral ratio is obs
     - We ignore the growth of outstanding stable tokens through the liability interest rate for simplicity, so the outstanding stable tokens remain at 300.
     - Over time, the XTZ/USD exchange rate drops to 2.0, implying a collateral ratio of 200%, which is at the emergency level.
     - This triggers the vault to be open for a step in.
-    - The FX rate eventually recovers to 2.20. 
     - Minter a is late in reacting to the state of the vault, so party b steps in.
-2. The value of the collateral is now uUSD 220.
-3. To reach a collateral ratio of 300%, the minted amount should be at uUSD 73.33. 
+2. The value of the collateral is now USD 200.
+3. To reach a collateral ratio of 300%, the minted amount should be at uUSD 66.67. Hence there is an excess of 33.33 uUSD minted. 
 3. The excess minted amount is uUSD 26.67.
-    - Posting and burning uUSD 133.33 would bring the vault back to a collateral ratio of 300%
-    - The vault pays out a bonus of 12.50% of the step in amount to the party stepping in. 
-    - The vault should be at target collateral ratio after paying out the bonus.
-    - As a consequence, the step in amount to post and burn needs to be higher than uUSD 26.67, otherwise there would not be any excess collateral to pay out a bonus while maintining the target collateral ratio.
+    - Posting and burning uUSD 33.33 would eliminate the excess minted amount bring the vault back to a collateral ratio of 300%.
+    - The vault pays out a bonus of 25.00% of the step in amount to the party stepping in. 
+    - The vault should also still be at target collateral ratio after paying out the bonus.
+    - As a consequence, the step in amount to post and burn needs to be higher than uUSD 33.33, otherwise there would not be any excess collateral to pay out a bonus while maintining the target collateral ratio.
 3. Party b can either use uUSD from its wallet, buy them from another source like a DEX or mint new uUSD.
-4. Party b posts and burns uUSD 91.43 and receives XTZ 46.75, which are worth USD 102.86 at the time, 1.125 times higher than the value of the posted uUSD amount.
-5. The remaining collateral is XTZ 53.25, worth  117.14.  
+4. Party b posts and burns uUSD 57.15 and receives XTZ 35.72, which are worth USD 71.44 at the time, 1.25 times higher than the value of the posted uUSD amount.
+5. The remaining collateral is XTZ 64.28, worth 128.56.  
  
 
  

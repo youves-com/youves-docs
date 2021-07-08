@@ -11,3 +11,4 @@ The stable tokens can be sold or transferred to other parties. Minters will have
 Synthetic asset holders can earn a [passive income](/syntheticAssets/stableTokens/incentiveFeatures/interestRates/Interest-Rate-Applied). The newly created synthetic asset represents a transparent and new asset on the blockchain.
 
 The self-governing aspect will be managed by means of a [governance token](/governance/Governance-Token), the YOU token.
+
