@@ -61,14 +61,15 @@ Finally, the collateral FX moves down again, so that the collateral ratio is obs
     - Minter a is late in reacting to the state of the vault, so party b steps in.
 2. The value of the collateral is now USD 200.
 3. To reach a collateral ratio of 300%, the minted amount should be at uUSD 66.67. Hence there is an excess of 33.33 uUSD minted. 
-3. The excess minted amount is uUSD 26.67.
+3. Hence there is an excess of 33.33 uUSD minted.
     - Posting and burning uUSD 33.33 would eliminate the excess minted amount bring the vault back to a collateral ratio of 300%.
-    - The vault pays out a bonus of 25.00% of the step in amount to the party stepping in. 
+    - The vault pays out a bonus of 50.00% of the step in amount to the party stepping in. 
     - The vault should also still be at target collateral ratio after paying out the bonus.
     - As a consequence, the step in amount to post and burn needs to be higher than uUSD 33.33, otherwise there would not be any excess collateral to pay out a bonus while maintining the target collateral ratio.
 3. Party b can either use uUSD from its wallet, buy them from another source like a DEX or mint new uUSD.
-4. Party b posts and burns uUSD 57.15 and receives XTZ 35.72, which are worth USD 71.44 at the time, 1.25 times higher than the value of the posted uUSD amount.
-5. The remaining collateral is XTZ 64.28, worth 128.56.  
+4. Party b posts and burns uUSD 66.67 and receives XTZ 50, which are worth USD 100 at the time, (1 + bonus) times higher than the value of the posted uUSD amount.
+5. The remaining collateral is XTZ 50, worth USD 100.00.  
+6. The remaining minted amount is 33.33, which results in a collateral ratio of 300%.
  
 
  

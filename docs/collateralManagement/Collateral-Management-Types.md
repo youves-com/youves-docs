@@ -25,7 +25,7 @@ An advantage of this kind of setup is the ability to use any kind of collateral 
 This is the setup chosen for the [stable tokens](/syntheticAssets/stableTokens/Instances-of-Stable-Tokens) on this platform.
 
 
-### Step In {#stepin}
+### Step In (Partial Liquidation) {#stepin}
 
 Once the collateralization ratio drops below the [emergency collateral ratio](./Collateral-Management-Details#Terms), the vault becomes available for step in by third parties. They can post and burn a certain amount of stable tokens in order to 1) get the vault back to target collateral ratio and 2) collect a bonus out of the excess collateral of the vault. 
 
