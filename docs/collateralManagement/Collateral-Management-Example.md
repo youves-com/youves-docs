@@ -60,7 +60,7 @@ Finally, the collateral FX moves down again, so that the collateral ratio is obs
     - This triggers the vault to be open for a step in.
     - Minter a is late in reacting to the state of the vault, so party b steps in.
 2. The value of the collateral is now USD 200.
-3. To reach a collateral ratio of 300%, the minted amount should be at uUSD 66.67. Hence there is an excess of 33.33 uUSD minted. 
+3. To reach a collateral ratio of 300%, the minted amount should be at uUSD 66.67.  
 3. Hence there is an excess of 33.33 uUSD minted.
     - Posting and burning uUSD 33.33 would eliminate the excess minted amount bring the vault back to a collateral ratio of 300%.
     - The vault pays out a bonus of 50.00% of the step in amount to the party stepping in. 
