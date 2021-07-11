@@ -26,16 +26,16 @@ The application of the rate is done in two steps: At first it is applied to all 
 
 ## Liability Interest Rates
 
-The liability interest rate is applied to outstanding stable tokens in vaults. It is equal to the used interest rate plus a spread of 2^-31 (about 4.65E-10), this spread is roughly equivalent to 1.48% in annual interest rates. 
+The liability interest rate is applied to outstanding stable tokens in vaults. It is equal to the used interest rate plus a spread of 3.16E-10, this spread is roughly equivalent to 1.00% in annual interest rates. 
 
 ### Example
 
 1. We start with the following assumptions:
     - We follow the example of the asset interest rates and all its parameters.
     - The outstanding stable token amount is also uUSD 1,000,000.
-    - The interest rate spread per second is 2^-31 (about 4.65E-10)
-    - As a consequence, the liability interest rate per second is 2.02E-09 (roughly 6.54% per annum).
-2. During the course of the four hours (14,400 seconds), the total change in libilities though the liability rate on the platform will be roughly uUSD 29.03, resulting in an outstanding stable token amount of roughly 1,029,030. 
+    - The interest rate spread per second is 3.16E-10.
+    - As a consequence, the liability interest rate per second is 1.89E-09 (roughly 6.04% per annum).
+2. During the course of the four hours (14,400 seconds), the total change in libilities though the liability rate on the platform will be roughly uUSD 26.87, resulting in an outstanding stable token amount of roughly 1,00,026.87. 
 3. The liability interest rate affects all oustanding stable tokens equally, there is no additional complexity as in the asset interest rates.
 
 ## Platform Interest Income
