@@ -19,13 +19,13 @@ As the interest rates are calculated by second, the actual numbers are very smal
 
 ## Asset Interest Rate 
 
-On a weekly basis the interest rate response is added to the previously applied interest rate. This result is then capped at 8.19E-9 and floored at 1.28E-10. In per annum terms these values are roughly equivalent to +29.4% and +0.4% respectively.
+On a weekly basis the interest rate response is added to the previously applied per second interest rate. This result is then capped at 8.19E-9 and floored at 1.28E-10. In per annum terms these values are roughly equivalent to +29.4% and +0.4% respectively.
 
 The benefit of this two-step approach is that a resulting equilibrium interest rate can be found by the algorithm without the need to know in advance what it is or the equilibrium needing to be static.
 
 ## Liability Interest Rate
 
-The liability interest rate is roughly 1% p.a. higher than the asset interest rate. It is capped at 8.512E-9 and floored at 4.44E-10. In per annum terms these values are roughly equivalent to +30.7% and +1.4% respectively.
+The per second liability interest rate is 3.16E-10 (roughly 1% p.a.) higher than the asset interest rate. On a weekly basis the interest rate response is added to the previously applied per second interest rate. The liability interest rate is capped at 8.512E-9 and floored at 4.44E-10. In per annum terms these values are roughly equivalent to +30.7% and +1.4% respectively.
 
 ## Translation Interest Rates 
 
