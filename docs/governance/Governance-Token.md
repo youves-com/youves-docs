@@ -21,6 +21,7 @@ Governance tokens are awarded at no cost to minters based upon the amount of min
 
 <img alt="YOU Token Availability Per Week" src={useBaseUrl("/img/you_token_availability_per_week.svg")} />
 
+## Availability Schedule
 
 |52-week period|YOU Tokens <br/>per Week <br/>Rest of World|YOU Tokens <br/>per Week <br/>ubinetic|YOU Tokens <br/>per Week <br/>Total|YOU Tokens <br/>aggregated <br/>Rest of World|YOU Tokens <br/>aggregated <br/>ubinetic|YOU Tokens <br/>aggregated <br/>Total|
 |:---|:---|:---|:---|:---|:---|:---|
