@@ -15,7 +15,7 @@ The weekly available YOU token number is reduced by 50% after every 52 week span
 
 The total number of governance tokens in existence is finite and will asymptotically approach 4,680,000. 
 
-Governance tokens are awarded at no cost to minters based upon the amount of minters' locked-up collateral. They can be solicited by minters in intervals of their choice. Minters have, however, no obligation to actually collect them. Unclaimed governance tokens have no expiration date and minters can claim them even years later.
+Governance tokens are awarded at no cost to minters based upon the amount of minters' outstanding stable tokens. They can be solicited by minters in intervals of their choice. Minters have, however, no obligation to actually collect them. Unclaimed governance tokens have no expiration date and minters can claim them even years later.
 
 <img alt="YOU Token Availability Aggregated" src={useBaseUrl("/img/you_token_availability_aggregated.svg")} />
 
