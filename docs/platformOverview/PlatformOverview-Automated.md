@@ -42,5 +42,5 @@ An example can be found in the [holder conversion right](/syntheticAssets/stable
 
 ## Stability Mechanism
 
-This is currently not yet in use.
+This is not yet in use.
 
