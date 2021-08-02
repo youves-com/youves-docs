@@ -1,0 +1,46 @@
+---
+title: Platform Mechanisms Affecting Balances
+---
+
+A lot of effort was put into making the features of the platform understandable for everyday users. However, some specific aspects may need additional explanations, as from a user's perspective, the behaviour may not be as expected. 
+
+Below is a short list of mechanisms which have previously caused questions.
+
+## Step In / Liquidation
+
+> Both outstanding stable tokens and locked collateral in my vault are lower than before.
+
+
+The user's collateral in a vault is exposed to the risk of loss. In case the [collateral ration](/collateralManagement/Collateral-Management-Details#terms) drops to the [emergency collateral ratio](/collateralManagement/Collateral-Management-Details#terms), the [step in mechanism / liquidation](/collateralManagement/Collateral-Management-Details#terms) of the [collateral management](/collateralManagement/Collateral-Management-Details) can be activated by another user. This user can post and immediately burn stable tokens in the vault and gets a bonus out of the excess collateral of the vault. 
+
+### Example
+
+An example can be found in the [collateral management example](/collateralManagement/Collateral-Management-Example#step-in-numerical-example).
+
+
+## Minter Conversion Right
+
+> uUSD disappearing from the savings pool.
+
+The [user conversion rights](/syntheticAssets/stableTokens/incentiveFeatures/userConversionRights/User-Conversion-Introduction) can trigger an involuntary exchange of digital assets. In the case of the [minter conversion right](/syntheticAssets/stableTokens/incentiveFeatures/userConversionRights/Minter-Conversion-Right#minter-conversion-right) a minter can buy back and immediately burn stable tokens staked in the [savings pool / minter conversion pool](/syntheticAssets/stableTokens/incentiveFeatures/userConversionRights/Minter-Conversion-Right#minter-conversion-pool) in exchange for tez at an implied rate of 1.25 uUSD/USD. 
+
+### Example
+
+An example can be found in the [minter conversion right](/syntheticAssets/stableTokens/incentiveFeatures/userConversionRights/Minter-Conversion-Right).
+
+
+## Holder Conversion Right
+
+> Both outstanding stable tokens and locked collateral in my vault are lower than before.
+
+The [user conversion rights](/syntheticAssets/stableTokens/incentiveFeatures/userConversionRights/User-Conversion-Introduction) can trigger an involuntary exchange of digital assets. In the case of the [holder conversion right](/syntheticAssets/stableTokens/incentiveFeatures/userConversionRights/Holder-Conversion-Right), a holder of uUSD can exchange uUSD against tez collateral from a vault at an implied rate of uUSD/USD 0.9375. The uUSD are immediately burned in the vault and the tez are taken out of the released collateral.  
+
+### Example 
+
+An example can be found in the [holder conversion right](/syntheticAssets/stableTokens/incentiveFeatures/userConversionRights/Holder-Conversion-Right).
+
+
+## Stability Mechanism
+
+This is currently not yet in use.
+

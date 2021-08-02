@@ -6,9 +6,10 @@ module.exports = {
       label: "Platform Overview",
       items: [
         "platformOverview/PlatformOverview-Introduction",
-        "platformOverview/PlatformOverview-Details",
         "platformOverview/PlatformOverview-Revenues",
         "platformOverview/PlatformOverview-Features",
+        "platformOverview/PlatformOverview-Automated",
+        "platformOverview/PlatformOverview-Details",
         
         //"platformOverview/Stability-Mechanism",
       ],
