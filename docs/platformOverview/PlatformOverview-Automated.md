@@ -18,18 +18,18 @@ The user's collateral in a vault is exposed to the risk of loss. In case the [co
 An example can be found in the [collateral management example](/collateralManagement/Collateral-Management-Example#step-in-numerical-example).
 
 
-## Minter Conversion Right
+## Bailout / Minter Conversion Right {#minter-converion-right}
 
 > uUSD disappearing from the savings pool.
 
-The [user conversion rights](/syntheticAssets/stableTokens/incentiveFeatures/userConversionRights/User-Conversion-Introduction) can trigger an involuntary exchange of digital assets. In the case of the [minter conversion right](/syntheticAssets/stableTokens/incentiveFeatures/userConversionRights/Minter-Conversion-Right#minter-conversion-right) a minter can buy back and immediately burn stable tokens staked in the [savings pool / minter conversion pool](/syntheticAssets/stableTokens/incentiveFeatures/userConversionRights/Minter-Conversion-Right#minter-conversion-pool) in exchange for tez at an implied rate of 1.25 uUSD/USD. 
+The [user conversion rights](/syntheticAssets/stableTokens/incentiveFeatures/userConversionRights/User-Conversion-Introduction) can trigger an involuntary exchange of digital assets. In the case of the [bailout / minter conversion right](/syntheticAssets/stableTokens/incentiveFeatures/userConversionRights/Minter-Conversion-Right#minter-conversion-right) a minter can buy back and immediately burn stable tokens staked in the [savings pool / minter conversion pool](/syntheticAssets/stableTokens/incentiveFeatures/userConversionRights/Minter-Conversion-Right#minter-conversion-pool) in exchange for tez at an implied rate of 1.25 uUSD/USD. 
 
 ### Example
 
-An example can be found in the [minter conversion right](/syntheticAssets/stableTokens/incentiveFeatures/userConversionRights/Minter-Conversion-Right).
+An example can be found in the [bailout / minter conversion right](/syntheticAssets/stableTokens/incentiveFeatures/userConversionRights/Minter-Conversion-Right).
 
 
-## Holder Conversion Right
+## Holder Conversion Right {#holder-converion-right}
 
 > Both outstanding stable tokens and locked collateral in my vault are lower than before.
 
