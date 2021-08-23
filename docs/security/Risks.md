@@ -37,14 +37,15 @@ At the same time the computational limits of smart contracts create a strong inc
 Minters run the risk that holders of stable tokens ask them to deliver collateral in the value of the holder's conversion right strike price times the number of stable tokens exercised by the holder which is below the target price. Right before exercising the conversion right, the stable token will likely be worth less than the strike price, so the selected minter will probably pay more for the stable token than the prevailing market price.
 
 
-### Risk of Minter Conversion Right for Stable Token Stakers  
+### Risk of Bailout / Minter Conversion Right for Stable Token Stakers  
 
 Holders of stable tokens that choose to stake them in the monitor conversion pool run the risk that a minter will exercise its conversion right. As a result, holders then have to deliver stable tokens against collateral in the value of the minter's conversion right strike price times the number of the minter's stable tokens. Right before exercising the conversion right, the stable token will likely be worth more than the strike price, so the selected holder will probably receive less for its stable tokens than the prevailing market price.
 
 
 ### Governance Token Staker Risk
 
-Holders of governance tokens that choose to stake their governance tokens in the bailout mechanism run the risk of losing some or all of their staked governance tokens in case the bailout mechanism gets activated.
+This is not yet implemented.
+[//]: # (Holders of governance tokens that choose to stake their governance tokens in the bailout mechanism run the risk of losing some or all of their staked governance tokens in case the bailout mechanism gets activated.)
 
 
 ### Liquidation Risk

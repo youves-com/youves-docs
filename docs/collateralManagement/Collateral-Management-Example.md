@@ -55,7 +55,7 @@ Finally, the collateral FX moves down again, so that the collateral ratio is obs
     - The initial XTZ/USD exchange rate was at 3.0.
     - Minter a posted XTZ 100 into a vault. The equivalent value of the XTZ collateral in USD is 300. 
     - Minter a minted uUSD 100, attaining a collateral ratio of 300%.
-    - We ignore the growth of outstanding stable tokens through the liability interest rate for simplicity, so the outstanding stable tokens remain at 300.
+    - We ignore the growth of outstanding stable tokens through the liability interest rate for simplicity, so the outstanding stable tokens remain at 100.
     - Over time, the XTZ/USD exchange rate drops to 2.0, implying a collateral ratio of 200%, which is at the emergency level.
     - This triggers the vault to be open for a step in.
     - Minter a is late in reacting to the state of the vault, so party b steps in.
