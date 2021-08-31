@@ -43,7 +43,7 @@ The collateral FX moves now such that the collateral ratio is observed breaching
 
 <img alt="collateral story 5" src="/img/collateral_story_5.svg"/>
 
-Finally, the collateral FX moves down again, so that the collateral ratio is observed to breach the target collateral level to the downside. This does not change the state of the vault. It is not open for a step in.
+Finally, the collateral FX moves down again, so that the collateral ratio is observed to breach the target collateral level to the downside. This does not change the state of the vault. It is not open for a step in. 
 
 <img alt="collateral story 6" src="/img/collateral_story_6.svg"/>
 
