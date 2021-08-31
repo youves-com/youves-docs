@@ -1,8 +1,10 @@
 
 
-The following instances of stable tokens are available. 
+The following instances of youves tracker tokens are available. 
 
 |Ticker|Tracked Underlying|Target Price|
 |:---|:---|:---|
 |uUSD|The U.S. Dollar (USD), the official currency of United States of America|The price of one uUSD measured in USD aims to be 1.0.|
+|uDEFI|The ubinetic Decentralised Finance Index (DEFI), the ubinetic index tracking five major decentralised finance tokens.|The price of one uDEFI measured in DEFI aims to be 1.0.|
+
 

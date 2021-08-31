@@ -138,9 +138,9 @@ Minted synthetic products can be transferred, bought and sold without any restri
 
 #### Intro
 
-The stable token template is an algorithmically managed token with a soft peg to a reference value. Stable Tokens are backed by an amount of eligible collateral which is dynamically managed to maintain in excess of the notional value of the outstanding tokens.
+The youves tracker token template is an algorithmically managed token with a soft peg to a reference value. Stable Tokens are backed by an amount of eligible collateral which is dynamically managed to maintain in excess of the notional value of the outstanding tokens.
 
-The stable tokens are fungible and perpetual.
+The youves tracker tokens are fungible and perpetual.
 
 
 #### Instances of Stable Tokens
@@ -169,7 +169,7 @@ The stable tokens are fungible and perpetual.
 
 #### Embedded Options
 
-The embedded options aim to prevent the stable token from moving too far from its target price. Also in case the price does move further, both minters and holders have the option to close out their positions at fixed prices. 
+The embedded options aim to prevent the youves tracker token from moving too far from its target price. Also in case the price does move further, both minters and holders have the option to close out their positions at fixed prices. 
 
 
 ##### Options Pool
@@ -199,7 +199,7 @@ Besides the protection from low prices, the Holder Put Option also serves as a m
 
 #### Interest Rates
 
-The interest rate feature aims to fine tune the supply and demand and thereby the exchange rate of the stable tokens to closely match the target rate. There is an interest rate applied to the balances of the Holders of Stable Tokens and a lower interest rate is applied to the balances of Outstanding Stable Tokens of Vaults.
+The interest rate feature aims to fine tune the supply and demand and thereby the exchange rate of the youves tracker tokens to closely match the target rate. There is an interest rate applied to the balances of the Holders of Stable Tokens and a lower interest rate is applied to the balances of Outstanding Stable Tokens of Vaults.
 
 
 ##### Interest Rate Response
@@ -229,7 +229,7 @@ The interest rate calculation on Outstanding Stable Token Amounts is applied to 
 ##### Interest Rate Spread
 
 
-### The platform earns the spread between the interest rate applied to outstanding Stable Tokens on a vault and the interest rate applied to the balances of holders of stable tokens. This spread is collected by the platform weekly. Potential costs are deducted from the revenues to get the profit. This profit is then traded at an appropriate DEX for YOU Governance Tokens, these acquired Governance Tokens are subsequently distributed to the participants in the Bail Out Fund.
+### The platform earns the spread between the interest rate applied to outstanding Stable Tokens on a vault and the interest rate applied to the balances of holders of youves tracker tokens. This spread is collected by the platform weekly. Potential costs are deducted from the revenues to get the profit. This profit is then traded at an appropriate DEX for YOU Governance Tokens, these acquired Governance Tokens are subsequently distributed to the participants in the Bail Out Fund.
 
 
 ## Collateral Management
@@ -339,7 +339,7 @@ XTZ
 
 #### Dynamically Managed 
 
-Each uUSD stable token is over-collateralized with a . 
+Each uUSD youves tracker token is over-collateralized with a . 
 
 The Collateral is the 
 

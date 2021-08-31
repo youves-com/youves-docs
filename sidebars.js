@@ -40,7 +40,7 @@ module.exports = {
         },
         {
           type: "category",
-          label: "Stable Tokens",
+          label: "Stable Tokens / Tracker Tokens",
           items: [
             "syntheticAssets/stableTokens/StableToken-Introduction",
             "syntheticAssets/stableTokens/Instances-of-Stable-Tokens",
@@ -105,6 +105,7 @@ module.exports = {
         "marketsAndData/Quotation-Conventions",
         "marketsAndData/Oracles",
         "marketsAndData/Exchanges",
+        "marketsAndData/Indices",
       ],
       collapsed: true,
     },

@@ -21,7 +21,7 @@ Great care has been put into the design and functioning of the platform. It cann
 
 Markets in crypto currencies are volatile and an exposure to these assets is inherently risky.
 
-Using a vault to mint and sell stable tokens allows for the build-up of leverage in the underlying collateral. This leverage will amplify both positive and negative market movements.
+Using a vault to mint and sell youves tracker tokens allows for the build-up of leverage in the underlying collateral. This leverage will amplify both positive and negative market movements.
 
 There is a risk of gap events in the price of the involved assets, meaning that the prices could experience sudden material, discontinuous and adverse changes. These kinds of changes could prove to be too fast and too large for the safety measures of the platform to react.
 
@@ -34,12 +34,12 @@ At the same time the computational limits of smart contracts create a strong inc
 
 ### Risk of Holder Conversion Rights for Minters
 
-Minters run the risk that holders of stable tokens ask them to deliver collateral in the value of the holder's conversion right strike price times the number of stable tokens exercised by the holder which is below the target price. Right before exercising the conversion right, the stable token will likely be worth less than the strike price, so the selected minter will probably pay more for the stable token than the prevailing market price.
+Minters run the risk that holders of youves tracker tokens ask them to deliver collateral in the value of the holder's conversion right strike price times the number of youves tracker tokens exercised by the holder which is below the target price. Right before exercising the conversion right, the youves tracker token will likely be worth less than the strike price, so the selected minter will probably pay more for the youves tracker token than the prevailing market price.
 
 
 ### Risk of Bailout / Minter Conversion Right for Stable Token Stakers  
 
-Holders of stable tokens that choose to stake them in the monitor conversion pool run the risk that a minter will exercise its conversion right. As a result, holders then have to deliver stable tokens against collateral in the value of the minter's conversion right strike price times the number of the minter's stable tokens. Right before exercising the conversion right, the stable token will likely be worth more than the strike price, so the selected holder will probably receive less for its stable tokens than the prevailing market price.
+Holders of youves tracker tokens that choose to stake them in the monitor conversion pool run the risk that a minter will exercise its conversion right. As a result, holders then have to deliver youves tracker tokens against collateral in the value of the minter's conversion right strike price times the number of the minter's youves tracker tokens. Right before exercising the conversion right, the youves tracker token will likely be worth more than the strike price, so the selected holder will probably receive less for its youves tracker tokens than the prevailing market price.
 
 
 ### Governance Token Staker Risk
@@ -55,12 +55,12 @@ Minters need to maintain adequate collateral levels in vaults, otherwise they ru
 
 ### Underlying Reference Asset Risk
 
-Depending on their nature, reference assets of a stable token may experience strong adverse price movements driven by regulatory action or, in case of crypto assets, because of software errors. This price move will be reproduced by the stable token.
+Depending on their nature, reference assets of a youves tracker token may experience strong adverse price movements driven by regulatory action or, in case of crypto assets, because of software errors. This price move will be reproduced by the youves tracker token.
 
 
 ### Tracking Risk
 
-The stable token has a soft peg and it does not guarantee to track the target price exactly at all times. Even though there are mechanisms in place which aim to facilitate close tracking, the value may diverge above or below the target price for extended periods of time.
+The youves tracker token has a soft peg and it does not guarantee to track the target price exactly at all times. Even though there are mechanisms in place which aim to facilitate close tracking, the value may diverge above or below the target price for extended periods of time.
 
 
 ### Smart Contract Risk
