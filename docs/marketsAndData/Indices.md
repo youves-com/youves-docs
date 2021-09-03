@@ -2,6 +2,7 @@
 title: Indices
 ---
 
+
  
 |#|Name|Description|Index Type|
 |:---|:---|:---|:---|
@@ -18,17 +19,15 @@ The DEFI Index aims to reflect the performance of the decentralised finance spac
 
 Semi-annually
 
-#### Observation Dates
+#### Rebalancing Datetimes
 
-|#|Date|
-|:---|:---|
-|1|2021-09-01 10:00|
-|2|2022-03-01 10:00|
-|3|2022-09-01 10:00|
-|4|2023-03-01 10:00|
-|5|2023-09-01 10:00|
-|6|2024-03-01 10:00|
-|...|...|
+The observation and the rebalancing happen at the same time.
+
+The observation happens on coinmarketcap.com.
+
+The rebalancing time is 10:00 UTC.
+The rebalancing dates are the (10) September and (10) March in each year, starting from the 10 September 2021.
+
 
 ### Index Constituents 
 
@@ -50,22 +49,22 @@ The current constituents are the following.
 
 #### Change of Constituents and/or Number of Constituents
 
-The youves governance process can alter the index composition.
+The youves governance process can alter the index composition. Indices can be added, removed or replaced.
 
 ### Building Methodology
 
 The index will be rebalanced semi-annually, or ad hoc in case there is the need.
-Each rebalancing defines a new series $s$ with the timestap $t$ of the rebalancing. $t=j-1$ signifies the rebalancing immediately previous to $t=j$.
+Each rebalancing defines a new series $s$ with the timestap $j$ of the rebalancing. $t=j_previous$ signifies the rebalancing immediately previous to $t=j$.
 
     Index[t=ti,s=j]
 
 #### Constituent Weights
 
-On a rebalancing date $s=j$, the parameters for constituent $a=i$ are calculated as follows.
+On a rebalancing datetime $s=j$, the parameters for constituent $a=i$ are calculated as follows.
 
     market_capitalisation[s=j, a=i] = outstanding_number_tokens[s=j, a=i] * price_of_token[s=j, a=i]
     total_market_capitalisation[s=j] = $\sum_{i} market_capitalisation[s=j, a=i]$ 
-    initial_weight[s=j, a=i] = market_capitalisation[s=j, a=i] / total_market_capitalisation[s=j]
+    rebalanced_weight[s=j, a=i] = market_capitalisation[s=j, a=i] / total_market_capitalisation[s=j]
     
     normalised_number_tokens[s=j, a=i] = outstanding_number_tokens[s=j, a=i] / total_market_capitalisation[s=j]
 
@@ -85,14 +84,14 @@ The performance of asset a=i on date t=ti is defined as follows. The current ser
 
     performance_of_token[t=ti, s=j, a=i] = price_of_token[t=ti, a=i] / price_of_token[t=j, a=i] - 1
 
-The index value on any date t=j+d, d days after the last rebalancing j is defined as follows.
+The index value on any date t=ti is defined as follows. The current series is $j$.
 
-    Index[t=j+d, s=j] = Index[t=j+d, s=j] * $\sum_{i} normalised_number_tokens[t=j, a=i] * performance_of_token[t=ti, s=j, a=i]$
+    Index[t=ti, s=j] = Index[t=j, s=j] * $\sum_{i} normalised_number_tokens[t=j, a=i] * performance_of_token[t=ti, s=j, a=i]$
 
 #### Subsequent Observation Date
-At each subsequent observation date $j$ the index value is defined as
+At each subsequent observation date $j$ the index value of the new series is set to the value of the old series.
 
-    Index[t=j, s=j] = Index[t=j, s=j-1]
+    Index[t=j, s=j] = Index[t=j, s=j_previous]
 
 
 ## Exception Handling
