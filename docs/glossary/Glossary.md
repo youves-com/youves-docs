@@ -7,7 +7,7 @@
 
 <table>
   <tr><th>Term</th><th>Description</th></tr>
-  <tr id="baker"><td>baker, baking</td><td>Validators of the Tezos blockchain are called bakers; baking XTZ means staking in the Tezos context.</td></tr>
+  <tr id="baker"><td>baker, baking</td><td>Validators of the Tezos blockchain are called bakers; baking tez means staking in the Tezos context.</td></tr>
   <tr id="burn"><td>burn</td><td>To delete or terminate existing tokens.</td></tr>
   <tr id="claim"><td>claim</td><td>Activity required to request tokens from a smart contract.</td></tr>
   <tr id="collateral"><td>collateral</td><td>Assets pledged in youves vaults as security for the value of the minted and outstanding synthetic assets.</td></tr>

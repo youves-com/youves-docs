@@ -3,12 +3,12 @@ title: Applied Interest Rates
 ---
 import useBaseUrl from "@docusaurus/useBaseUrl";
 
-Each youves tracker token has its own set of asset and liability interest rates, which are calculated as explained in [interest rate response](./Interest-Rate-Response).
+Each youves tracker token has its own set of asset and liability interest rates, which are calculated as explained in [interest rate response](/syntheticAssets/stableTokens/incentiveFeatures/interestRates/Interest-Rate-Response).
 
 ## Asset Interest Rates
 
-An asset interest rate is applied to the balance of each youves tracker token. The asset interest rate is the result of the calculation explained in [interest rate response](./Interest-Rate-Response). 
-In order to earn the interest rate on their tracker token balances, holders have to stake them in the [savings pool / minter conversion pool](../userConversionRights/Minter-Conversion-Right).  
+An asset interest rate is applied to the balance of each youves tracker token. The asset interest rate is the result of the calculation explained in [interest rate response](/syntheticAssets/stableTokens/incentiveFeatures/interestRates/Interest-Rate-Response). 
+In order to earn the interest rate on their tracker token balances, holders have to stake them in the [savings pool / minter conversion pool](/syntheticAssets/stableTokens/incentiveFeatures/userConversionRights/Minter-Conversion-Right).  
 The application of the rate is done in two steps: At first it is applied to all youves tracker tokens of one type on the platform. Each time the interest amount is calculated, it is made available to holders who have staked youves tracker tokens of that type in the savings pool to which the rate will apply. 
 
 ### Example

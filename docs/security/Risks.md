@@ -1,3 +1,7 @@
+---
+title: Risks
+---
+
 ### Introduction
 
 youves is a novel and experimental software platform with a considerable complexity. With the youves governance mechanisms, the platform will be improved and strengthened on an ongoing basis. Please note that you assume all risks in connection with your access and use of the platform, its features and functionalities. If you are a resident of the United States of America, you may not access the platform.

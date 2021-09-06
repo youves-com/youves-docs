@@ -62,7 +62,7 @@ Each rebalancing defines a new series $s$ with the timestap $j$ of the rebalanci
 
 On a rebalancing datetime $s=j$, the parameters for constituent $a=i$ are calculated as follows.
 
-    market_capitalisation[s=j, a=i] = outstanding_number_tokens[s=j, a=i] * price_of_token[s=j, a=i]
+    market_capitalization[s=j, a=i] = outstanding_number_tokens[s=j, a=i] * price_of_token[s=j, a=i]
     total_market_capitalisation[s=j] = $\sum_{i} market_capitalisation[s=j, a=i]$ 
     rebalanced_weight[s=j, a=i] = market_capitalisation[s=j, a=i] / total_market_capitalisation[s=j]
     
@@ -89,7 +89,7 @@ The index value on any date t=ti is defined as follows. The current series is $j
     Index[t=ti, s=j] = Index[t=j, s=j] * $\sum_{i} normalised_number_tokens[t=j, a=i] * performance_of_token[t=ti, s=j, a=i]$
 
 #### Subsequent Observation Date
-At each subsequent observation date $j$ the index value of the new series is set to the value of the old series.
+At each subsequent rebalancing date $j$ the index value of the new series is set to the value of the old series $j_previous$.
 
     Index[t=j, s=j] = Index[t=j, s=j_previous]
 

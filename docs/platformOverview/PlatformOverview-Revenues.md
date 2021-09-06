@@ -4,13 +4,13 @@ title: Platform Revenues, Expenses and Profits
 
 ## Revenues
 
-The platform collects fees from its users as a result of different events and transactions. When [minting](/syntheticAssets/lifecycle/Minting-and-Burning/) youves tracker tokens, 1.5625% of the price of the minted youves tracker token is deducted from the minter's wallet (in tracker tokens). Furthermore, the platform applies an [interest rate](/syntheticAssets/stableTokens/incentiveFeatures/interestRates/Interest-Rate-Introduction) on both the outstanding youves tracker tokens of minters and also on the youves tracker token balance of holders. The interest rate on the outstanding youves tracker tokens is roughly 1.00% per annum higher than the interest rate on the holders' youves tracker token balance. This difference is claimed by the platform on a regular basis.
+The platform collects fees from its users as a result of different events and transactions. When [minting](/syntheticAssets/stableTokens/lifecycle/Minting-and-Burning/) youves tracker tokens, 1.5625% of the price of the minted youves tracker token is deducted from the minter's wallet (in tracker tokens). Furthermore, the platform applies an [interest rate](/syntheticAssets/stableTokens/incentiveFeatures/interestRates/Interest-Rate-Introduction) on both the outstanding youves tracker tokens of minters and also on the youves tracker token balance of holders. The interest rate on the outstanding youves tracker tokens is roughly 1.00% per annum higher than the interest rate on the holders' youves tracker token balance. This difference is claimed by the platform on a regular basis.
 
 The fees are incorporated in the profit calculation whenever they are recognised by the platform. The minting fee is recognized at the act of minting. The amount of interest difference is recognized whenever the platform updates its interest rate calculation. 
 
 ## Expenses
 
-Expenses incurred by the platform predominantly consist of blockchain related fees for gas and storage when updating the smart contracts on calculation requests originating from the platform, other expenses are the costs of running and maintaining the frontend. Currently, these expenses are covered by the developer of the platform. This may change in the future.
+Expenses incurred by the platform predominantly consist of blockchain related fees for gas and storage when updating the smart contracts on calculation requests originating from the platform, other expenses are the costs of running and maintaining the frontend. Currently, these expenses are covered by the developer of the platform ([ubinetic AG](https://ubinetic.com/)). This may change in the future.
 
 ## Profits
 
