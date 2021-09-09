@@ -78,3 +78,7 @@ There is a risk of user-initiated errors. The platform cannot reverse transactio
 There is the risk of malicious hack attacks on the platform's smart contracts.
 
 Furthermore, the platform works with economic incentives to encourage certain user behaviour. In theory, a malicious operator with access to large funds and no intention of making money could ignore the incentive structure of the platform and create unintended outcomes.
+
+### Governance Risk
+
+Currently there is a governance process in place, which is controlled by a group of keyholders that have an interest in the success of the platform. One key is held by ubinetic AG and six keys by six parties that are independent of ubinetic AG. This process is decentralised to an extent. However, it is less transparent and more centralised than a process using voting via governance tokens. It is planned to change to such a process with governance tokens, once a sufficiently large amount of YOU tokens have been claimed.
