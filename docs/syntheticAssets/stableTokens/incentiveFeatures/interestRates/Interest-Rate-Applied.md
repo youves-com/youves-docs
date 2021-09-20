@@ -13,7 +13,7 @@ The application of the rate is done in two steps: At first it is applied to all 
 1. We start with the following assumptions:
     - The current total amount of stable token balances is uUSD 1,000,000. 
     - The asset interest rate per second is 1.55E-09 (roughly 5% per annum). 
-    - A fraction of 25% of all stable tokens (uUSD 25,000) is put into the savings pool for saving.
+    - A fraction of 25% of all stable tokens (uUSD 250,000) is put into the savings pool for saving.
     - Finally the observed time period is four hours.
 2. During the course of these four hours (14,400 seconds), the total asset interest rate income on the platform will be roughly uUSD 22.32. This interest income is available for savers in the platform.
 3. During this hour only the fraction of 25% of all stable tokens are put into the savings pool for saving. Therefore the interest rate income of uUSD 22.32 will be available for claim by the savers in the pool.
