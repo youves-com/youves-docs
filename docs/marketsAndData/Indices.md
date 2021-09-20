@@ -86,7 +86,7 @@ The performance of asset a=i on date t=ti is defined as follows. The current ser
 
 The index value on any date t=ti is defined as follows. The current series is $j$.
 
-    Index[t=ti, s=j] = Index[t=j, s=j] * $\sum_{i} normalised_number_tokens[t=j, a=i] * performance_of_token[t=ti, s=j, a=i]$
+    Index[t=ti, s=j] = Index[t=j, s=j] * $\sum_{i} normalised_number_tokens[t=j, a=i] * (performance_of_token[t=ti, s=j, a=i] + 1)$
 
 #### Subsequent Observation Date
 At each subsequent rebalancing date $j$ the index value of the new series is set to the value of the old series $j_previous$.
