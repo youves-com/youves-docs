@@ -49,7 +49,7 @@ The current constituents are the following.
 
 #### Change of Constituents and/or Number of Constituents
 
-The youves governance process can alter the index composition. Indices can be added, removed or replaced.
+The youves governance process can alter the index composition. Constituents can be added, removed or replaced.
 
 ### Building Methodology
 
@@ -72,9 +72,9 @@ On a rebalancing datetime $s=j$, the parameters for constituent $a=i$ are calcul
 #### Initial Rebalancing Date
 
 The index has a composition
-The initial index value on t=0, the $Index[t=0,]$ will be 100.
+The initial index value on t=0, the $Index[t=0,]$ will be 1 tez.
 
-    Index[t=0, s=0] = 100 
+    Index[t=0, s=0] = 1 tez. 
 
 The market_capitalisation[s=0, a=i],  total_market_capitalisation[s=0] and weight[s=j, a=i] are as described in constituent weights.
 
