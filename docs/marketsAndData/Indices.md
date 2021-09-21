@@ -49,7 +49,7 @@ The current constituents are the following.
 
 #### Change of Constituents and/or Number of Constituents
 
-The youves governance process can alter the index composition. Indices can be added, removed or replaced.
+The youves governance process can alter the index composition. Constituents can be added, removed or replaced.
 
 ### Building Methodology
 
