@@ -2,11 +2,14 @@
 
 The following decentralized exchanges are currently available as price providers. The platform neither owns nor controls these DEXs and does not represent or warrant their quality.
 
-|#|DEX Name|URL|FX Pair[^1]|Quotation in line with convention|
-|:---|:---|:---|:---|:---|
-|1|Quipuswap|https://quipuswap.com/swap?from=tez&to=KT1LyYJFY3cEVV3Li7v9FS6LX5P6BuWDMmkQ_0|XTZ/uUSD|y|
-|2|Quipuswap|https://quipuswap.com/swap?from=tez&to=KT1RtMj6Pj38jr4shN5HtrwV9YX5CPCJwehj_0|XTZ/YOU|y|
+|#|DEX Name|URL|FX Pair[^1]|
+|:---|:---|:---|:---|
+|1|Quipuswap|https://quipuswap.com/swap?from=tez&to=KT1XRPEPXbZK25r3Htzp2o1x7xdMMmfocKNW_0 https://quipuswap.com/swap?from=KT1XRPEPXbZK25r3Htzp2o1x7xdMMmfocKNW_0&to=tez |XTZ/uUSD|
+|2|Quipuswap|https://quipuswap.com/swap?from=tez&to=KT1Xobej4mc6XgEjDoJoHtTKgbD1ELMvcQuL_0 https://quipuswap.com/swap?from=KT1Xobej4mc6XgEjDoJoHtTKgbD1ELMvcQuL_0&to=tez |XTZ/YOU|
+|3|Plenty|https://www.plentydefi.com/swap?from=PLENTY&to=uUSD https://www.plentydefi.com/swap?from=uUSD&to=PLENTY |PLENTY/uUSD|
 
-During the testing phase, make sure you are on 'Florencenet'.
+
+
+Make sure you are on 'Tezos Mainnet'.
 
 [^1] The "/" of an FX pair does not imply a division in the stated order. The quotation is number of units of num&eacute;raire (after the "/") per one unit of asset (before the "/") as is standard in foreign exchange markets.
