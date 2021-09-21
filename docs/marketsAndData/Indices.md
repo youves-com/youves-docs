@@ -25,8 +25,8 @@ The observation and the rebalancing happen at the same time.
 
 The observation happens on coinmarketcap.com.
 
-The rebalancing time is 10:00 UTC.
-The rebalancing dates are the (10) September and (10) March in each year, starting from the 10 September 2021.
+The rebalancing time is 08:00 UTC.
+The rebalancing dates are the 21 September and 21 March in each year, starting from the 21 September 2021.
 
 
 ### Index Constituents 
@@ -39,13 +39,23 @@ The Index is currently set up to contain five constituents.
 
 The current constituents are the following.
 
-|#|Name|Project|Market Capitalisation|Weight |
-|:---|:---|:---|:---|:---|
-|1|UNI |[Uniswap](https://uniswap.org/)| |35|
-|2|LINK|[Chainlink](https://chain.link/)||30|
-|3|LUNA|[Terra](https://www.terra.money/)||25|
-|4|AAVE|[AAVE](https://aave.com/)||20|
-|5|CAKE|[PancakeSwap](https://pancakeswap.finance/)||15|
+|#|Name|Project|
+|:---|:---|:---|
+|1|UNI |[Uniswap](https://uniswap.org/)|
+|2|LINK|[Chainlink](https://chain.link/)|
+|3|LUNA|[Terra](https://www.terra.money/)|
+|4|AAVE|[AAVE](https://aave.com/)|
+|5|CAKE|[PancakeSwap](https://pancakeswap.finance/)|
+
+#### Period Start Weights
+
+|Date|LUNA|UNI|AAVE|LINK|CAKE|
+|:---|:---|:---|:---|:---|:---|
+|2021-09-21| 26.38%| 29.69%| 9.06%| 24.86%| 10.02%|
+|2022-03-21||||||
+|2022-09-21||||||
+|2023-03-21||||||
+|2023-09-21||||||
 
 #### Change of Constituents and/or Number of Constituents
 
