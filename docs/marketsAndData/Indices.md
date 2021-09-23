@@ -2,7 +2,6 @@
 title: Indices
 ---
 
-
  
 |#|Name|Description|Index Type|
 |:---|:---|:---|:---|
@@ -49,13 +48,14 @@ The current constituents are the following.
 
 #### Period Start Weights
 
-|Date|LUNA|UNI|AAVE|LINK|CAKE|
+|Date|AAVE|CAKE|LINK|LUNA|UNI|
 |:---|:---|:---|:---|:---|:---|
-|2021-09-21| 26.38%| 29.69%| 9.06%| 24.86%| 10.02%|
+|2021-09-21| 9.06%| 10.02%| 24.86%| 26.38%| 29.69%|
 |2022-03-21||||||
 |2022-09-21||||||
 |2023-03-21||||||
 |2023-09-21||||||
+
 
 #### Change of Constituents and/or Number of Constituents
 
@@ -104,8 +104,3 @@ At each subsequent rebalancing date $j$ the index value of the new series is set
     Index[t=j, s=j] = Index[t=j, s=j_previous]
 
 
-## Exception Handling
-
-test 
-
-## General Governance
