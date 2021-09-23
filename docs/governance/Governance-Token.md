@@ -9,6 +9,8 @@ The platform includes the YOU governance token, which users of the platform may 
 
 ## Governance Token Claims
 
+*Currently there is a distinction between minters of uUSD and of uDEFI. The vaults for the uDEFI token will allow to opt-in on the [holder conversion right](/syntheticAssets/stableTokens/incentiveFeatures/userConversionRights/Holder-Conversion-Right). Those vaults that do not opt-in, will never be selected for a holder conversion and the collateral in the vault cannot be exchanged for outstanding tokens. However, these vaults will also not receive any YOU tokens. Any one vault can only do the opt-in decision once and it is non reversible. The below description is for uUSD vaults and uDEFI vaults that have opted in. In the future this will be harmnise between different tracker tokens.*
+
 There is a given number of governance tokens (YOU tokens) available that minters can claim every second. The number of available governance tokens is defined by a schedule. In the first 52 weeks after the launch of the platform 40,000 tokens can be claimed every week, this is equivalent to 0.066137566137 tokens per second. The time span is chosen as a multiple of 52 weeks, 364 days, i.e. roughly one year, to avoid weekly fractions and further complications with leap years. 
 An additional 12.50% of governance tokens are created and go to the developer ubinetic AG for the creation and maintenance of the platform in perpetuity. Initially this is 5,000 YOU tokens per week. 
 The weekly available YOU token number is reduced by 50% after every 52 week span. 
