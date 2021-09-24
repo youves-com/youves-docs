@@ -11,7 +11,7 @@ Currently the following Indices are available on the youves platform.
 
 ## Methodology
 
-Some of the methodology in here may be refined at a later stage. Possibly a rebalancing in several staps and also some clearly defined exception handling. in any case the changes will be clearly communicated and they will aim to be non-disruptive. 
+Some of the methodology in here may be refined at a later stage. Possibly a rebalancing in several steps and also some clearly defined exception handling. In any case the changes will be clearly communicated, and they will aim to be non-disruptive. 
 
 ### Rebalancing
 
