@@ -4,14 +4,14 @@ title: Collateral Management Explanations
 
 This section aims to illustrate the path dependent nature of the states of vaults. As smart contracts do not automatically run computation without off-chain input, the level of the collateral ratio needs to be actively calculated and observed through an action of a user in order to influence the state of a vault. Therefore, without a user interaction, the vault will not note if a certain collateral ratio is not observed.
 
-The [collateral ratio](./Collateral-Management-Details) in a vault is influenced by a number of factors: Posting and withdrawing collateral by the minter, baking rewards and changes in the collateral FX.
+The [collateral ratio](/syntheticAssets/stableTokens/collateralManagement/Collateral-Management-Details) in a vault is influenced by a number of factors: Posting and withdrawing collateral by the minter, baking rewards and changes in the collateral FX.
 
-Minters need to closely monitor the [collateral ratio](./Collateral-Management-Details) in order to retain adequate levels and avoid a [step in](./Collateral-Management-Details) by a third party. 
+Minters need to closely monitor the [collateral ratio](/syntheticAssets/stableTokens/collateralManagement/Collateral-Management-Details) in order to retain adequate levels and avoid a [step in](/syntheticAssets/stableTokens/collateralManagement/Collateral-Management-Details) by a third party. 
 
 In short the following rules apply:
 
-1. If the collateral ratio in a vault is observed by a user at or above the [target collateral ratio](./Collateral-Management-Details), then the vault is adequately collateralized and not open for step ins.
-2. If the collateral ratio in a vault is observed by a user at or below the [emergency collateral ratio](./Collateral-Management-Details), then the vault is NOT adequately collateralized and it is open for step ins.
+1. If the collateral ratio in a vault is observed by a user at or above the [target collateral ratio](/syntheticAssets/stableTokens/collateralManagement/Collateral-Management-Details), then the vault is adequately collateralized and not open for step ins.
+2. If the collateral ratio in a vault is observed by a user at or below the [emergency collateral ratio](/syntheticAssets/stableTokens/collateralManagement/Collateral-Management-Details), then the vault is NOT adequately collateralized and it is open for step ins.
 3. If the collateral ratio in a vault is observed by a user below the target collateral ratio and above the emergency collateral ratio, then the state of the vault depends on which of the two collateral ratios was last observed to be touched or breached. 
     - If the collateral ratio was last observed to be at or above the target collateral ratio, then the vault is adequately collateralized and not open for step ins.
     - If the collateral ratio was last observed to be at or below the emergency collateral ratio, then the vault is in NOT adequately collateralized and it is open for step ins.
@@ -22,7 +22,7 @@ In short the following rules apply:
 
 For this example, it is assumed that all moves in collateral ratio are caused by moves in collateral FX. 
 
-A vault starts with minting the maximum amount of stable tokens, the collateral FX is observed to move slightly up afterwards. 
+A vault starts with minting the maximum amount of youves tracker tokens, the collateral FX is observed to move slightly up afterwards. 
 
 <img alt="collateral story 1" src="/img/collateral_story_1.svg"/>
 
@@ -43,7 +43,7 @@ The collateral FX moves now such that the collateral ratio is observed breaching
 
 <img alt="collateral story 5" src="/img/collateral_story_5.svg"/>
 
-Finally, the collateral FX moves down again, so that the collateral ratio is observed to breach the target collateral level to the downside. This does not change the state of the vault. It is not open for a step in.
+Finally, the collateral FX moves down again, so that the collateral ratio is observed to breach the target collateral level to the downside. This does not change the state of the vault. It is not open for a step in. 
 
 <img alt="collateral story 6" src="/img/collateral_story_6.svg"/>
 
@@ -55,7 +55,7 @@ Finally, the collateral FX moves down again, so that the collateral ratio is obs
     - The initial XTZ/USD exchange rate was at 3.0.
     - Minter a posted XTZ 100 into a vault. The equivalent value of the XTZ collateral in USD is 300. 
     - Minter a minted uUSD 100, attaining a collateral ratio of 300%.
-    - We ignore the growth of outstanding stable tokens through the liability interest rate for simplicity, so the outstanding stable tokens remain at 100.
+    - We ignore the growth of outstanding youves tracker tokens through the liability interest rate for simplicity, so the outstanding youves tracker tokens remain at 100.
     - Over time, the XTZ/USD exchange rate drops to 2.0, implying a collateral ratio of 200%, which is at the emergency level.
     - This triggers the vault to be open for a step in.
     - Minter a is late in reacting to the state of the vault, so party b steps in.

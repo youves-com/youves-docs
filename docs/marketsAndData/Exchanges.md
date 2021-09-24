@@ -1,14 +1,10 @@
-
-
 The following decentralized exchanges are currently available as price providers. The platform neither owns nor controls these DEXs and does not represent or warrant their quality.
 
-|#|DEX Name|URL|FX Pair[^1]|
-|:---|:---|:---|:---|
-|1|Quipuswap|https://quipuswap.com/swap?from=tez&to=KT1XRPEPXbZK25r3Htzp2o1x7xdMMmfocKNW_0 https://quipuswap.com/swap?from=KT1XRPEPXbZK25r3Htzp2o1x7xdMMmfocKNW_0&to=tez |XTZ/uUSD|
-|2|Quipuswap|https://quipuswap.com/swap?from=tez&to=KT1Xobej4mc6XgEjDoJoHtTKgbD1ELMvcQuL_0 https://quipuswap.com/swap?from=KT1Xobej4mc6XgEjDoJoHtTKgbD1ELMvcQuL_0&to=tez |XTZ/YOU|
-|3|Plenty|https://www.plentydefi.com/swap?from=PLENTY&to=uUSD https://www.plentydefi.com/swap?from=uUSD&to=PLENTY |PLENTY/uUSD|
-
-
+| #   | DEX Name  | URL                                                                                                                                                         | FX Pair[^1] |
+| :-- | :-------- | :---------------------------------------------------------------------------------------------------------------------------------------------------------- | :---------- |
+| 1   | Quipuswap | https://quipuswap.com/swap?from=tez&to=KT1XRPEPXbZK25r3Htzp2o1x7xdMMmfocKNW_0 https://quipuswap.com/swap?from=KT1XRPEPXbZK25r3Htzp2o1x7xdMMmfocKNW_0&to=tez | XTZ/uUSD    |
+| 2   | Quipuswap | https://quipuswap.com/swap?from=tez&to=KT1Xobej4mc6XgEjDoJoHtTKgbD1ELMvcQuL_0 https://quipuswap.com/swap?from=KT1Xobej4mc6XgEjDoJoHtTKgbD1ELMvcQuL_0&to=tez | XTZ/YOU     |
+| 3   | Plenty    | https://www.plentydefi.com/swap?from=PLENTY&to=uUSD https://www.plentydefi.com/swap?from=uUSD&to=PLENTY                                                     | PLENTY/uUSD |
 
 Make sure you are on 'Tezos Mainnet'.
 

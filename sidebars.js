@@ -10,7 +10,7 @@ module.exports = {
         "platformOverview/PlatformOverview-Features",
         "platformOverview/PlatformOverview-Automated",
         "platformOverview/PlatformOverview-Details",
-        
+
         //"platformOverview/Stability-Mechanism",
       ],
       collapsed: true,
@@ -28,22 +28,42 @@ module.exports = {
       label: "Synthetic Assets",
       items: [
         "syntheticAssets/SyntheticAssets-Introduction",
+        // {
+        //   type: "category",
+        //   label: "Lifecycle",
+        //   items: [
+        //     "syntheticAssets/lifecycle/Minting-and-Burning",
+        //     "syntheticAssets/lifecycle/Storage",
+        //     //"syntheticAssets/lifecycle/Transfer-Purchase-and-Sales",
+        //   ],
+        //   collapsed: true,
+        // },
         {
           type: "category",
-          label: "Lifecycle",
-          items: [
-            "syntheticAssets/lifecycle/Minting-and-Burning",
-            "syntheticAssets/lifecycle/Storage",
-            //"syntheticAssets/lifecycle/Transfer-Purchase-and-Sales",
-          ],
-          collapsed: true,
-        },
-        {
-          type: "category",
-          label: "Stable Tokens",
+          label: "youves Tracker Tokens",
           items: [
             "syntheticAssets/stableTokens/StableToken-Introduction",
+            {
+              type: "category",
+              label: "Lifecycle",
+              items: [
+                "syntheticAssets/stableTokens/lifecycle/Minting-and-Burning",
+                "syntheticAssets/stableTokens/lifecycle/Storage",
+              ],
+              collapsed: true,
+            },
             "syntheticAssets/stableTokens/Instances-of-Stable-Tokens",
+            {
+              type: "category",
+              label: "Collateral Management",
+              items: [
+                "syntheticAssets/stableTokens/collateralManagement/Collateral-Management-Introduction",
+                "syntheticAssets/stableTokens/collateralManagement/Collateral-Management-Details",
+                "syntheticAssets/stableTokens/collateralManagement/Collateral-Management-Types",
+                "syntheticAssets/stableTokens/collateralManagement/Collateral-Management-Example",
+              ],
+              collapsed: true,
+            },
             {
               type: "category",
               label: "Incentive Features",
@@ -79,24 +99,21 @@ module.exports = {
           ],
           collapsed: true,
         },
-        
-
-        
       ],
       collapsed: true,
     },
 
-    {
-      type: "category",
-      label: "Collateral Management",
-      items: [
-        "collateralManagement/Collateral-Management-Introduction",
-        "collateralManagement/Collateral-Management-Details",
-        "collateralManagement/Collateral-Management-Types",
-        "collateralManagement/Collateral-Management-Example",
-      ],
-      collapsed: true,
-    },
+    // {
+    //   type: "category",
+    //   label: "Collateral Management",
+    //   items: [
+    //     "collateralManagement/Collateral-Management-Introduction",
+    //     "collateralManagement/Collateral-Management-Details",
+    //     "collateralManagement/Collateral-Management-Types",
+    //     "collateralManagement/Collateral-Management-Example",
+    //   ],
+    //   collapsed: true,
+    // },
 
     {
       type: "category",
@@ -105,6 +122,7 @@ module.exports = {
         "marketsAndData/Quotation-Conventions",
         "marketsAndData/Oracles",
         "marketsAndData/Exchanges",
+        "marketsAndData/Indexes",
       ],
       collapsed: true,
     },
@@ -117,8 +135,6 @@ module.exports = {
         "governance/Governance-Token-Examples",
         "governance/Staking-Stability-Mechanism",
         "governance/Governance-Mechanism",
-          
-        
       ],
       collapsed: true,
     },

@@ -8,21 +8,21 @@ Below is a short list of mechanisms which have previously caused questions.
 
 ## Step In / Liquidation
 
-> Both outstanding stable tokens and locked collateral in my vault are lower than before.
+> Both outstanding youves tracker tokens and locked collateral in my vault are lower than before.
 
 
-The user's collateral in a vault is exposed to the risk of loss. In case the [collateral ration](/collateralManagement/Collateral-Management-Details#terms) drops to the [emergency collateral ratio](/collateralManagement/Collateral-Management-Details#terms), the [step in mechanism / liquidation](/collateralManagement/Collateral-Management-Details#terms) of the [collateral management](/collateralManagement/Collateral-Management-Details) can be activated by another user. This user can post and immediately burn stable tokens in the vault and gets a bonus out of the excess collateral of the vault. 
+The user's collateral in a vault is exposed to the risk of loss. In case the [collateral ration](/syntheticAssets/stableTokens/collateralManagement/Collateral-Management-Details#terms) drops to the [emergency collateral ratio](/syntheticAssets/stableTokens/collateralManagement/Collateral-Management-Details#terms), the [step in mechanism / liquidation](/syntheticAssets/stableTokens/collateralManagement/Collateral-Management-Details#terms) of the [collateral management](/syntheticAssets/stableTokens/collateralManagement/Collateral-Management-Details) can be activated by another user. This user can post and immediately burn youves tracker tokens in the vault and gets a bonus out of the excess collateral of the vault. 
 
 ### Example
 
-An example can be found in the [collateral management example](/collateralManagement/Collateral-Management-Example#step-in-numerical-example).
+An example can be found in the [collateral management example](/syntheticAssets/stableTokens/collateralManagement/Collateral-Management-Example#step-in-numerical-example).
 
 
 ## Bailout / Minter Conversion Right {#minter-converion-right}
 
 > uUSD disappearing from the savings pool.
 
-The [user conversion rights](/syntheticAssets/stableTokens/incentiveFeatures/userConversionRights/User-Conversion-Introduction) can trigger an involuntary exchange of digital assets. In the case of the [bailout / minter conversion right](/syntheticAssets/stableTokens/incentiveFeatures/userConversionRights/Minter-Conversion-Right#minter-conversion-right) a minter can buy back and immediately burn stable tokens staked in the [savings pool / minter conversion pool](/syntheticAssets/stableTokens/incentiveFeatures/userConversionRights/Minter-Conversion-Right#minter-conversion-pool) in exchange for tez at an implied rate of 1.25 uUSD/USD. 
+The [user conversion rights](/syntheticAssets/stableTokens/incentiveFeatures/userConversionRights/User-Conversion-Introduction) can trigger an involuntary exchange of digital assets. In the case of the [bailout / minter conversion right](/syntheticAssets/stableTokens/incentiveFeatures/userConversionRights/Minter-Conversion-Right#minter-conversion-right) a minter can buy back and immediately burn youves tracker tokens staked in the [savings pool / minter conversion pool](/syntheticAssets/stableTokens/incentiveFeatures/userConversionRights/Minter-Conversion-Right#minter-conversion-pool) in exchange for locked collateral at an implied rate of 1.25 * [target price](/syntheticAssets/stableTokens/Instances-of-Stable-Tokens). 
 
 ### Example
 
@@ -31,9 +31,9 @@ An example can be found in the [bailout / minter conversion right](/syntheticAss
 
 ## Holder Conversion Right {#holder-converion-right}
 
-> Both outstanding stable tokens and locked collateral in my vault are lower than before.
+> Both outstanding youves tracker tokens and locked collateral in my vault are lower than before.
 
-The [user conversion rights](/syntheticAssets/stableTokens/incentiveFeatures/userConversionRights/User-Conversion-Introduction) can trigger an involuntary exchange of digital assets. In the case of the [holder conversion right](/syntheticAssets/stableTokens/incentiveFeatures/userConversionRights/Holder-Conversion-Right), a holder of uUSD can exchange uUSD against tez collateral from a vault at an implied rate of uUSD/USD 0.9375. The uUSD are immediately burned in the vault and the tez are taken out of the released collateral.  
+The [user conversion rights](/syntheticAssets/stableTokens/incentiveFeatures/userConversionRights/User-Conversion-Introduction) can trigger an involuntary exchange of digital assets. In the case of the [holder conversion right](/syntheticAssets/stableTokens/incentiveFeatures/userConversionRights/Holder-Conversion-Right), a holder of youves tracker tokens can exchange them against locked collateral from a vault at an implied rate of 0.9375 * [target price](/syntheticAssets/stableTokens/Instances-of-Stable-Tokens). The youves tracker tokens are immediately burned in the vault and the tez are taken out of the released collateral.  
 
 ### Example 
 
