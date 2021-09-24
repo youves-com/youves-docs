@@ -122,7 +122,15 @@ module.exports = {
         "marketsAndData/Quotation-Conventions",
         "marketsAndData/Oracles",
         "marketsAndData/Exchanges",
-        "marketsAndData/Indexes",
+        {
+          type: "category",
+          label: "youves Indices",
+          items: [
+            "marketsAndData/indexList/Index-Overview",
+            "marketsAndData/indexList/DEFI-Details",
+          ],
+          collapsed: true,
+        },
       ],
       collapsed: true,
     },
