@@ -10,7 +10,7 @@ module.exports = {
         "platformOverview/PlatformOverview-Features",
         "platformOverview/PlatformOverview-Automated",
         "platformOverview/PlatformOverview-Details",
-        
+
         //"platformOverview/Stability-Mechanism",
       ],
       collapsed: true,
@@ -99,9 +99,6 @@ module.exports = {
           ],
           collapsed: true,
         },
-        
-
-        
       ],
       collapsed: true,
     },
@@ -125,7 +122,7 @@ module.exports = {
         "marketsAndData/Quotation-Conventions",
         "marketsAndData/Oracles",
         "marketsAndData/Exchanges",
-        "marketsAndData/Indices",
+        "marketsAndData/Indexes",
       ],
       collapsed: true,
     },
@@ -138,8 +135,6 @@ module.exports = {
         "governance/Governance-Token-Examples",
         "governance/Staking-Stability-Mechanism",
         "governance/Governance-Mechanism",
-          
-        
       ],
       collapsed: true,
     },
