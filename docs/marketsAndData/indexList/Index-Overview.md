@@ -6,7 +6,7 @@ Currently the following Indices are available on the youves platform.
 
 | #   | Name | Description                                                                           | Index Type |
 | :-- | :--- | :------------------------------------------------------------------------------------ | :--------- |
-| 1   | [DEFI](marketsAndData/indexList/DEFI-Details) | A capital weighted price index on the governance tokens of five leading DEFI projects | price index|
+| 1   | [DEFI](/marketsAndData/indexList/DEFI-Details) | A capital weighted price index on the governance tokens of five leading DEFI projects | price index|
 
 
 ## Methodology
