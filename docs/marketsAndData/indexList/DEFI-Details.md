@@ -7,33 +7,33 @@ The DEFI Index aims to reflect the performance of a representative selection of 
 
 It follows the methodology outlined in the [Index Overview](/marketsAndData/indexList/Index-Overview).
 
-### Index Constituents
+## Index Constituents
 
-#### Number of Constituents
+### Number of Constituents
 
 The Index is currently set up to contain five constituents.
 
-#### Selection of Constituents
+### Selection of Constituents
 
 The current constituents are the following.
 
-| #   | Name | Project                                     |
-| :-- | :--- | :------------------------------------------ |
+| #   | Name | Project                                     | 
+| :-- | :--- | :---                                        |
 | 1   | UNI  | [Uniswap](https://uniswap.org/)             |
 | 2   | LINK | [Chainlink](https://chain.link/)            |
 | 3   | LUNA | [Terra](https://www.terra.money/)           |
 | 4   | AAVE | [AAVE](https://aave.com/)                   |
 | 5   | CAKE | [PancakeSwap](https://pancakeswap.finance/) |
 
-#### Period Start Details
+### Period Start Details
 
 
 
-The values for Market Cap and Price USD of the coins are observed with precisions 100 million and 1 cent respectively, the tez Price USD is observed with precision 0.01 cents, in line with the historical graphs on [Coinmarketcap](https://coinmarketcap.com/) to simplify verification.
+For the rebalancing the values for Market Cap and Price USD of the coins are observed on [Coinmarketcap](https://coinmarketcap.com/) for convenience. The precisions 100 million and 1 cent respectively, the tez Price USD is observed with precision 0.01 cents, in line with the historical graphs on [Coinmarketcap](https://coinmarketcap.com/) to simplify verification.
 
 As of 2021-09-21 08:00 UTC
 
-|Coin|Market Cap|Market Cap %|Price USD|Circulating Supply|% * tez|% * USD|# coins|
+|Coin|Market Cap|Market Cap %|Price USD|Circulating Supply|% * 1 tez|% * USD|# coins|
 |:---|:---|:---|:---|:---|:---|:---|:---|
 |Aave|4,000,000,000.00|9.06%|303.7300|13,169,591.41|.090641|.495083|.001630|
 |Cake|4,420,000,000.00|10.02%|19.7700|223,571,067.27|.100159|.547066|.027672|
@@ -44,9 +44,15 @@ As of 2021-09-21 08:00 UTC
 |||||||||
 |tez|||5.4620|||||
 
+### Period Performance
 
+ - To have reasonably liquid price observation sources for the index performance, the price of the coins is observed against Tether (USDT) on the following 3 exchanges: [Binance](https://www.binance.com/), [Gate.io](https://www.gate.io/) and [KuCoin](https://www.kucoin.com/). 
+ - For each coin vs. USDT price the median is taken.
+ - At the same time the tez vs. USDT price is also observed on the same three exchanges and again the median is taken. 
+ - Finally, for each coin the price vs. tez is calculated.
+ - These values enter the performance formula in [Index Value on any Date](https://docs.youves.com/marketsAndData/indexList/Index-Overview#index-value-on-any-date) for the `price_of_token[t=tj, a=i]` at time `t=tj` the start of the series `s=j` and for `price_of_token[t=tk, a=i]` at time `t=tk` during or at the end of the series `s=j`.  
 
-#### Change of Constituents and/or Number of Constituents
+### Change of Constituents and/or Number of Constituents
 
 The youves governance process can alter the index composition. Constituents can be added, removed or replaced.
 
