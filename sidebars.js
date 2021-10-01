@@ -99,7 +99,16 @@ module.exports = {
           ],
           collapsed: true,
         },
-        
+        {
+          type: "category",
+          label: "Option Spreads",
+          items: [
+            "syntheticAssets/optionSpreads/OptionSpreads-Introduction",
+            "syntheticAssets/optionSpreads/OptionSpreads-Mechanics",
+            "syntheticAssets/optionSpreads/Instances-of-OptionSpreads",
+          ],
+          collapsed: true,
+        },
 
         
       ],
