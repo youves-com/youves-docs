@@ -10,7 +10,7 @@ module.exports = {
         "platformOverview/PlatformOverview-Features",
         "platformOverview/PlatformOverview-Automated",
         "platformOverview/PlatformOverview-Details",
-
+        "platformOverview/QuantitativeWhitepaper",
         //"platformOverview/Stability-Mechanism",
       ],
       collapsed: true,
