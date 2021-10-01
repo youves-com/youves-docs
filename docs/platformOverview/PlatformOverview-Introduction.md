@@ -12,3 +12,4 @@ Synthetic asset holders can earn a [passive income](/syntheticAssets/stableToken
 
 The self-governing aspect will be managed by means of a [governance token](/governance/Governance-Token), the YOU token.
 
+There is a quantitative whitepaper available [here](/img/Quantitative_Paper_-_Synthetic_USD_on_Tezos.pdf).
