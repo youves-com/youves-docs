@@ -42,7 +42,8 @@ MAX(0, MIN(max payoff, notional * (1 + 5 * (final_observation / initial_observat
 |Notional|uUSD 250, this is the unit size of the option spreads.|
 |Maximum Payoff| `2 * Notional` |
 |Performance|`(Final Observation / Initial Observation) - 1`|
-|Payoff| `MAX(0, MIN(Maximum Payoff, Notional * (1 + Leverage * Performance)))` The buyer of the option spread will receive the payoff and the seller will pay it. The maximum theoretically possible downside for both the buyer and the seller have been previously locked as collateral.|
+|Payoff Long Option| `MAX(0, MIN(Maximum Payoff, Notional * (1 + Leverage * Performance)))` The buyer of the long option spread will receive the payoff and the seller will pay it. The maximum theoretically possible downside for both the buyer and the seller have been previously locked as collateral.|
+|Payoff Short Option| `Maximum Payoff - Payoff Long Option` The buyer of the short option spread will receive the payoff and the seller will pay it. The maximum theoretically possible downside for both the buyer and the seller have been previously locked as collateral.|
 |Buy and Sell Window|The option spread of epoch `n+1` can be bought form - or sold to the liquidity pool during the lifetime of option spread `n`, before the epoch `n+1` has its initial observation.|
 |||
 |||
@@ -57,13 +58,15 @@ MAX(0, MIN(max payoff, notional * (1 + 5 * (final_observation / initial_observat
 |Market Risk|The liquidity pool will gain or lose uUSD, depending on the performance of the option spreads it traded against users. On average the pool will have an edge, but it may also incurr significant losses.   |
 |YOU Incentive| The liquidity pool will receive YOU tokens based on the fee income of the platform c|
 
+### Automated Market Maker (AMM)
+
 
 
 ## Option Ticker Construction
 
 The available option spread underlyings can be found [here](/syntheticAssets/optionSpreads/Instances-of-OptionSpreads).
 
-An option spread on tez/USD with maturity date 2021-10-13, 5 times leveraged, 1 week tenor and strike (initial observation) 5.5052 would have the following ticker:
+An option spread on tez/USD with maturity date 2021-10-13, and strike (initial observation) 5.5052 would have the following ticker:
 `osXTZUSD_Y21E41X5.5052`
 
 The postfix is constructed as follows.
@@ -75,8 +78,6 @@ The postfix is constructed as follows.
 | X | Strike | The initial observation of the option spread at the start of the lifetime. | 47,925.49 |
 
 ### Epoch
-
-
 
 |Year|Epoch #|Maturity Date|
 |:---|:---|:---|

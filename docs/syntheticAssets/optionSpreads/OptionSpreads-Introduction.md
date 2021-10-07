@@ -20,11 +20,11 @@ The youves option spreads are a tool for users to get short term exposure to the
     - The pool is funded with uUSD by users that are looking for returns on their uUSD.
     - The pool carries the risk and also the returns of offering the option spreads. 
     - The pool receives a fraction of the YOU tokens.
-4. From Wednesday 11:50 UTC in week `n-1` to Wednesday 11:50 UTC in week `n` the options which start on Wednesday 12:00 UTC in week `n` can be bought or sold.
+4. From Wednesday 12:00 UTC in week `n-1` to Wednesday 12:00 UTC in week `n` the options which start on Wednesday 12:00 UTC in week `n` can be bought or sold.
     - After Wednesday 11:50 UTC in week `n`, the window opens to buy or sell options starting in week `n+1`.
-    - There is currently no secondary market trading on option spreads after the start datetime. 
+    - There is currently no secondary market trading on option spreads after the start datetime. This may change in the future.
     - However, bought or sold option spreads can be sold or bought back respectively before the start datetime. 
 5. For the coming option spread users can buy or sell multiples of one spread with a payoff between uUSD 0 and uUSD 500 each.
 
-More information can be found on on the [option spread mechanics](/syntheticAssets/optionSpreads/OptionSpreads-Mechanics).    
+More information can be found in on the [option spread mechanics](/syntheticAssets/optionSpreads/OptionSpreads-Mechanics).    
 
