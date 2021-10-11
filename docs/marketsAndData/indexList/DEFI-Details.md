@@ -3,7 +3,7 @@ title: DEFI Index Details
 ---
 
 
-The DEFI Index aims to reflect the performance of a representative selection of coins in the decentralised finance space.
+The DEFI Index aims to reflect the performance of a representative selection of tokens in the decentralised finance space.
 
 It follows the methodology outlined in the [Index Overview](/marketsAndData/indexList/Index-Overview).
 
@@ -29,11 +29,11 @@ The current constituents are the following.
 
 
 
-For the rebalancing the values for Market Cap and Price USD of the coins are observed on [Coinmarketcap](https://coinmarketcap.com/) for convenience. The precisions 100 million and 1 cent respectively, the tez Price USD is observed with precision 0.01 cents, in line with the historical graphs on [Coinmarketcap](https://coinmarketcap.com/) to simplify verification.
+For the rebalancing the values for Market Cap and Price USD of the tokens are observed on [Coinmarketcap](https://coinmarketcap.com/) for convenience. The precisions 100 million and 1 cent respectively, the tez Price USD is observed with precision 0.01 cents, in line with the historical graphs on [Coinmarketcap](https://coinmarketcap.com/) to simplify verification.
 
 As of 2021-09-21 08:00 UTC
 
-|Coin|Market Cap|Market Cap %|Price USD|Circulating Supply|% * 1 tez|% * USD|# coins|
+|Token|Market Cap|Market Cap %|Price USD|Circulating Supply|% * 1 tez|% * USD|# tokens|
 |:---|:---|:---|:---|:---|:---|:---|:---|
 |Aave|4,000,000,000.00|9.06%|303.7300|13,169,591.41|.090641|.495083|.001630|
 |Cake|4,420,000,000.00|10.02%|19.7700|223,571,067.27|.100159|.547066|.027672|
@@ -46,10 +46,10 @@ As of 2021-09-21 08:00 UTC
 
 ### Period Performance
 
- - To have reasonably liquid price observation sources for the index performance, the price of the coins is observed against Tether (USDT) on the following 3 exchanges: [Binance](https://www.binance.com/), [Gate.io](https://www.gate.io/) and [KuCoin](https://www.kucoin.com/). 
- - For each coin vs. USDT price the median is taken.
+ - To have reasonably liquid price observation sources for the index performance, the price of the tokens is observed against Tether (USDT) on the following 3 exchanges: [Binance](https://www.binance.com/), [Gate.io](https://www.gate.io/) and [KuCoin](https://www.kucoin.com/). 
+ - For each token vs. USDT price the median is taken.
  - At the same time the tez vs. USDT price is also observed on the same three exchanges and again the median is taken. 
- - Finally, for each coin the price vs. tez is calculated.
+ - Finally, for each token the price vs. tez is calculated.
  - These values enter the performance formula in [Index Value on any Date](https://docs.youves.com/marketsAndData/indexList/Index-Overview#index-value-on-any-date) for the `price_of_token[t=tj, a=i]` at time `t=tj` the start of the series `s=j` and for `price_of_token[t=tk, a=i]` at time `t=tk` during or at the end of the series `s=j`.  
 
 ### Change of Constituents and/or Number of Constituents
