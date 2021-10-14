@@ -19,17 +19,16 @@ The current constituents are the following.
 
 | #   | Name | Project                                     | 
 | :-- | :--- | :---                                        |
-| 1   | UNI  | [Uniswap](https://uniswap.org/)             |
-| 2   | LINK | [Chainlink](https://chain.link/)            |
-| 3   | LUNA | [Terra](https://www.terra.money/)           |
-| 4   | AAVE | [AAVE](https://aave.com/)                   |
-| 5   | CAKE | [PancakeSwap](https://pancakeswap.finance/) |
+| 1   | AAVE | [AAVE](https://aave.com/)                   |
+| 2   | CAKE | [PancakeSwap](https://pancakeswap.finance/) |
+| 3   | LINK | [Chainlink](https://chain.link/)            |
+| 4   | LUNA | [Terra](https://www.terra.money/)           |
+| 5   | UNI  | [Uniswap](https://uniswap.org/)             |
+
 
 ### Period Start Details
 
-
-
-For the rebalancing the values for Market Cap and Price USD of the tokens are observed on [Coinmarketcap](https://coinmarketcap.com/) for convenience. The precisions 100 million and 1 cent respectively, the tez Price USD is observed with precision 0.01 cents, in line with the historical graphs on [Coinmarketcap](https://coinmarketcap.com/) to simplify verification.
+For any rebalancing, the values for market cap and price USD of the tokens are observed on [Coinmarketcap](https://coinmarketcap.com/) for convenience. The precisions are 100 million for the market cap and 1 cent for the token price USD respectively, the tez price USD is observed with precision 0.01 cents, in line with the data on the historical graphs on [Coinmarketcap](https://coinmarketcap.com/) to simplify verification.
 
 As of 2021-09-21 08:00 UTC
 
@@ -54,5 +53,5 @@ As of 2021-09-21 08:00 UTC
 
 ### Change of Constituents and/or Number of Constituents
 
-The youves governance process can alter the index composition. Constituents can be added, removed or replaced.
+The youves governance process can alter the index composition and the index methodology. Constituents can be added, removed or replaced and details of the calculations may be altered if necessary.
 

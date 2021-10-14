@@ -51,16 +51,16 @@ On any rebalancing datetime `t=tj` at the rebalancing for the start of series `s
 
 #### Initial Rebalancing Date
 
-The index has a composition
-The initial index value on `t=0`, the `Index[t=0, s=0]` will be 1 tez.
+The initial index value `Index[t=0, s=0]` on `t=0` will be 1 tez.
 
     Index[t=0, s=0] = 1 tez
 
-The `market_capitalisation[s=0, a=i]`, `total_market_capitalisation[s=0]` and `weight[s=j, a=i]` are as described above in Period Start Details.
+The `market_capitalisation[s=0, a=i]`, `total_market_capitalisation[s=0]` and `weight[s=j, a=i]` are as described above in Constituent Weights.
 
 #### Index Value on any Date
 
-The performance of asset `a=i` on datetime `t=tk` is defined as follows. The current series is `j`, `t=tj` is the start datetime of series `j`.
+The current series is `j`, `t=tj` is the start datetime of series `j`.
+The performance of asset `a=i` on datetime `t=tk` is defined as follows. 
 
     performance_of_token[t=tk, s=j, a=i] = price_of_token[t=tk, a=i] / price_of_token[t=tj, a=i] - 1
 

@@ -9,25 +9,6 @@ The platform includes the YOU governance token, which users of the platform may 
 
 ## Governance Token Claims
 
-### Opt-Out
-
-Currently there is a distinction between minters of uUSD and of uDEFI. The vaults for the uDEFI token will allow to opt-in or opt-out on the [holder conversion right](/syntheticAssets/stableTokens/incentiveFeatures/userConversionRights/Holder-Conversion-Right). Those vaults that do not opt-in, will never be selected for a holder conversion and the collateral in the vault cannot be exchanged for outstanding tokens. However, these vaults will also not receive any YOU tokens. Any one vault can only do the opt-in decision once and it is non reversible. The below description is for uUSD vaults and uDEFI vaults that have opted in. In the future this will be harmnise between different tracker tokens.
-
-### Claim Size for uUSD and uDEFI
-
-
-|#| Type | Asset| Underlying| Opt-Out<sup>1</sup>| YOU token claim weight [tez]|
-|:---|:---|:---|:---|:---|:---|
-|1| Tracker Token | uUSD | USD | n/a | outstanding token amount<sup>2</sup> * target price<sup>3</sup>|
-|2| Tracker Token | uDEFI | DEFI | no | outstanding token amount<sup>2</sup> * target price<sup>3</sup>|
-|3| Tracker Token | uDEFI | DEFI | yes | 0 |
-<sup>1</sup> the opt out feature described <a href="/governance/Governance-Token#opt-out">above</a>. 
-<br/>
-<sup>2</sup> 
-The <a href="/syntheticAssets/stableTokens/collateralManagement/Collateral-Management-Details#terms">outstanding token amount</a> in each vault is only observed at the time of the last <a href="/syntheticAssets/stableTokens/lifecycle/Minting-and-Burning">minting or burning</a> action. The change in outstanding token amount caused by the liability interest since the last minting or burning action rate is not reflected.
-<br/>
-<sup>3</sup> The current price of the underlying in tez.
-
 
 ### Available YOU tokens
 
