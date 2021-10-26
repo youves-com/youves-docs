@@ -66,16 +66,21 @@ MAX(0, MIN(max payoff, notional * (1 + 5 * (final_observation / initial_observat
 
 The available option spread underlyings can be found [here](/syntheticAssets/optionSpreads/Instances-of-OptionSpreads).
 
-An option spread on tez/USD with maturity date 2021-10-13, and strike (initial observation) 5.5052 would have the following ticker:
-`osXTZUSD_Y21E41X5.5052`
+An option spread on tez/USD with maturity date 2021-10-22,  would have the following ticker:
+`osXTZUSDx5le2703`
+
+|Abreviation|Meaning|
+|:---|:---|
+|os| Option Spread|
+|XTZUSD| currency pair|
+|X5| leverage (5 times)|
+|L| Direction (L)ong or (S)hort|
 
 The postfix is constructed as follows.
 
 |Abreviation|Meaning|Description|Example|
 |:---|:---|:---|:---|
-| Y | Year | the calendar year of the expiry date mod 100.| 21 for 2021 |
-| E | Epoch | The epoch number. Each year it starts at `01` on the first Wednesday of the year. | 41 |
-| X | Strike | The initial observation of the option spread at the start of the lifetime. | 47,925.49 |
+| E | Epoch | The epoch number. Week number since 01 January 1970 | 2073 |
 
 ### Epoch
 
