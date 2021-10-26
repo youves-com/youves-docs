@@ -8,11 +8,25 @@ Each youves tracker token has its own set of asset and liability interest rates,
 
 ## Asset Interest Rates
 
+### Savings V1 Discontinued
+
+The savings contract "savings V1", which was in place since the launch of youves on the mainnet does no longer give out rewards from Tuesday 26 November 12:00pm UTC. Any uUSD which are kept in "savings V1" will have to be actively moved by their owners. Any potential [bailout / minter conversion right](/syntheticAssets/stableTokens/incentiveFeatures/userConversionRights/Minter-Conversion-Right) will no longer be exercised against uUSD in "savings V1". 
+
+### New Savings V2
+
+Tuesday 26th of October at 12:00pm UTC, the savings unlock period is be introduced to youves. The upgrade relates to the [amendment proposal YIP-001 C](https://gateway.pinata.cloud/ipfs/QmY28KtSZgR3DCEuByxe3feVBjoYTHYerRnZcn8BwBq3Cv) that was accepted in a vote by YOU holders.
+The introduction of the savings unlock period will be managed by introducing a new savings contract called “savings V2”. Putting uUSD into the "savings V2" works the same as it did with "savings V1". Holders of uUSD will have to unlock and claim interest from “savings V1” first and then lock-in their uUSD in the “savings V2” contract, to receive interest rewards going forward.
+
+The introduced unlock period of six weeks allows users to claim uUSD from the “savings v2” at any time. Instantly after claiming uUSD, the claimed amount is moved from the savings account into a vesting account where it vests for six weeks without receiving rewards. After the vesting period, funds can be withdrawn and transferred, used as collateral (uUSD) or used to repay outstanding debt.
+Any potential [bailout / minter conversion right](/syntheticAssets/stableTokens/incentiveFeatures/userConversionRights/Minter-Conversion-Right) will only be exercised against uUSD in "savings V2" which have not been claimed yet. 
+
+### Asset Interest Rate Mechanics
+
 An asset interest rate is applied to the balance of stable tokens. The asset interest rate is the result of the calculation explained in [interest rate response](/syntheticAssets/stableTokens/incentiveFeatures/interestRates/Interest-Rate-Response).
-In order to earn the interest rate on their stable token balances, holders have to stake stable tokens in the [savings pool / minter conversion pool](../userConversionRights/Minter-Conversion-Right).  
+In order to earn the interest rate on their stable token balances, holders have to stake stable tokens in the [savings pool / minter conversion pool](/syntheticAssets/stableTokens/incentiveFeatures/userConversionRights/Minter-Conversion-Right).  
 The application of the rate is done in two steps: At first it is applied to all stable tokens on the platform. Each time the interest amount is calculated, it is made available to holders who have staked stable tokens in the savings pool to which the rate will apply.
 
-### Example
+#### Example
 
 1. We start with the following assumptions:
    - The current total amount of youves tracker token balances is uUSD 1,000,000.
