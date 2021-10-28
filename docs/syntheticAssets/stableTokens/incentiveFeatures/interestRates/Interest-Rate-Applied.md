@@ -18,7 +18,7 @@ Tuesday 26th of October at 12:00pm UTC, the savings unlock period is be introduc
 The introduction of the savings unlock period will be managed by introducing a new savings contract called “savings V2”. Putting uUSD into the "savings V2" works the same as it did with "savings V1". Holders of uUSD will have to unlock and claim interest from “savings V1” first and then lock-in their uUSD in the “savings V2” contract, to receive interest rewards going forward.
 
 The introduced unlock period of six weeks allows users to claim uUSD from the “savings v2” at any time. Instantly after claiming uUSD, the claimed amount is moved from the savings account into a vesting account where it vests for six weeks without receiving rewards. After the vesting period, funds can be withdrawn and transferred, used as collateral (uUSD) or used to repay outstanding debt.
-Any potential [bailout / minter conversion right](/syntheticAssets/stableTokens/incentiveFeatures/userConversionRights/Minter-Conversion-Right) will only be exercised against uUSD in "savings V2" which have not been claimed yet. 
+Any potential [bailout / minter conversion right](/syntheticAssets/stableTokens/incentiveFeatures/userConversionRights/Minter-Conversion-Right) will be exercised against uUSD in "savings V2" which have not been claimed yet. 
 
 ### Asset Interest Rate Mechanics
 
