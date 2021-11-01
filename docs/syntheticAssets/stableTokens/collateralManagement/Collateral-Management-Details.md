@@ -14,9 +14,10 @@ import useBaseUrl from "@docusaurus/useBaseUrl"
 The user may choose between the following eligible collateral types:
 
 
-|#|Ticker|Description|Target Collateral Ratio|Emergency Collateral Ratio|
-|:---|:---|:---|:---|:---|
-|1|XTZ or tez|The native currency of the Tezos Blockchain.|300%|200%|
+|#| Token Ticker |Collateral Ticker|Collateral Description|Target Collateral Ratio|Emergency Collateral Ratio|
+|:---|:---|:---|:---|:---|:---|
+|1| uUSD |XTZ or tez|The native currency of the Tezos Blockchain.|300%|200%|
+|2| uDEFI |uUSD |The youves uUSD stable token.|300%|200%|
 
 
 
