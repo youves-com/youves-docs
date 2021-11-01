@@ -33,6 +33,7 @@ An example can be found in the [bailout / minter conversion right](/syntheticAss
 
 > Both outstanding youves tracker tokens and locked collateral in my vault are lower than before.
 
+For uDEFI the [holder conversion right](/syntheticAssets/stableTokens/incentiveFeatures/userConversionRights/Holder-Conversion-Right) only affects those vaults which have [opted-in](/syntheticAssets/stableTokens/incentiveFeatures/userConversionRights/Holder-Conversion-Right#opt-in) of the conversion feature.
 The [user conversion rights](/syntheticAssets/stableTokens/incentiveFeatures/userConversionRights/User-Conversion-Introduction) can trigger an involuntary exchange of digital assets. In the case of the [holder conversion right](/syntheticAssets/stableTokens/incentiveFeatures/userConversionRights/Holder-Conversion-Right), a holder of youves tracker tokens can exchange them against locked collateral from a vault at an implied rate of 0.9375 * [target price](/syntheticAssets/stableTokens/Instances-of-Stable-Tokens). The youves tracker tokens are immediately burned in the vault and the tez are taken out of the released collateral.  
 
 ### Example 

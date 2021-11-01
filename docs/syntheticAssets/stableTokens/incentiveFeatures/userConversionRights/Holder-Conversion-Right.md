@@ -8,6 +8,10 @@ If there is no volunteer, then the holder can sell the amount of youves tracker 
 
 Besides the protection from low prices, the holder conversion right also serves as a means to make the collateral backing of the youves tracker token tangible for a holder.
 
+## Opt-In
+
+Please note that the vaults for the uDEFI token will allow to opt-in on the holder conversion right. Those vaults that do not opt-in, will never be selected for a holder conversion and the collateral in the vault cannot be exchanged for outstanding tokens. However, these vaults will also not receive any YOU tokens. Any one vault can only do the opt-in decision once and it is non reversible.
+
 ## Example 
 
 1. We start with the following assumptions:

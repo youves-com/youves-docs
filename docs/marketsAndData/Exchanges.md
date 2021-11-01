@@ -5,6 +5,10 @@ The following decentralized exchanges are currently available as price providers
 | 1   | Quipuswap | https://quipuswap.com/swap?from=tez&to=KT1XRPEPXbZK25r3Htzp2o1x7xdMMmfocKNW_0 https://quipuswap.com/swap?from=KT1XRPEPXbZK25r3Htzp2o1x7xdMMmfocKNW_0&to=tez | XTZ/uUSD    |
 | 2   | Quipuswap | https://quipuswap.com/swap?from=tez&to=KT1Xobej4mc6XgEjDoJoHtTKgbD1ELMvcQuL_0 https://quipuswap.com/swap?from=KT1Xobej4mc6XgEjDoJoHtTKgbD1ELMvcQuL_0&to=tez | XTZ/YOU     |
 | 3   | Plenty    | https://www.plentydefi.com/swap?from=PLENTY&to=uUSD https://www.plentydefi.com/swap?from=uUSD&to=PLENTY                                                     | PLENTY/uUSD |
+| 4   | Plenty    | https://www.plentydefi.com/swap?from=PLENTY&to=uUSD https://www.plentydefi.com/swap?from=uUSD&to=PLENTY                                                     | PLENTY/uUSD |
+| 5   | Smartlink Vortex   | https://app.smartlink.so/swap | XTZ/uUSD and XTZ/YOU |   
+
+
 
 Make sure you are on 'Tezos Mainnet'.
 

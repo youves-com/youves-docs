@@ -49,6 +49,8 @@ Finally, the collateral FX moves down again, so that the collateral ratio is obs
 
 ### Step In Numerical Example
 
+The below example is on uUSD. The same logic applies to other tracker tokens.
+
 1. We start with the following assumptions.
     - We only look at full step ins. Partial step ins are ignored for now.
     - For these calculations, the platform assumes the price of one uUSD to be one USD at all times.

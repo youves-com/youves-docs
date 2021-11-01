@@ -22,16 +22,18 @@ Any potential [bailout / minter conversion right](/syntheticAssets/stableTokens/
 
 ### Asset Interest Rate Mechanics
 
-An asset interest rate is applied to the balance of stable tokens. The asset interest rate is the result of the calculation explained in [interest rate response](/syntheticAssets/stableTokens/incentiveFeatures/interestRates/Interest-Rate-Response).
-In order to earn the interest rate on their stable token balances, holders have to stake stable tokens in the [savings pool / minter conversion pool](/syntheticAssets/stableTokens/incentiveFeatures/userConversionRights/Minter-Conversion-Right).  
-The application of the rate is done in two steps: At first it is applied to all stable tokens on the platform. Each time the interest amount is calculated, it is made available to holders who have staked stable tokens in the savings pool to which the rate will apply.
+An asset interest rate is applied to the balance of all [tracker tokens of each type](/syntheticAssets/stableTokens/Instances-of-Stable-Tokens). The asset interest rate is the result of the calculation explained in [interest rate response](/syntheticAssets/stableTokens/incentiveFeatures/interestRates/Interest-Rate-Response).
+In order to earn the interest rate on their tracker token balances, holders have to stake tracker tokens in the [savings pool / minter conversion pool](/syntheticAssets/stableTokens/incentiveFeatures/userConversionRights/Minter-Conversion-Right).  
+The application of the rate is done in two steps: At first it is applied to all tracker tokens of one type on the platform. Each time the interest amount is calculated, it is made available to holders who have staked tracker tokens of that type in the savings pool to which the rate will apply.
 
 #### Example
+
+The below example is on uUSD, the same logic applies to other tracker tokens also.
 
 1. We start with the following assumptions:
    - The current total amount of youves tracker token balances is uUSD 1,000,000.
    - The asset interest rate per second is 1.55E-09 (roughly 5% per annum).
-   - A fraction of 25% of all stable tokens (uUSD 250,000) is put into the savings pool for saving.
+   - A fraction of 25% of all uUSD (uUSD 250,000) is put into the savings pool for saving.
    - Finally the observed time period is four hours.
 2. During the course of these four hours (14,400 seconds), the total asset interest rate income on the platform will be roughly uUSD 22.32. This interest income is available for savers in the platform.
 3. During this hour only the fraction of 25% of all youves tracker tokens are put into the savings pool for saving. Therefore the interest rate income of uUSD 22.32 will be available for claim by the savers in the pool.
@@ -43,7 +45,7 @@ The application of the rate is done in two steps: At first it is applied to all 
 
 ## Liability Interest Rates
 
-The liability interest rate is applied to outstanding youves tracker tokens in vaults. It is equal to the used interest rate plus a spread of 3.16E-10, this spread is roughly equivalent to 1.00% in annual interest rates.
+The liability interest rate is applied to outstanding youves tracker tokens of each type in vaults. It is equal to the used asset interest rate for the same type of tracker token plus a spread of 3.16E-10, this spread is roughly equivalent to 1.00% in annual interest rates.
 
 ### Example
 
