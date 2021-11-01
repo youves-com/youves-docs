@@ -103,23 +103,11 @@ module.exports = {
       collapsed: true,
     },
 
-    // {
-    //   type: "category",
-    //   label: "Collateral Management",
-    //   items: [
-    //     "collateralManagement/Collateral-Management-Introduction",
-    //     "collateralManagement/Collateral-Management-Details",
-    //     "collateralManagement/Collateral-Management-Types",
-    //     "collateralManagement/Collateral-Management-Example",
-    //   ],
-    //   collapsed: true,
-    // },
-
     {
       type: "category",
       label: "Markets and Data",
       items: [
-        "marketsAndData/Quotation-Conventions",
+        //"marketsAndData/Quotation-Conventions",
         "marketsAndData/Oracles",
         "marketsAndData/Exchanges",
         {
