@@ -4,15 +4,16 @@ title: Option Spread Mechanics
 
 
 In Short
-1-2 weeks, 5x leveraged structure on the tez/USD price with a limited payoff. 
+1 week, 5x leveraged structure on an asset price or an exchange rate, with a limited payoff. 
 Structure
-1.	This is a template for a structure with a 5x leveraged payoff on the tez/USD exchange rate.
-2.	The collateral and also the payoff are in uUSD. For all calculations the explicit assumption is that 1 uUSD = 1 USD.
-3.	Each spread is set up as an NFT with the following fixed terms:
+1.	This is a template for a structure with a 5x leveraged payoff on an asset price or an exchange rate.
+2.	The collateral and also the payoff are in uUSD. 
+3.  For all calculations the explicit assumption is that 1 uUSD = 1 USD.
+3.	Each spread is set up as with the following fixed terms:
 a.	The auction lasts for 24 hours.
-b.	The lifespan is between 168 hours (7 days) and 335 hours and 59 minutes.
+b.	The lifespan is 168 hours.
 The maturity time is 12:00 UTC on the Wednesday which is at least 168 hours from the end of the auction. 
-c.	The notional is 250 uUSD. 
+c.	The notional is is a multiple of [1] uUSD. 
 d.	The structure max payoff is uUSD 500.
 e.	The underlying is the tez/USD exchange rate (the number of USD per 1 tez).
 f.	The leverage is 5x.
@@ -22,8 +23,11 @@ g.	The fee is uUSD 1.25 (0.5% of notional) for each the buyer and the seller.
 6.	At the end of the auction, the winning buyer has locked the winning bid plus fee in uUSD and the seller receives back uUSD 500 minus winning bid.
 7.	At that moment the initial tez/USD exchange rate is observed (initial observation).
 8.	At the end of the lifespan of the leveraged option spread (the coming or the next Wednesday at 12:00) the tez/USD rate is observed again (final observation).
-9.	The payoff of the structure will be 
-MAX(0, MIN(max payoff, notional * (1 + 5 * (final_observation / initial_observation - 1)))).
+9.	The payoff of the structure will be as follows:
+    - `performance = final_observation / initial_observation - 1`
+    - `leverage = 500%`
+    - `max_payoff = 2 * notional`
+    - `MAX(0, MIN(max_payoff, notional * (1 + leverage * performance)))`
 
 ## Terms
 

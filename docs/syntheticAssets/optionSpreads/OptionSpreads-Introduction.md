@@ -3,7 +3,7 @@ title: Option Spreads Introduction
 ---
 import useBaseUrl from "@docusaurus/useBaseUrl";
 
-The youves option spreads are a tool for users to get short term exposure to the performance of an underlying value.
+The youves option spreads are a tool for users to get short term exposure to the performance of an underlying value. The exposure can be long or short and in any case the downside and the upside are limited.
 
 <img alt="Option Spread Payoff" src={useBaseUrl("/img/optionSpreadPayoff.svg")} />
 
