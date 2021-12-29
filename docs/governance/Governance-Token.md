@@ -9,7 +9,7 @@ The platform includes the YOU governance token, which users of the platform may 
 
 ## Governance Token General Incentives 
 
-The general incentives for participation in the platform work as follows. The genral incentive allocation is descrived [below](/governance/Governance-Token#general-incentives).
+The general incentives for participation in the platform work as follows. The genral incentive allocation is described [below](/governance/Governance-Token#general-incentives).
 
 ### Opt-Out
 
