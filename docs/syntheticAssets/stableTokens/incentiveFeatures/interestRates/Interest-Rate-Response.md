@@ -12,10 +12,11 @@ For the introduction of the uDEFI a different interest rate response function wa
 |:---| :---|:---|:---|:---|:---|:---|:---|
 |1 | uUSD| once per week | exponential| 0.25| +/-1.83E-9 | +5.9% and -5.6%| +5.9% and -5.6%|
 |2 | uDEFI| once per 12 hours | linear | 0.10| +/-1.27E-10 | +0.40% and -0.40%| +5.6% and -5.6%|
+|3 | uXAU| once per 12 hours | linear | 0.10| +/-1.27E-10 | +0.40% and -0.40%| +5.6% and -5.6%|
 
-### Response Calculation uUSD
+### Response Calculation Exponential
 
-The uUSD smart contracts calculate this interest rate response in a non-linear fashion. Larger deviations from the target price have a disproportionately larger interest rate response. The response is an exponential function of the price difference up to a defined certain maximum level. This interest rate response is calculated roughly once a week. The respective time span is the interest rate period.
+The uUSD smart contracts calculate the interest rate response in a non-linear fashion. Larger deviations from the target price have a disproportionately larger interest rate response. The response is an exponential function of the price difference up to a defined certain maximum level. This interest rate response is calculated roughly once a week. The respective time span is the interest rate period.
 
 As the interest rates are calculated by second, the actual numbers are very small. The interest rate response currently runs from +1.83E-9 to -1.83E-9, which is roughly equivalent to +5.9% and -5.6% per annum respectively.
 
@@ -23,9 +24,9 @@ As the interest rates are calculated by second, the actual numbers are very smal
 
 <img alt="Interest Rate Response" src={useBaseUrl("/img/interest_rate_response_pa.svg")} />
 
-### Response Calculation uDEFI
+### Response Calculation Linear
 
-The uUSD smart contracts calculate this interest rate response in a linear fashion. The response is an linear function of the price difference up to a defined certain maximum level. This interest rate response is calculated roughly once every 12 hours. The respective time span is the interest rate period.
+The uDEFI and uXAU smart contracts calculate the interest rate response in a linear fashion. The response is an linear function of the price difference up to a defined certain maximum level. This interest rate response is calculated roughly once every 12 hours. The respective time span is the interest rate period.
 
 As the interest rates are calculated by second, the actual numbers are very small. The interest rate response currently runs from +1.27E-10 to -1.27E-10, which is roughly equivalent to +0.4% and -0.4% per annum respectively. Per week the maximum of the 14 responses is +5.6% and -5.6%.
 

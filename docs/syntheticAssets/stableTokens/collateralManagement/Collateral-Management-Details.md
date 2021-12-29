@@ -18,6 +18,8 @@ The user may choose between the following eligible collateral types:
 |:---|:---|:---|:---|:---|:---|
 |1| uUSD |XTZ or tez|The native currency of the Tezos Blockchain.|300%|200%|
 |2| uDEFI |uUSD |The youves uUSD stable token.|300%|200%|
+|3| uXAU |uUSD |The youves uUSD stable token.|300%|200%|
+
 
 
 
