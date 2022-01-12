@@ -10,11 +10,9 @@ Besides the protection from low prices, the holder conversion right also serves 
 
 ## Opt-In
 
-|Ticker|Tracked Underlying|Target Price| Deployment Net | Status | 
-|:---|:---|:---|:---|:---|
-|uUSD|The U.S. Dollar (USD), the official currency of United States of America|The price of one uUSD measured in USD aims to be 1.0.| Mainnet | Active |
 
-Please note that the vaults for the uDEFI and uXAU token will allow to opt-in on the holder conversion right. Those vaults that do not opt-in, will never be selected for a holder conversion and the collateral in the vault cannot be exchanged for outstanding tokens. However, these vaults will also not receive any YOU tokens. Any one vault can only do the opt-in decision once and it is non reversible.
+
+Please note that the vaults for the uDEFI, uXAU and also the uUSD with the tez/tzBTC LB token will allow to opt-in on the holder conversion right. Those vaults that do not opt-in, will never be selected for a holder conversion and the collateral in the vault cannot be exchanged for outstanding tokens. However, these vaults will also not receive any YOU tokens. Any one vault can only do the opt-in decision once and it is non reversible.
 
 ## Example 
 

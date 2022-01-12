@@ -8,11 +8,12 @@ import useBaseUrl from "@docusaurus/useBaseUrl";
 
 For the introduction of the uDEFI a different interest rate response function was chosen as the impression was that the response function of uUSD is both too small in size with respect to the deviations from the target price and too infrequent with the updates. Therefore, the uDEFI will use a different response function for now. After gathering some experience, the next steps will be decided with the community.
 
-|#| Asset | Update Frequency | Response Function | Deviation for Maximum Response | Maximum Response | Maximum Response per Annum | Maximum Response per Week per Annum |
-|:---| :---|:---|:---|:---|:---|:---|:---|
-|1 | uUSD| once per week | exponential| 0.25| +/-1.83E-9 | +5.9% and -5.6%| +5.9% and -5.6%|
-|2 | uDEFI| once per 12 hours | linear | 0.10| +/-1.27E-10 | +0.40% and -0.40%| +5.6% and -5.6%|
-|3 | uXAU| once per 12 hours | linear | 0.10| +/-1.27E-10 | +0.40% and -0.40%| +5.6% and -5.6%|
+|#| Asset | Collateral | Update Frequency | Response Function | Deviation for Maximum Response | Maximum Response | Maximum Response per Annum | Maximum Response per Week per Annum |
+|:---|:---|:---|:---|:---|:---|:---|:---|:---|
+|1 | uUSD| tez (XTZ)| once per week | exponential| 0.25| +/-1.83E-9 | +5.9% and -5.6%| +5.9% and -5.6%|
+|3 | uUSD| tez/tzBTC LB token |  once per week | exponential| 0.25| +/-1.83E-9 | +5.9% and -5.6%| +5.9% and -5.6%|
+|3 | uDEFI| uUSD | once per 12 hours | linear | 0.10| +/-1.27E-10 | +0.40% and -0.40%| +5.6% and -5.6%|
+|4 | uXAU| uUSD | once per 12 hours | linear | 0.10| +/-1.27E-10 | +0.40% and -0.40%| +5.6% and -5.6%|
 
 ### Response Calculation Exponential
 

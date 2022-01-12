@@ -17,8 +17,9 @@ The user may choose between the following eligible collateral types:
 |#| Token Ticker |Collateral Ticker|Collateral Description|Target Collateral Ratio|Emergency Collateral Ratio|
 |:---|:---|:---|:---|:---|:---|
 |1| uUSD |XTZ or tez|The native currency of the Tezos Blockchain.|300%|200%|
-|2| uDEFI |uUSD |The youves uUSD stable token.|300%|200%|
-|3| uXAU |uUSD |The youves uUSD stable token.|300%|200%|
+|2| uUSD |tzBTC LB|The token of the tez/tzBTC lquidity baking.|300%|200%|
+|3| uDEFI |uUSD |The youves uUSD stable token.|300%|200%|
+|4| uXAU |uUSD |The youves uUSD stable token.|300%|200%|
 
 
 
