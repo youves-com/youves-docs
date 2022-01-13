@@ -41,7 +41,7 @@ The below example is on uUSD, the same logic applies to other tracker tokens als
 
 <img alt="Impact of uUSD in saving" src={useBaseUrl("/img/saving_impact_uUSD.svg")} />
 
-<img alt="Impact of uUSD in saving" src={useBaseUrl("/img/saving_impact_percentage.svg")} />
+<img alt="Impact of uUSD in saving percentage" src={useBaseUrl("/img/saving_impact_percentage.svg")} />
 
 ## Liability Interest Rates
 

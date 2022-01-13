@@ -102,7 +102,16 @@ module.exports = {
       ],
       collapsed: true,
     },
-
+    {
+      type: "category",
+      label: "Swap",
+      items: [
+        "swap/Swap-Introduction",
+        "swap/Swap-Details",
+        "swap/Swap-Examples",
+        ],
+      collapsed: true,
+    },  
     {
       type: "category",
       label: "Markets and Data",

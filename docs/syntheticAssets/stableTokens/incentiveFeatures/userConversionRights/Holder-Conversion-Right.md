@@ -10,9 +10,7 @@ Besides the protection from low prices, the holder conversion right also serves 
 
 ## Opt-In
 
-
-
-Please note that the vaults for the uDEFI, uXAU and also the uUSD with the tez/tzBTC LB token will allow to opt-in on the holder conversion right. Those vaults that do not opt-in, will never be selected for a holder conversion and the collateral in the vault cannot be exchanged for outstanding tokens. However, these vaults will also not receive any YOU tokens. Any one vault can only do the opt-in decision once and it is non reversible.
+Please note that the vaults for the newer tracker tokens (all except uUSD with tez collateral) token will allow to opt-in on the holder conversion right. Those vaults that do not opt-in, will never be selected for a holder conversion and the collateral in the vault cannot be exchanged for outstanding tokens. However, these vaults will also not receive any YOU tokens. Any one vault can only do the opt-in decision once and it is non reversible.
 
 ## Example 
 
