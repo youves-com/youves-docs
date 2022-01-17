@@ -17,7 +17,7 @@ This flat curve function is suitable for asset pairs that are highly correlated.
     U(x,y) = (x+y)^8 - (x-y)^8
 
 #### Application and Integration of Fees
-The fees on each pair will be applied to the gross input on the swap, leaving the net input. The output of the swap is calculated using the Newton-Raphson ([MathWorld](https://mathworld.wolfram.com/NewtonsMethod.html) or [Wikipedia](https://en.wikipedia.org/wiki/Newton%27s_method)) method applied to the CFMM curve and the net input.
+The fees on each pair will be applied to the gross input on the swap, leaving the net input. The output of the swap is calculated using the Newton-Raphson method ([MathWorld](https://mathworld.wolfram.com/NewtonsMethod.html) or [Wikipedia](https://en.wikipedia.org/wiki/Newton%27s_method)) applied to the CFMM curve and the net input.
 
 Below are graphs for the constant sum, the constant product and the constant function.
     

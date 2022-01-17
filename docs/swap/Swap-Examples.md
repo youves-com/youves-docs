@@ -4,7 +4,7 @@ title: Swap Examples
 
 Below are some examples of trades on the CFMM swap, calculated with the assumption starting liquidity pools of 1,000,000 in each of the two assets. 
 
-|#|Pre Trade Cash Pool|Pre Trade Token Pool|Pre Trade Pool Ratio|Trade Cash In|Trade Token Out|Trade Trade FX|Post Trade Cash Pool|Post Trade Token Pool|Post Trade Pool Ratio|
+|#|Pre Trade Asset1 Pool|Pre Trade Asset2 Pool|Pre Trade Pool Ratio|Trade Asset1 In|Trade Asset2 Out|Trade Trade FX|Post Trade Asset1 Pool|Post Trade Asset2 Pool|Post Trade Pool Ratio|
 |---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
 |1|1,000,000.00|1,000,000.00|1.0000|  1,000.00|  1,000.00|1.0000|1,001,000.00|999,000.00|1.0020|
 |2|1,000,000.00|1,000,000.00|1.0000| 10,000.00| 10,000.00|1.0000|1,010,000.00|990,000.00|1.0202|
