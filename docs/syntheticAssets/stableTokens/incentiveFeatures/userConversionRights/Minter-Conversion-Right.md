@@ -8,6 +8,8 @@ Prices of the youves tracker tokens which are much higher than the target price 
 
 ## Savings Pool / Minter Conversion Pool {#minter-conversion-pool}
 
+The uUSD with tzBTC/tez LB collateral is currently excluded from the Bailout / Minter Conversion.
+
 Holders of the youves tracker tokens have the possibility to put their youves tracker tokens into the savings pool / minter conversion pool, this allows them to benefit from the [asset interest rates](/syntheticAssets/stableTokens/incentiveFeatures/interestRates/Interest-Rate-Applied#asset-interest-rates). 
 
 Only these tokens posted in the savings pool / minter conversion pool will be available for exercise of the bailout / minter conversion right. 

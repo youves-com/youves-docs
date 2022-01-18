@@ -13,16 +13,41 @@ The general incentives for participation in the platform work as follows. The ge
 
 ### Opt-Out
 
-Currently there is a distinction between minters of uUSD and of uDEFI. The vaults for the uDEFI token will allow to opt-in or opt-out on the [holder conversion right](/syntheticAssets/stableTokens/incentiveFeatures/userConversionRights/Holder-Conversion-Right). Those vaults that do not opt-in, will never be selected for a holder conversion and the collateral in the vault cannot be exchanged for outstanding tokens. However, these vaults will also not receive any YOU tokens. Any one vault can only do the opt-in decision once and it is non reversible. The below description is for all uUSD vaults and uDEFI vaults which have opted in. In the future this will likely be harmonised between different tracker tokens.
+Currently there is a distinction between minters of uUSD and of uDEFI. The vaults for the uDEFI token will allow to opt-in on the [holder conversion right](/syntheticAssets/stableTokens/incentiveFeatures/userConversionRights/Holder-Conversion-Right). Those vaults that do not opt-in, will never be selected for a holder conversion and the collateral in the vault cannot be exchanged for outstanding tokens. However, these vaults will also not receive any YOU tokens. Any one vault can only do the opt-in decision once and it is non reversible. The below description is for all uUSD vaults and uDEFI vaults which have opted in. In the future this will likely be harmonised between different tracker tokens.
 
-### Claim Weight Calculation for uUSD and uDEFI
+### Claim Weight Calculations
 
-|#|Comment| Type | Asset| Underlying| Opt-Out<sup>1</sup>| YOU token claim weight [tez]|
+The allocation of YOU tokens is mainly driven by the fee generation for the platform. 
+
+
+#### Fee types
+
+There are 
+1. upfront fees, i.e. the [minting fee](/syntheticAssets/stableTokens/lifecycle/Minting-and-Burning/#minting-fee), and 
+2. period fees, i.e. the [interest rate spread](/syntheticAssets/stableTokens/incentiveFeatures/interestRates/Interest-Rate-Applied#platform-interest-income) on tracker tokens.
+
+Once there are types assets on the platform which have a different mix of upfront and period fees, there needs to be a way of comparing the two types of fees.
+
+#### Tracker Tokens
+
+
+
+|#|Comment| Asset| Underlying| Collateral | Opt-Out<sup>1</sup>| YOU token claim weight [tez]|
 |:---|:---|:---|:---|:---|:---|:---|
-|1| n/a |Tracker Token | uUSD | USD | n/a | outstanding token amount<sup>2</sup> * target price<sup>3</sup>|
-|2|Temporary Promotion<sup>4</sup> |Tracker Token | uDEFI | DEFI | no | **2 \*** outstanding token amount<sup>2</sup> * target price<sup>3</sup>|
-|3| n/a |Tracker Token | uDEFI | DEFI | no | outstanding token amount<sup>2</sup> * target price<sup>3</sup>|
-|4| n/a |Tracker Token | uDEFI | DEFI | yes | 0 |
+| 1| n/a | uBTC | BTC | tez | no | outstanding token amount<sup>2</sup> * target price<sup>3</sup>|
+| 2| n/a | uBTC | BTC | tez | yes | 0 |
+| 3| n/a | uBTC | BTC | tzBTC LB | no | outstanding token amount<sup>2</sup> * target price<sup>3</sup>|
+| 4| n/a | uBTC | BTC | tzBTC LB | yes | 0 |
+| 5| n/a | uDEFI | DEFI | uUSD | no | outstanding token amount<sup>2</sup> * target price<sup>3</sup>|
+| 6| n/a | uDEFI | DEFI | uUSD | yes | 0 |
+| 7| n/a | uUSD | USD | tez | n/a | outstanding token amount<sup>2</sup> * target price<sup>3</sup>|
+| 8| n/a | uUSD | USD | tzBTC LB | no | outstanding token amount<sup>2</sup> * target price<sup>3</sup>|
+| 9| n/a | uUSD | USD | tzBTC LB | yes | 0 |
+|10| n/a | uXAU | XAU | uUSD | no | outstanding token amount<sup>2</sup> * target price<sup>3</sup>|
+|11| n/a | uXAU | XAU | uUSD | yes | 0 |
+
+
+
 
 <ul>
     <li><sup>1</sup> The opt out feature described <a href="/governance/Governance-Token#opt-out">above</a>. 
@@ -30,7 +55,7 @@ Currently there is a distinction between minters of uUSD and of uDEFI. The vault
     <li><sup>2</sup> The <a href="/syntheticAssets/stableTokens/collateralManagement/Collateral-Management-Details#terms">outstanding token amount</a> in each vault is only observed at the time of the last vault action (<a href="/syntheticAssets/stableTokens/lifecycle/Minting-and-Burning">minting, burning</a>, depositing or withdrawing). The change in outstanding token amount caused by the liability interest rate since the last vault action is not reflected. Changes in the exchange rates since the last vault action are also not reflected.
     </li>
     <li><sup>3</sup> The target price of the underlying measured in tez.</li>
-    <li><sup>4</sup> This is a temporary measure valid until [...] to promote the adoption of the new token.</li>
+    
 </ul>
 
 ## Available YOU tokens

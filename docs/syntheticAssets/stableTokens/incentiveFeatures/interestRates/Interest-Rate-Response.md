@@ -10,10 +10,11 @@ For the introduction of the uDEFI a different interest rate response function wa
 
 |#| Asset | Collateral | Update Frequency | Response Function | Deviation for Maximum Response | Maximum Response | Maximum Response per Annum | Maximum Response per Week per Annum |
 |:---|:---|:---|:---|:---|:---|:---|:---|:---|
-|1 | uUSD| tez (XTZ)| once per week | exponential| 0.25| +/-1.83E-9 | +5.9% and -5.6%| +5.9% and -5.6%|
-|3 | uUSD| tez/tzBTC LB token |  once per week | exponential| 0.25| +/-1.83E-9 | +5.9% and -5.6%| +5.9% and -5.6%|
-|3 | uDEFI| uUSD | once per 12 hours | linear | 0.10| +/-1.27E-10 | +0.40% and -0.40%| +5.6% and -5.6%|
-|4 | uXAU| uUSD | once per 12 hours | linear | 0.10| +/-1.27E-10 | +0.40% and -0.40%| +5.6% and -5.6%|
+|1 | uBTC| uUSD | once per 12 hours | linear | 0.10| +/-1.27E-10 | +0.40% and -0.40%| +5.6% and -5.6%|
+|2 | uDEFI| uUSD | once per 12 hours | linear | 0.10| +/-1.27E-10 | +0.40% and -0.40%| +5.6% and -5.6%|
+|3 | uUSD| tez (XTZ)| once per week | exponential| 0.25| +/-1.83E-9 | +5.9% and -5.6%| +5.9% and -5.6%|
+|4 | uUSD| tez/tzBTC LB token |  once per week | exponential| 0.25| +/-1.83E-9 | +5.9% and -5.6%| +5.9% and -5.6%|
+|5 | uXAU| uUSD | once per 12 hours | linear | 0.10| +/-1.27E-10 | +0.40% and -0.40%| +5.6% and -5.6%|
 
 ### Response Calculation Exponential
 
@@ -27,7 +28,7 @@ As the interest rates are calculated by second, the actual numbers are very smal
 
 ### Response Calculation Linear
 
-The uDEFI and uXAU smart contracts calculate the interest rate response in a linear fashion. The response is an linear function of the price difference up to a defined certain maximum level. This interest rate response is calculated roughly once every 12 hours. The respective time span is the interest rate period.
+The newer tracker tokens (all except uUSD) calculate the interest rate response in a linear fashion. The response is an linear function of the price difference up to a defined certain maximum level. This interest rate response is calculated roughly once every 12 hours. The respective time span is the interest rate period.
 
 As the interest rates are calculated by second, the actual numbers are very small. The interest rate response currently runs from +1.27E-10 to -1.27E-10, which is roughly equivalent to +0.4% and -0.4% per annum respectively. Per week the maximum of the 14 responses is +5.6% and -5.6%.
 
@@ -44,6 +45,7 @@ The benefit of this two-step approach is that a resulting equilibrium interest r
 ## Liability Interest Rate
 
 The per second liability interest rate is 3.16E-10 (roughly 1% p.a.) higher than the asset interest rate. On a weekly basis the interest rate response is added to the previously applied per second interest rate. The liability interest rate is capped at 8.512E-9 and floored at 4.44E-10. In per annum terms these values are roughly equivalent to +30.7% and +1.4% respectively.
+
 
 ## Translation Interest Rates 
 

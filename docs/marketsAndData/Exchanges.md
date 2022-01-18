@@ -1,4 +1,4 @@
-The following decentralized exchanges are currently available as price providers. The platform neither owns nor controls these DEXs and does not represent or warrant their quality.
+The apart from the Swap feature on youves, the following decentralized exchanges are currently available as price providers. The platform neither owns nor controls these DEXs and does not represent or warrant their quality.
 
 | #   | DEX Name  | URL                                                                                                                                                         | FX Pair[^1] |
 | :-- | :-------- | :---------------------------------------------------------------------------------------------------------------------------------------------------------- | :---------- |
