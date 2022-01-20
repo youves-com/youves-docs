@@ -24,17 +24,17 @@ Below are graphs for the constant sum, the constant product and the constant fun
 #### Utility Curve
 <img alt="utility curve" src={useBaseUrl("/img/utility_curve.png")} />  
 
-Green: Constant Product (Hyperbola)  
-Blue: Constant Sum (line)  
-Orange: Constant Function  
+Green: Constant product (hyperbola)  
+Blue: Constant sum (line)  
+Orange: Constant function  
 Source: https://github.com/tezos-checker/flat-cfmm
 
 #### Response Function
 <img alt="slippage" src={useBaseUrl("/img/response_function.png")} />
 
-Green: Constant Product (Hyperbola)  
-Blue: Constant Sum (line)  
-Orange: Constant Function  
+Green: Constant product
+Blue: Constant sum   
+Orange: Constant function  
 Source: https://github.com/tezos-checker/flat-cfmm
 
 ## Pairs

@@ -11,7 +11,7 @@ The platform includes the YOU governance token, which users of the platform may 
 
 The general incentives for participation in the platform work as follows. The genral incentive allocation is described [below](/governance/Governance-Token#general-incentives).
 
-### Opt-Out
+### Opt-In
 
 Currently there is a distinction between minters of uUSD and of uDEFI. The vaults for the uDEFI token will allow to opt-in on the [holder conversion right](/syntheticAssets/stableTokens/incentiveFeatures/userConversionRights/Holder-Conversion-Right). Those vaults that do not opt-in, will never be selected for a holder conversion and the collateral in the vault cannot be exchanged for outstanding tokens. However, these vaults will also not receive any YOU tokens. Any one vault can only do the opt-in decision once and it is non reversible. The below description is for all uUSD vaults and uDEFI vaults which have opted in. In the future this will likely be harmonised between different tracker tokens.
 
@@ -32,7 +32,7 @@ Once there are types assets on the platform which have a different mix of upfron
 
 
 
-|#|Comment| Asset| Underlying| Collateral | Opt-Out<sup>1</sup>| YOU token claim weight [tez]|
+|#|Comment| Asset| Underlying| Collateral | Opt-In<sup>1</sup>| YOU token claim weight [tez]|
 |:---|:---|:---|:---|:---|:---|:---|
 | 1| n/a | uBTC | BTC | tez | no | outstanding token amount<sup>2</sup> * target price<sup>3</sup>|
 | 2| n/a | uBTC | BTC | tez | yes | 0 |
@@ -50,7 +50,7 @@ Once there are types assets on the platform which have a different mix of upfron
 
 
 <ul>
-    <li><sup>1</sup> The opt out feature described <a href="/governance/Governance-Token#opt-out">above</a>. 
+    <li><sup>1</sup> The opt-in/opt-out feature described <a href="/governance/Governance-Token#opt-in">above</a>. 
     </li>
     <li><sup>2</sup> The <a href="/syntheticAssets/stableTokens/collateralManagement/Collateral-Management-Details#terms">outstanding token amount</a> in each vault is only observed at the time of the last vault action (<a href="/syntheticAssets/stableTokens/lifecycle/Minting-and-Burning">minting, burning</a>, depositing or withdrawing). The change in outstanding token amount caused by the liability interest rate since the last vault action is not reflected. Changes in the exchange rates since the last vault action are also not reflected.
     </li>
