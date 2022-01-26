@@ -7,7 +7,7 @@ The following instances of youves tracker tokens are available.
 
 |Ticker|Tracked Underlying|Target Price| Deployment Net | Status | 
 |:---|:---|:---|:---|:---|
-|uBTC|The Bitcoin price (BTC) measured in USD.|The price of one uBTC measured in BTC aims to be 1.0.| Testnet| Active starting from January 2022 |
+|uBTC|The Bitcoin price (BTC) measured in USD.|The price of one uBTC measured in BTC aims to be 1.0.| Mainnet | Active |
 |uDEFI|The ubinetic Decentralised Finance Index (DEFI), the ubinetic index tracking five major decentralised finance tokens.|The price of one uDEFI measured in DEFI aims to be 1.0.| Mainnet| Active |
 |uUSD|The U.S. Dollar (USD), the official currency of United States of America|The price of one uUSD measured in USD aims to be 1.0.| Mainnet | Active |
 |uXAU| The gold price (XAU) measured in USD. |The price of one uXAU measured in XAU (Gold) aims to be 1.0.| Testnet| Active starting from January 2022 |
