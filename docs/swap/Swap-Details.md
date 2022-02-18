@@ -39,18 +39,21 @@ Source: https://github.com/tezos-checker/flat-cfmm
 
 ## Pairs
 
+For convenience the youves swap frontend also offers to swap pairs, which are not on the youves backend. This includes for example the uUSD/YOU pair on [Quipuswap](https://quipuswap.com/).
+
 Pairs considered for the flat curve CFMM, should be highly correlated.
 
-|#|Pair|Fees |Status |
-|:---|:---|:---|:---|
-|1| wwBTC<\>tzBTC | 0.15% | Active |
-|2| uBTC<\>tzBTC  | 0.15% | Active |
-|3| uUSD<\>wUSDC  | 0.15% | Active from Q1 2022 |
+|#|Pair|Fees |Status | Swap Location |
+|:---|:---|:---|:---|:---|
+|1| wwBTC/tzBTC | 0.15% | Active | youves swap |
+|2| uBTC/tzBTC  | 0.15% | Active | youves swap |
+|3| uUSD/wUSDC  | 0.15% | Active | youves swap |
+|4| uUSD/kUSD   | 0.15% | Active | youves swap |   
 
-50% of the fees go to the platform profits and 50% go to the liquidity providers.
+
+For the pairs on youves, 50% of the fees go to the platform profits and 50% go to the liquidity providers.
 
 ## Liquidity Provision
-
 Any user can become a liquidity provider. 
 
 ### Adding Liquidity

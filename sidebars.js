@@ -114,6 +114,16 @@ module.exports = {
     },  
     {
       type: "category",
+      label: "Farm",
+      items: [
+        "farm/Farm-Introduction",
+        "farm/Farm-Details",
+        //"farm/Farm-Examples",
+        ],
+      collapsed: true,
+    },
+    {
+      type: "category",
       label: "Markets and Data",
       items: [
         //"marketsAndData/Quotation-Conventions",
