@@ -45,10 +45,10 @@ Pairs considered for the flat curve CFMM, should be highly correlated.
 
 |#|Pair|Fees |Status | Swap Location |
 |:---|:---|:---|:---|:---|
-|1| wwBTC<\>tzBTC | 0.15% | Active | youves |
-|2| uBTC<\>tzBTC  | 0.15% | Active | youves |
-|3| uUSD<\>wUSDC  | 0.15% | Active | youves |
-|4| uUSD<\>kUSD   | 0.15% | Active | youves |   
+|1| wwBTC<\>tzBTC | 0.15% | Active | youves swap |
+|2| uBTC<\>tzBTC  | 0.15% | Active | youves swap |
+|3| uUSD<\>wUSDC  | 0.15% | Active | youves swap |
+|4| uUSD<\>kUSD   | 0.15% | Active | youves swap |   
 
 
 For the pairs on youves, 50% of the fees go to the platform profits and 50% go to the liquidity providers.

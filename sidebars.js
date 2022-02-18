@@ -118,7 +118,7 @@ module.exports = {
       items: [
         "farm/Farm-Introduction",
         "farm/Farm-Details",
-        "farm/Farm-Examples",
+        //"farm/Farm-Examples",
         ],
       collapsed: true,
     },
