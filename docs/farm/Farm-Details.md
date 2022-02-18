@@ -37,11 +37,11 @@ Both `now` and timestamp `ts_applied` have seconds as units. `now` is expressed 
     max_release_days = 180
     max_release_seconds = max_release_days * 24 * 60 *60 =  15,552,000
 
-To calculate the age a given time `age_current` the formula is as follows:
+To calculate the age at a given time `age_current`, the formula is as follows:
 
     age_current = MIN(max_release_seconds, now - ts_applied)
 
-The weight at a given time `weight_current` is:
+The weight at a given time `weight_current` is
 
     weight_current = age_current/max_release_seconds
 
@@ -55,7 +55,12 @@ Upon adding more LP tokens to the pool, the applied age `age_applied` and `numbe
 As a consequence the applied timestamp `ts_applied` is updated as follows:
 
     ts_applied = now - age_applied 
-If the `number_LP_tokens_current` previously was 0, then `age_applied = 0` and `ts_applied = now`.
+If the `number_LP_tokens_current` previously was 0, then 
+
+    age_applied = 0 
+and 
+
+    ts_applied = now
 
 
 When claiming rewards, the claim which gets paid out is `weighted_reward_payout`. It is calculated as:
