@@ -21,16 +21,16 @@ The weekly reward amount gets distributed to stakers in the farm. Depending on t
 |#| Reward Type | Description |
 |:---|:---|:---|
 |1| Flat | The rewards are allocated over time, proportionally to the user's stake in the farm and the weekly reward. This is how most farms work.|
-|2| Long-term inventive | The the weight of a user's stake is are growing linearly over time, up to the maximum after 180 days. Any . The goal is to incentivise long term staking. |
+|2| Long-term inventive | The the weight of a user's stake is are growing over time, up to the maximum at 180 days age of the stake. More details below. The goal is to incentivise long term staking. |
 
 
 ### Long-Term Incentive
 
-At any time a user's `token_weight` is equal to 
+At any time a user's `token_fraction` is equal to 
 
-    token_weight = number_LP_tokens_of_user / number_LP_tokens_total
+    token_fraction = number_LP_tokens_of_user / number_LP_tokens_total
 
-The calculation of a user's maximum weight rewards `reward_payout` for its `token_weight` in the farm over time is equal to the method in any normal farm without any long term incentive.
+The calculation of a user's unweighted rewards `reward_payout` for its `token_fraction` in the farm over time is calcualted the same way as in any normal farm without any long term incentive.
 
 Both `now` and timestamp `ts_applied` have seconds as units. `now` is expressed as the current [Unix Epoch time](https://en.wikipedia.org/wiki/Unix_time).
 
@@ -62,7 +62,7 @@ When claiming rewards, the claim which gets paid out is `weighted_reward_payout`
 
     weighted_reward_payout = reward_payout * weight_current
 
-Furthermore, the residual of `reward_payout - weighted_reward_payout` is distributed proportinally to the ongoing participants in the farm, proportional to their `token_weight` and finally the claiming user's `reward_payout` gets reset.
+Furthermore, the residual of `reward_payout - weighted_reward_payout` is distributed proportinally to the ongoing participants in the farm, proportional to their `token_fraction` and finally the claiming user's `reward_payout` gets reset.
 
     reward_payout = 0 
 
@@ -76,8 +76,8 @@ A user's stake of LP tokens can only be withdrawn in full and upon withdrawing, 
 
 |#|Pair|Swap Location |Reward Asset| Reward Amount| Reward Type|
 |:---|:---|:---|:---|:---|:---|
-|1| uUSD<\>wUSDC | youves swap | YOU | 142 per day |Flat|
-|1| uUSD<\>uBTC | Quipuswap | YOU | 142 per day |Long-term|
+|1| uUSD/wUSDC | youves swap | YOU | 142 per day |Flat|
+|1| uUSD/uBTC | Quipuswap | YOU | 142 per day |Long-term|
 
 
 The reward amounts can change over time. Specifically the YOU reward will most likely change once the [halving of the YOU tokens](/governance/Governance-Token#available-you-tokens) happens.
