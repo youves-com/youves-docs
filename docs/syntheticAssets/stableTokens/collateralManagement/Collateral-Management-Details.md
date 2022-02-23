@@ -13,21 +13,16 @@ import useBaseUrl from "@docusaurus/useBaseUrl"
 
 The user may choose between the following eligible collateral types:
 
-
 |#| Token Ticker |Collateral Ticker|Collateral Description|Target Collateral Ratio|Emergency Collateral Ratio|
 |:---|:---|:---|:---|:---|:---|
-|1| uBTC |XTZ or tez|The native currency of the Tezos Blockchain.|300%|200%|
+|1| uBTC |XTZ or tez|The native currency of the Tezos blockchain.|300%|200%|
 |2| uBTC |tzBTC LB|The token of the tez/tzBTC lquidity baking.|300%|200%|
 |3| uDEFI |uUSD |The youves uUSD stable token.|300%|200%|
-|4| uUSD |XTZ or tez|The native currency of the Tezos Blockchain.|300%|200%|
+|4| uUSD |XTZ or tez|The native currency of the Tezos blockchain.|300%|200%|
 |5| uUSD |tzBTC LB|The token of the tez/tzBTC lquidity baking.|300%|200%|
 |6| uXAU |uUSD |The youves uUSD stable token.|300%|200%|
 
-
-
-
 ## Baking
-
 
 ### Collateral Eligible for Baking
 
