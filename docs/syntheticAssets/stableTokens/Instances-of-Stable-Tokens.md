@@ -24,10 +24,9 @@ Synthetic crypto assets are tradeable 24 hours, 7 days a week. No special treatm
 
 ### Synthetic Non-Crypto Assets
 
-Synthetic non-crypto assets are based on “traditional finance” and do not have underlying markets which offer high-trading-volume 24 hours, 7 days a week.
-There are different ways of dealing with this. 
+Synthetic non-crypto assets are based on “traditional finance” and do not have underlying markets which offer high-trading-volume price feeds 24 hours, seven days a week.
 
-The youves platform currently distinguishes between actions which require an oracle price feed and those that do not. Those that do not need an oracle price feed, have no restrictions  
+There are different ways of dealing with this. The youves platform currently distinguishes between actions that require an oracle price feed and those that do not. Those that do not need an oracle price feed have no restrictions. Those actions that need an oracle price feed have restricted hours, as shown below.   
 
 Active non-stop
 - trading 
@@ -41,6 +40,6 @@ Restricted hours
 - step-ins 
 
 
-|Ticker|Restricted hours |
+|Ticker|Restricted Hours |
 |:---|:---|
 |uXAU|The weekend is defined as Friday 21:00 UTC to Monday 0:00 UTC, currently there are no adjustments for daylight savings time in any market. |
