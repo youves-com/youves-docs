@@ -82,7 +82,7 @@ A user's stake of LP tokens can only be withdrawn in full and upon withdrawing, 
 |#|Pair|Swap Location |Reward Asset| Reward Amount| Reward Type|
 |:---|:---|:---|:---|:---|:---|
 |1| uUSD/wUSDC | youves swap | YOU | 357.14 per day |Flat|
-|1| uUSD/uBTC | Quipuswap | YOU | 142.86 per day |Long-term|
+|2| uUSD/uBTC | Quipuswap | YOU | 142.86 per day |Long-term|
 
 
 The reward amounts can change over time. Specifically the YOU reward will most likely change once the [halving of the YOU tokens](/governance/Governance-Token#available-you-tokens) happens.
