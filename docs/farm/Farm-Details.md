@@ -30,7 +30,7 @@ At any time a user's `token_fraction` is equal to
 
     token_fraction = number_LP_tokens_of_user / number_LP_tokens_total
 
-The calculation of a user's unweighted rewards `reward_payout` for its `token_fraction` in the farm over time is calcualted the same way as in any normal farm without any long term incentive.
+The calculation of a user's unweighted rewards `reward_payout` for its `token_fraction` in the farm over time is calculated the same way as in any normal farm without any long term incentive.
 
 Both `now` and timestamp `ts_applied` have seconds as units. `now` is expressed as the current [Unix Epoch time](https://en.wikipedia.org/wiki/Unix_time).
 
