@@ -20,17 +20,35 @@ The weekly reward amount gets distributed to stakers in the farm. Depending on t
 
 |#| Reward Type | Description |
 |:---|:---|:---|
-|1| Flat | The rewards are allocated over time, proportionally to the user's stake in the farm and the weekly reward. This is how most farms work.|
+|1| Flat incentive | The rewards are allocated over time, proportionally to the user's stake in the farm and the weekly reward. This is how most farms work.|
 |2| Long-term inventive | The the weight of a user's stake is are growing over time, up to the maximum at 180 days age of the stake. More details below. The goal is to incentivise long term staking. |
 
 
-### Long-Term Incentive
+### Flat Incentive
+
+Farms have a defined reward distribution per period. this can be weeks, days and for calculation purposes typically seconds. 
+
+    rewards_per_week 
+    rewards_per_day = rewards_per_week / 7 
+    rewards_per_second = rewards_per_day / (24 * 60 *60) 
+
 
 At any time a user's `token_fraction` is equal to 
 
-    token_fraction = number_LP_tokens_of_user / number_LP_tokens_total
+    token_fraction = number_staked_LP_tokens_of_user / number_LP_tokens_total
 
-The calculation of a user's unweighted rewards `reward_payout` for its `token_fraction` in the farm over time is calculated the same way as in any normal farm without any long term incentive.
+The calculation of a user's rewards `reward_payout` is straightforward for any time period `time_period_in_seconds` where the `token_fraction` and `rewards_per_second` stay constant.
+
+    period_reward_payout[i] = token_fraction[i] * time_period_in_seconds[i] * rewards_per_second[i]
+
+The `aggregated_reward_payout` is just the sum of the `reward_payout`.
+    aggregated_reward_payout[i] = aggregated_reward_payout[i-1] + period_reward_payout[i]
+
+Whenever either of `token_fraction` and `rewards_per_second` need to be recalculated, the above formula can be re-applied.
+
+### Long-Term Incentive
+
+The unweighted reward payout `reward_payout` and `aggregated_reward_payout` is as in the flat incentive case above. 
 
 Both `now` and timestamp `ts_applied` have seconds as units. `now` is expressed as the current [Unix Epoch time](https://en.wikipedia.org/wiki/Unix_time).
 
@@ -63,17 +81,19 @@ and
     ts_applied = now
 
 
-When claiming rewards, the claim which gets paid out is `weighted_reward_payout`. It is calculated as:
+When claiming rewards, the claim which gets paid out is `weighted_aggregate_reward_payout`. It is calculated as:
 
-    weighted_reward_payout = reward_payout * weight_current
+    weighted_aggregate_reward_payout = aggregated_reward_payout * weight_current
 
-Furthermore, the residual of `reward_payout - weighted_reward_payout` is distributed proportinally to the ongoing participants in the farm, proportional to their `token_fraction` and finally the claiming user's `reward_payout` gets reset.
+Furthermore, the residual of `aggregated_reward_payout - weighted_aggregate_reward_payout` is distributed to the ongoing participants in the farm, proportional to their `token_fraction`. 
 
-    reward_payout = 0 
+Finally the claiming user's `aggregated_reward_payout` gets reset.
+
+    aggregated_reward_payout = 0 
 
 When claiming without withdrawing LP tokens, the applied timestamp `ts_applied` remains unchanged.
 
-A user's stake of LP tokens can only be withdrawn in full and upon withdrawing, the `weighted_reward_payout` is calculated and the rewards are automatically claimed and the residual rewards are distributed to the farm. 
+A user's stake of LP tokens can only be withdrawn in full and upon withdrawing, the `aggregated_reward_payout` is calculated and the rewards are automatically claimed and the residual rewards are distributed to the farm. 
 
 
 ## Pairs
@@ -81,8 +101,14 @@ A user's stake of LP tokens can only be withdrawn in full and upon withdrawing, 
 
 |#|Pair|Swap Location |Reward Asset| Reward Amount| Reward Type|
 |:---|:---|:---|:---|:---|:---|
-|1| uUSD/wUSDC | youves swap | YOU | 357.14 per day |Flat|
+|1| uUSD/wUSDC | youves swap | YOU | 175.38 per day |Flat|
 |2| uUSD/uBTC | Quipuswap | YOU | 142.86 per day |Long-term|
+|3| uUSD/kUSD | youves swap | YOU | 218.73 per day |Long-term|
+|4| uUSD/USDtz | youves swap | YOU | 142.86 per day |Long-term|
+|5| uUSD/wUSDC | youves swap | YOU | 178.57 per day |Long-term|
+|6| uUSD/YOU | Plenty | YOU | 285.71 per day |Long-term|
+|7| uUSD/uDEFI | Plenty | YOU | 71.43 per day |Long-term|
+
 
 
 The reward amounts can change over time. Specifically the YOU reward will most likely change once the [halving of the YOU tokens](/governance/Governance-Token#available-you-tokens) happens.
