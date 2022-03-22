@@ -30,6 +30,18 @@ The current constituents are the following.
 
 For any rebalancing, the values for market cap and price USD of the tokens are observed on [Coinmarketcap](https://coinmarketcap.com/) for convenience. The precisions are 100 million for the market cap and 1 cent for the token price USD respectively, in line with the data on the historical graphs on [Coinmarketcap](https://coinmarketcap.com/) to simplify verification.
 
+As of 2022-03-21 08:00 UTC
+
+|Token|Market Cap|Market Cap %|Price USD|Circulating Supply|% * 1 USD|# tokens|
+|:---|---:|---:|---:|---:|---:|---:|
+|Aave|2,100,000,000|3.70%|150.80|13,652,778.59|0.0494|0.000328|
+|Cake|1,900,000,000|2.72%|6.52|284,736,222.59|0.0447|0.006855|
+|Link|6,900,000,000|12.47%|14.76|467,009,549.52|0.1623|0.010997|
+|Luna|34,400,000,000|70.45%|94.46|364,339,904.53|0.8092|0.008567|
+|Uni|6,400,000,000|10.67%|9.36|687,539,809.32|0.1506|0.016085|
+||||||||
+|DEFI|51,700,000,000|100.00%|||1.2162||
+
 As of 2021-09-21 08:00 UTC
 
 |Token	|Market Cap	|Market Cap %	|Price USD	|Circulating Supply	|% * 1 USD	|# tokens	|
