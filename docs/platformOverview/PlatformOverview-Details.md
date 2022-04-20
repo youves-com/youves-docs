@@ -1,6 +1,12 @@
 ---
 title: Platform Details
 ---
+import useBaseUrl from "@docusaurus/useBaseUrl";
+
+## Architecture Diagram
+
+<img alt="youves architecture diagram" src={useBaseUrl("/img/youves_architecture.jpg")} />
+
 
 ## Terms 
 
