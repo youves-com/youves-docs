@@ -155,6 +155,15 @@ module.exports = {
       collapsed: true,
     },
 
+    {
+      type: "category",
+      label: "Postmortems",
+      items: [
+        "postmortems/postmortem_incident_1",
+      ],
+      collapsed: true,
+    },
+
     "glossary/Glossary",
   ],
 };
