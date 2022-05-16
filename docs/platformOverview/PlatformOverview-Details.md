@@ -33,3 +33,34 @@ import useBaseUrl from "@docusaurus/useBaseUrl";
 | Staking Pool Yearly Interest Rate | The yearly interest rate divided by the staking ratio. |
 | Staking Pool Yearly Return | Staking pool yearly interest rate times staked youves tracker tokens. |
 
+
+## Error Messages
+
+When interactions with the platform fail, oftentimes there is an error code displayed in the json error message. 
+
+This is an error message with the error code "602".
+<img alt="Error code - Amount too low" src={useBaseUrl("/img/amount_too_low.png")} />
+
+Below is a selection of these error codes. 
+
+|Error Code|Meaning|
+|:---|:---|
+|400|NOT_INTERNAL|
+|401|NOT_ADMIN|
+|403|SETTLEMENT_NOT_ALLOWED|
+|404|NOT_OWNER|
+|502|INVALID_VIEW|
+|600|AMOUNT_DOES_NOT_MATCH|
+|601|INSUFFICIENT_TOKEN_AMOUNT|
+|602|AMOUNT_TOO_SMALL|
+|603|INVALID_PARAMETER|
+|610|TOO_LATE|
+|611|TOO_EARLY|
+|700|INTENT_ALREADY_EXISTS|
+|800|NO_VAULT|
+|801|NOT_ENOUGH_COLLATERAL|
+|802|NOT_BELOW_EMERGENCY|
+|803|TOO_MUCH_LIQUIDATION|
+|804|NO_VESTER_SET|
+|900|PRICE_TOO_OLD|
+
