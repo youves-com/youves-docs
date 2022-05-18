@@ -73,6 +73,82 @@ The below example is on uUSD. The same logic applies to other tracker tokens.
 5. The remaining collateral is XTZ 70, worth USD 140.00.  
 6. The remaining minted amount is 46.67, which results in a collateral ratio of 300%.
  
+## Executing a Step-in 
 
- 
+The [youves frontend](https://app.youves.com/) no longer supports manual step-in directly. As a consequence, manual step-ins have to be done through a block explorer, such as [Better Call Dev (BCD)](https://better-call.dev/). Alternatively a bot can be coded to interact directly with the smart contracts. 
+
+### Executing a Step-in manually via Better Call Dev
+
+Please note that Better CallDev may not always have data representing the latest block on the tezos chain.
+#### Find a Vault
+1. Go to the vaults [map](https://app.youves.com/uusd/tez/vaults-overview) and select the token - collateral combination of interest.
+<img alt="" src="/img/"/>
+2. Find a vault in the [map](https://app.youves.com/uusd/tez/vaults-overview) appears to be open for step-ins.
+<img alt="" src="/img/"/>
+3. Click on the owner address below the `KT1...` contract address to get to [tezblock](https://tezblock.io/). This is typically a `tz...` wallet address, but can also be another `KT1...` contract address.  
+<img alt="" src="/img/"/>
+4. In tezblock, copy the owner address by clicking the copy button.
+<img alt="" src="/img/"/>
+
+#### Check the Vault Details   
+5. Open the [list of token - collateral combinations](/syntheticAssets/stableTokens/collateralManagement/Collateral-Management-Details#eligibleCollateral) 
+6. Open BCD by clicking on the engine address which matches the chosen token - collateral combination above.
+6. Click on the `Big Map [...]` button to the right of `vault_contexts` to see the existing vaults.
+7. Enter the previously found owner address into the search bar.
+8. Click on the owner address.
+9. Make note of the values next to `balance` (collateral) and `minted` (minted amount) 
+    - Note that the smart contracts do lazy updating, so both these values may not incorporate the latest baking rewards (where applicable) and/or accrued interest. This can impact all following calculations.
+10. Normalise the values by taking into account the decimals.
+    - The collateral `decimals` canbe found at [Eligible Collateral](http://localhost:3000/syntheticAssets/stableTokens/collateralManagement/Collateral-Management-Details#eligibleCollateral)
+    - Form the minted amount the youves tracker tokens all have 12 decimals.
+    ```python
+    collateral_factor = 10 ^ decimals
+    normalised_balance = balance / collateral_factor
+    normalised_minted = minted / 10E12 
+    ```
+    - Please note that BCD displays tez values without the 6 decimal shift and adds a ꜩ symbol. Once you click on `balance`, the value will be displayed as "mutez" (millionth of tez), so the 6 decimals are incorporated.
+
+#### Calculate the Collateral Ratio
+11. Further normalise the values for `balance` and `minted` by transforming them into a common currency, i.e. tez or USD. The exchange rates are denoted as `tez/collateral_type` and `tez/token_type` respectively.
+    ```python
+    normalised_balance_in_tez = normalised_balance / (tez/collateral_type)
+    normalised_minted_in_tez = normalised_minted / (tez/token_type)
+    ```
+12. Calculate the collateral ratio by dividing `minted` by `balance`.
+    ```python
+    collateral_ratio = normalised_minted_in_tez / normalised_balance_in_tez 
+    ```
+
+#### Check that a Vault is Open for Liquidation
+13. Make note of the value for `is_being_liquidated`.
+14. Check that the vault in question can actually be liquidated. This can be done if either
+    - The collateral ratio is < 300% AND `is_being_liquidated` = `true`
+    or
+    - The collateral ratio is < 200%.
+
+#### Establish the Maximum Amount to be Burned   
+15. Calculate the `excess_minted_amount`
+    ```python
+    target_minted_amount = normalised_balance_in_tez * 300% * (tez/token_type)
+    excess_minted_amount = normalised_minted - target_minted_amount
+    ```
+16. The `max_burn_amount` is the `excess_minted_amount` multiplied by 1.6.
+    Calculate the `excess_minted_amount`
+    ```python
+    max_burn_amount = excess_minted_amount * 1.6
+    max_burn_amount_pitoken = max_burn_amount * 1E12
+    ```
+
+#### Execute the Liquidation/Step-in
+15. Click on `Interact`.
+16. Select `liquidate` from the list on the left.
+17. Enter the required information: 
+    - Enter the saved owner address from above into `vault_owner`.
+    - Enter the step in amount into `token_amount`. Make sure the number is not larger than `max_burn_amount_pitoken`.
+    - Press `Fill` next to "source" to enter your own wallet address.
+18. "amount" can be ignored.
+19. Press `Execute`.
+    - To test, press `Simulate` to check whether the transaction will likely fail.
+    - To actually execute the liquidation/step-in click either wallet or Spire, depending on the wallet set-up and confirm the transaction.
+    - In case this fails, some of the error codes can be compared to the [list](/platformOverview/PlatformOverview-Details#error-messages). 
 

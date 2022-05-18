@@ -3,14 +3,16 @@ title: Instances of Tracker Tokens
 ---
 
 
-The following instances of youves tracker tokens are available. 
+The following instances of youves tracker tokens are available. They all have the contract address [KT1XRPEPXbZK25r3Htzp2o1x7xdMMmfocKNW](https://better-call.dev/mainnet/KT1XRPEPXbZK25r3Htzp2o1x7xdMMmfocKNW/storage) with different ids (see below). They all have 12 decimals.
 
-|Ticker|Tracked Underlying|Target Price| Deployment Net | Status | Is Crypto Asset|
+|Ticker|Tracked Underlying|ID| Deployment Net | Status | Is Crypto Asset|
 |:---|:---|:---|:---|:---|:---|
-|uBTC|The Bitcoin price (BTC) measured in USD.|The price of one uBTC measured in BTC aims to be 1.0.| Mainnet | Active | Yes |
-|uDEFI|The ubinetic Decentralised Finance Index (DEFI), the ubinetic index tracking five major decentralised finance tokens.|The price of one uDEFI measured in DEFI aims to be 1.0.| Mainnet| Active | Yes |
-|uUSD|The U.S. Dollar (USD), the official currency of United States of America|The price of one uUSD measured in USD aims to be 1.0.| Mainnet | Active | Yes |
-|uXAU| The gold price (XAU) measured in USD. |The price of one uXAU measured in XAU (Gold) aims to be 1.0.| Testnet| Active  | No |
+|uUSD|The U.S. Dollar (USD), the official currency of United States of America| [0](https://better-call.dev/mainnet/KT1XRPEPXbZK25r3Htzp2o1x7xdMMmfocKNW/tokens?token_id=0) | Mainnet|  Active | Yes |
+|uDEFI|The ubinetic Decentralised Finance Index (DEFI), the ubinetic index tracking five major decentralised finance tokens.|[1](https://better-call.dev/mainnet/KT1XRPEPXbZK25r3Htzp2o1x7xdMMmfocKNW/tokens?token_id=1)| Mainnet| Active | Yes |
+|uBTC|The Bitcoin price (BTC) measured in USD.|[2](https://better-call.dev/mainnet/KT1XRPEPXbZK25r3Htzp2o1x7xdMMmfocKNW/tokens?token_id=2)| Mainnet | Active | Yes |
+
+
+For all of the above, the target price of one tracker token is one unit of the tracked underlying. 
 
 
 ## Opt-in
