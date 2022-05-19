@@ -108,18 +108,24 @@ When claiming without withdrawing LP tokens, the applied timestamp `ts_applied` 
 A user's stake of LP tokens can only be withdrawn in full and upon withdrawing, the `aggregated_reward_payout` is calculated and the rewards are automatically claimed and the residual rewards are distributed to the farm. 
 
 
-## Pairs
+## Rewards
 
+The below table shows the ongoing rewards per day in YOU tokens for the youves farms.
 
-|#|Pair|Swap Location |Reward Asset| Reward Amount| Reward Type|
-|:---|:---|:---|:---|:---|:---|
-|1| uUSD/wUSDC | youves swap | YOU | 175.38 per day |Flat|
-|2| uUSD/uBTC | Quipuswap | YOU | 142.86 per day |Long-term|
-|3| uUSD/kUSD | youves swap | YOU | 218.73 per day |Long-term|
-|4| uUSD/USDtz | youves swap | YOU | 142.86 per day |Long-term|
-|5| uUSD/wUSDC | youves swap | YOU | 178.57 per day |Long-term|
-|6| uUSD/YOU | Plenty | YOU | 285.71 per day |Long-term|
-|7| uUSD/uDEFI | Plenty | YOU | 71.43 per day |Long-term|
+|#|Pair|Exchange|From: - | From: 2022-05-16|
+|---: |:---|:---|:---|:---|
+| | | |**To: 2022-05-16** | **To: current**|
+|1|uUSD/kUSD|youves swap|142.86|142.86|
+|2|uUSD/USDtz|youves swap|142.86|142.86|
+|3|uUSD/wUSDC|youves swap|178.57|250.00|
+|4|uUSD/wUSDC ST[^1]|youves swap|178.57|89.29|
+|5|uUSD/QUIPU|Quipuswap|71.43|71.43|
+|6|uUSD/tez|Quipuswap|142.86|142.86|
+|7|uUSD/uBTC|Quipuswap|142.86|142.86|
+|8|uUSD/uDEFI|Plenty|71.43|0.00|
+|9|uUSD/YOU|Plenty|285.71|375.00|
+
+[^1] ST: Short term (normal) Farm
 
 
 

@@ -75,7 +75,7 @@ The below example is on uUSD. The same logic applies to other tracker tokens.
  
 ## Executing a Step-in 
 
-The [youves frontend](https://app.youves.com/) no longer supports manual step-in directly. As a consequence, manual step-ins have to be done through a block explorer, such as [Better Call Dev (BCD)](https://better-call.dev/). Alternatively a bot can be coded to interact directly with the smart contracts. 
+The [youves frontend](https://app.youves.com/) does not supports manual step-in directly. As a consequence, manual step-ins have to be done through a block explorer, such as [Better Call Dev (BCD)](https://better-call.dev/). Alternatively a bot can be coded to interact directly with the smart contracts. 
 
 ### Executing a Step-in manually via Better Call Dev
 
