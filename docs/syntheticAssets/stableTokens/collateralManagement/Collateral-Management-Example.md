@@ -97,9 +97,9 @@ Please note that Better CallDev may not always have data representing the latest
 7. Enter the previously found owner address into the search bar.
 8. Click on the owner address.
 9. Make note of the values next to `balance` (collateral) and `minted` (minted amount) 
-    - Note that the smart contracts do lazy updating, so both these values may not incorporate the latest baking rewards (where applicable) and/or accrued interest. This can impact all following calculations.
+    - Note that the smart contracts do lazy updating, so both these values may not incorporate the latest baking rewards (where applicable) and/or accrued interest. As a consequence, both `balance` and `minted` may have values that are smaller than the actual current values. However, given the size of the baking rewards and the interest rate, the differences should be not too large. In any case, this can impact all following calculations.
 10. Normalise the values by taking into account the decimals.
-    - The collateral `decimals` canbe found at [Eligible Collateral](http://localhost:3000/syntheticAssets/stableTokens/collateralManagement/Collateral-Management-Details#eligibleCollateral)
+    - The collateral `decimals` canbe found at [Eligible Collateral](/syntheticAssets/stableTokens/collateralManagement/Collateral-Management-Details#eligibleCollateral)
     - Form the minted amount the youves tracker tokens all have 12 decimals.
     ```python
     collateral_factor = 10 ^ decimals
@@ -132,10 +132,10 @@ Please note that Better CallDev may not always have data representing the latest
     target_minted_amount = normalised_balance_in_tez * 300% * (tez/token_type)
     excess_minted_amount = normalised_minted - target_minted_amount
     ```
-16. The `max_burn_amount` is the `excess_minted_amount` multiplied by 1.6.
+16. The `max_burn_amount` is the `excess_minted_amount` multiplied by 1.6, subject to an upper limit of all minted tokens from that vault.
     Calculate the `excess_minted_amount`
     ```python
-    max_burn_amount = excess_minted_amount * 1.6
+    max_burn_amount = MIN(normalised_minted, excess_minted_amount * 1.6)
     max_burn_amount_pitoken = max_burn_amount * 1E12
     ```
 

@@ -29,9 +29,9 @@ The user may choose between the following eligible collateral types:
 |Collateral Ticker|Collateral Description| Contract Address | Id |Decimals|
 |:---|:---|:---|:---|---:|
 |XTZ or tez|The native currency of the Tezos blockchain.    |n/a                                 |n/a |6 |
-|uUSD      |The youves uUSD stable token.                   |KT1XRPEPXbZK25r3Htzp2o1x7xdMMmfocKNW|0   |12|
-|tzBTC LB  |The token of the tez/tzBTC lquidity baking.     |KT1AafHA1C1vk959wvHWBispY9Y2f3fxBUUo|n/a |0 |
-|tzBTC     |A wrapped bitcoin token on the Tezos blockchain.|KT1PWx2mnDueood7fEmfbBDKx1D9BAnnXitn|n/a |8 |
+|uUSD      |The youves uUSD stable token.                   |[KT1XRPEPXbZK25r3Htzp2o1x7xdMMmfocKNW](https://better-call.dev/mainnet/KT1XRPEPXbZK25r3Htzp2o1x7xdMMmfocKNW/tokens?token_id=0)|0   |12|
+|tzBTC LB  |The token of the tez/tzBTC lquidity baking.     |[KT1AafHA1C1vk959wvHWBispY9Y2f3fxBUUo](https://better-call.dev/mainnet/KT1AafHA1C1vk959wvHWBispY9Y2f3fxBUUo/tokens?token_id=0)|n/a |0 |
+|tzBTC     |A wrapped bitcoin token on the Tezos blockchain.|[KT1PWx2mnDueood7fEmfbBDKx1D9BAnnXitn](https://better-call.dev/mainnet/KT1PWx2mnDueood7fEmfbBDKx1D9BAnnXitn/tokens?token_id=0)|n/a |8 |
 
 
 ## Baking
