@@ -160,6 +160,8 @@ module.exports = {
       label: "Postmortems",
       items: [
         "postmortems/postmortem_incident_1",
+        "postmortems/postmortem_incident_2",
+        "postmortems/postmortem_incident_3",
       ],
       collapsed: true,
     },
