@@ -112,8 +112,9 @@ A user's stake of LP tokens can only be withdrawn in full and upon withdrawing, 
 
 The below table shows the ongoing rewards per day in YOU tokens for the youves farms.
 
-|#|Pair|Exchange|From: - | From: 2022-05-16|
+|#|Pair|Exchange|Period 1 | Period 2|
 |---: |:---|:---|:---|:---|
+| | | |**From: -** | **From: 2022-05-16**|
 | | | |**To: 2022-05-16** | **To: current**|
 |1|uUSD/kUSD|youves swap|142.86|142.86|
 |2|uUSD/USDtz|youves swap|142.86|142.86|
