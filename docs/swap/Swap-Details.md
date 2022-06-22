@@ -22,20 +22,11 @@ The fees on each pair will be applied to the gross input on the swap, leaving th
 Below are graphs for the constant sum, the constant product and the constant function.
     
 #### Utility Curve
-<img alt="utility curve" src={useBaseUrl("/img/utility_curve.png")} />  
+<img alt="utility curve" src={useBaseUrl("/img/curve_comparison.svg")} />  
 
-Green: Constant product (hyperbola)  
-Blue: Constant sum (line)  
-Orange: Constant function  
+
 Source: https://github.com/tezos-checker/flat-cfmm
 
-#### Response Function
-<img alt="slippage" src={useBaseUrl("/img/response_function.png")} />
-
-Green: Constant product
-Blue: Constant sum   
-Orange: Constant function  
-Source: https://github.com/tezos-checker/flat-cfmm
 
 ## Pairs
 
