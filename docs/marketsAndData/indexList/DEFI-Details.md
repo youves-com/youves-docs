@@ -11,7 +11,7 @@ It follows the methodology outlined in the [Index Overview](/marketsAndData/inde
 
 ### Number of Constituents
 
-The Index is currently set up to contain five constituents.
+The Index is currently set up to contain four constituents.
 
 ### Selection of Constituents
 
@@ -22,37 +22,9 @@ The current constituents are the following.
 | 1   | AAVE | [AAVE](https://aave.com/)                   |
 | 2   | CAKE | [PancakeSwap](https://pancakeswap.finance/) |
 | 3   | LINK | [Chainlink](https://chain.link/)            |
-| 4   | LUNA | [Terra](https://www.terra.money/)           |
-| 5   | UNI  | [Uniswap](https://uniswap.org/)             |
+| 4   | UNI  | [Uniswap](https://uniswap.org/)             |
 
 
-### Period Start Details
-
-For any rebalancing, the values for market cap and price USD of the tokens are observed on [Coinmarketcap](https://coinmarketcap.com/) for convenience. The precisions are 100 million for the market cap and 1 cent for the token price USD respectively, in line with the data on the historical graphs on [Coinmarketcap](https://coinmarketcap.com/) to simplify verification.
-
-As of 2022-03-21 08:00 UTC
-
-|Token|Market Cap|Market Cap %|Price USD|Circulating Supply|% * 1 USD|# tokens|
-|:---|---:|---:|---:|---:|---:|---:|
-|Aave|2,100,000,000|3.70%|150.80|13,652,778.59|0.0494|0.000328|
-|Cake|1,900,000,000|2.72%|6.52|284,736,222.59|0.0447|0.006855|
-|Link|6,900,000,000|12.47%|14.76|467,009,549.52|0.1623|0.010997|
-|Luna|34,400,000,000|70.45%|94.46|364,339,904.53|0.8092|0.008567|
-|Uni|6,400,000,000|10.67%|9.36|687,539,809.32|0.1506|0.016085|
-||||||||
-|DEFI Index |51,700,000,000 |100.00% |||1.2162 ||
-
-As of 2021-09-21 08:00 UTC
-
-|Token	|Market Cap	|Market Cap %	|Price USD	|Circulating Supply	|% * 1 USD	|# tokens	|
-|:---	|---:	|---:	|---:	|---:	|---:	|---:	|
-|Aave	|4,000,000,000	|9.06%	|303.73	|13,169,591.41	|0.0906	|0.000298	|
-|Cake	|4,420,000,000	|10.02%	|19.77	|223,571,067.27	|0.1002	|0.005066	|
-|Link	|10,970,000,000	|24.86%	|24.19	|453,493,179.00	|0.2486	|0.010276	|
-|Luna	|11,640,000,000	|26.38%	|29.08	|400,275,103.16	|0.2638	|0.009070	|
-|Uni	|13,100,000,000	|29.69%	|21.41	|611,863,615.13	|0.2969	|0.013865	|
-|	|	|	|	|	|	|	|
-|DEFI Index	|44,130,000,000	|100.00%	|	|	|1.0000	|	|
 
 ### Period Performance
 
