@@ -148,7 +148,7 @@ module.exports = {
       label: "Governance",
       items: [
         "governance/Governance-Token",
-        "governance/Governance-Token-Examples",
+        //"governance/Governance-Token-Examples",
         "governance/Staking-Stability-Mechanism",
         "governance/Governance-Mechanism",
       ],
