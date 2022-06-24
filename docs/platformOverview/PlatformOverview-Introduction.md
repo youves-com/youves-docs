@@ -10,4 +10,4 @@ The youves tracker tokens can be sold or transferred to other parties. Minters w
 
 Synthetic asset holders can earn a [passive income](/syntheticAssets/stableTokens/incentiveFeatures/interestRates/Interest-Rate-Applied). The newly created synthetic asset represents a transparent and new asset on the blockchain.
 
-The self-governing aspect is initially managed by means of a [multi-sig process](/governance/Governance-Mechanism), but it will soon be managed by means of a [governance token](/governance/Governance-Token), the YOU token.
+The self-governing aspect is managed by a [governance process](/governance/Governance-Mechanism), where users can vote with their staked YOU [governance tokens](/governance/Governance-Token).

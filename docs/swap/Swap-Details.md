@@ -41,7 +41,7 @@ Pairs considered for the flat curve CFMM, should be highly correlated.
 |3| uUSD/wUSDC  | 0.15% | Active | youves swap |
 |4| uUSD/kUSD   | 0.15% | Active | youves swap |   
 
-
+### Fee Allocation
 For the pairs on youves, 50% of the fees go to the platform profits and 50% go to the liquidity providers.
 
 ## Liquidity Provision

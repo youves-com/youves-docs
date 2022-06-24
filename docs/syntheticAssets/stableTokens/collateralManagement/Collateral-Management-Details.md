@@ -69,6 +69,7 @@ youves as a platform does not charge a fee to bakers or on the baking rewards. T
 | Collateral Utilization | The target collateral ratio divided by the collateral ratio.|
 | Required Collateral | The amount of collateral, valued at the current exchange rate and given the current outstanding youves tracker tokens, which results in a collateral ratio at target level. |
 | Step In, Liquidation|Once the collateralization ratio drops below the emergency collateral ratio, the vault becomes available for step in by third parties. They can post and burn a certain amount of youves tracker tokens in order to 1) get the vault back to target collateral ratio and 2) collect a step in bonus out of the excess collateral of the vault. In total a party providing a step in on a vault will collect collateral with a value of `(1 + step in bonus) * posted youves tracker tokens`. The step in is a crucial aspect of the [incentive features](/syntheticAssets/stableTokens/incentiveFeatures/Incentive-Features-Introduction) of the platform to ensure adequate collateral backing.|  
+| Underfunded Vault | A vault with a collateral ratio of <=100%. Making it impossible to do a profitable [step in](/syntheticAssets/stableTokens/collateralManagement/Collateral-Management-Details).  |
 | Step In Bonus| 12.50% |
 | Reference Currency| USD |
 | Target Stable Token Value| The outstanding youves tracker tokens times the target price.|

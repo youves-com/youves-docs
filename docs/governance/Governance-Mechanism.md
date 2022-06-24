@@ -2,12 +2,10 @@
 title: Governance Mechanism
 ---
 
-For the purpose of governing and updating the platform, there is a governance process in place which is controlled by a group of keyholders that have an interest in the success of the platform. One key is held by ubinetic AG and six keys by six parties that are independent of ubinetic AG. Known and trusted tech teams in the Tezos ecosystem were selected as independent parties. The independent keyholders are encouraged to become significant holders of governance tokens over time, which they can acquire by either the [claiming process](/governance/Governance-Token) or through alternative channels.
+Youves is a decentralised and self-governed platform. As a Decentralised Autonomous Organization (DAO), the platform uses a defined governance process to propose new platform amendments. 
 
-The keyholders are members of a multisig contract, requiring any action to be approved by four of the seven members. A change of the configuration of the multisig requires the same quorum.
+## Voting Mechanism for YOU Holders
+Changes to youves are governed by a voting mechanism, that was established on youves governance page. When requested by ecosystem entities, a youves improvement proposal (YIP) is created and presented to the community with a request to cast their votes. Supported by Beacon, users can vote with the weight of YOUs in their wallet. YOU holders can either abstain, be 'in favor' of or be 'against' a YIP. The result of a vote is presented on youves and a report can be downloaded that is based on data on the Tezos blockchain.
 
-Any decisions on actions, updates and changes are made ordinarily on an annual basis. For urgent matters, however, an extraordinary vote can be requested by any of the keyholders. The vote then takes place within 48 hours.
-
-Subsequently, elements which require frequent adjustment will be moved to a voting system which is open to everyone and is purely based on governance token holdings. Examples are the selection of available oracles or other matters raised by the youves community. These votes will likely be done in a six-month rhythm.
-
-In any case, suggestions and planned changes will be discussed on the community discord server.
+## Deployment of Code Changes
+The deployment process of code changes that were accepted by a vote are controlled by a group of keyholders who have an interest in the success of the platform. Such deployments are prospective in nature and keyholders don’t have access to user assets. Key holders include two members of the developer team and five external parties independent of the developer. The keyholders are members in a multisig contract, requiring any action to be approved by four of the seven members. This includes changing the configuration of the multisig itself. youves keyholders are Agile Ventures, Baking Bad, ECAD Labs, Kukai, Madfish, Papers and ubinetic.

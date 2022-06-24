@@ -21,7 +21,11 @@ This may change in the future, especially if gas and storage costs rise signific
 
 Minters may claim free governance tokens ([YOU tokens](/governance/Governance-Token)) depending on the volume of their minting activity or they can buy them on the secondary market. 
 
-Besides voting on the further development of the platform, holders of YOU tokens have the possibility to stake their YOU tokens to participate in the profit sharing feature of the platform. In each second, the platform observes the recognised profits vs. the number of staked YOU tokens, calculates the profits per staked YOU token and allocates the profit share to each holder with staked YOU tokens. 
-These allocated profits remain available to holders with staked YOU tokens without expiry date and can be claimed at any point in time in the future.
+Besides voting on the further development of the platform, holders of YOU tokens have the possibility to stake their YOU tokens.
 
-The governance model is further described in section [Governance](/governance/Governance-Token.md).
+These stakers are eligible to receive staking rewards from the platform. However, if there are ever vaults with a collateral ratio under 100%, the [stability mechanism](/platformOverview/PlatformOverview-Automated#stability-mechanism) will be activated. As a consequence the YOU tokens in the staking pool will be locked and the necessary proportion of YOU tokens will be used to recapitalise these vaults all the way up to the [emergency level](/syntheticAssets/stableTokens/collateralManagement/Collateral-Management-Details#terms).
+In each second, the platform observes the recognised staking rewards vs. the number of staked YOU tokens, calculates the rewards per staked YOU token and does the allocation. 
+
+These allocated staking rewards remain available to holders without expiry date and can be claimed at any point in time in the future.
+
+The governance model is further described in section [Governance](/governance/Governance-Token).

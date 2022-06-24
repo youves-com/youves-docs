@@ -40,10 +40,9 @@ Minters run the risk that holders of youves tracker tokens ask them to deliver c
 
 Holders of youves tracker tokens that choose to stake them in the monitor conversion pool run the risk that a minter will exercise its conversion right. As a result, holders then have to deliver youves tracker tokens against collateral in the value of the minter's conversion right strike price times the number of the minter's youves tracker tokens. Right before exercising the conversion right, the youves tracker token will likely be worth more than the strike price, so the selected holder will probably receive less for its youves tracker tokens than the prevailing market price.
 
-### Governance Token Staker Risk
+### Governance Token Staker / Stability Mechanism Risk 
 
-This is not yet implemented.
-[//]: # (Holders of governance tokens that choose to stake their governance tokens in the bailout mechanism run the risk of losing some or all of their staked governance tokens in case the bailout mechanism gets activated.)
+Holders of governance tokens that choose to stake their governance tokens in the staking pool run the risk of losing some or all of their staked governance tokens in case the [stability mechanism](/governance/Staking-Stability-Mechanism#stability-mechanism) gets activated.
 
 ### Liquidation Risk
 

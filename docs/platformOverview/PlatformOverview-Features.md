@@ -17,4 +17,9 @@ Below an example with a 5% p.a. interest rate.
 <img alt="collateral story 6" src="/img/saving_impact_percentage.svg"/>
 
 ### Staking YOU
-YOU is the governance token of youves and you can either be earned as a minter or be bought on a DEX. YOU tokens are limited in supply and allow holders to govern the youves platform (refer to the governance section above). YOU also provides access to platform revenues. There are two revenue types: minting fees and a spread on the interest. All revenues are collected by a smart contract and distributed to holders of staked YOU tokens. If a user decides to stake YOU on youves, they will receive portion of the platform’s revenues. And similar to the savings contract, youves applies incentives that treat early movers preferentially. More information can be found in [governance token examples](/governance/Governance-Token-Examples). 
+YOU is the governance token of youves and you can either be earned as a minter or be bought on a DEX. YOU tokens are limited in supply and allow holders to [govern](/governance/Governance-Token) the youves platform (refer to the governance section above). 
+
+These stakers are eligible to receive staking rewards from the platform. However, if there are ever vaults with a collateral ratio under 100%, the YOU tokens in the staking pool will be locked and the necessary proportion of YOU tokens will be used to recapitalise these vaults all the way up to the [emergency level](/syntheticAssets/stableTokens/collateralManagement/Collateral-Management-Details#terms).
+
+### Swapping Tokens
+The [swap feature](/swap/Swap-Introduction) allows to swap certain tokens for others. The Flat Curve Constant Function Market Maker (CFMM) is optimized for assets that ought to be pegged together. For example a USD based asset like uUSD and wUSDC, ideally both represent the same value.

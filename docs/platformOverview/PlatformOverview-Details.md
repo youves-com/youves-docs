@@ -29,9 +29,9 @@ import useBaseUrl from "@docusaurus/useBaseUrl";
 |Accumulated YOU Tokens | You tokens available for [claim](/governance/Governance-Token) by user.|
 |Yearly Interest Rate | The interest rate transformed into a yearly figure by compounding. |
 | Staked Stable Tokens | The number of youves tracker tokens staked in the [savings pool / minter conversion pool](/syntheticAssets/stableTokens/incentiveFeatures/userConversionRights/Minter-Conversion-Right). |
-| Staking Ratio | Staked youves tracker tokens divided by the total outstanding youves tracker tokens. |
-| Staking Pool Yearly Interest Rate | The yearly interest rate divided by the staking ratio. |
-| Staking Pool Yearly Return | Staking pool yearly interest rate times staked youves tracker tokens. |
+| Saving Ratio | Staked youves tracker tokens divided by the total outstanding youves tracker tokens. |
+| Savings Pool Yearly Interest Rate | The yearly interest rate divided by the saving ratio. |
+| Savings Pool Yearly Return | Staking pool yearly interest rate times saved youves tracker tokens. |
 
 
 ## Error Messages

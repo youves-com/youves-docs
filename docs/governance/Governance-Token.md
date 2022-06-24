@@ -9,22 +9,25 @@ The platform includes the YOU governance token, which users of the platform may 
 
 ## Governance Token General Incentives 
 
-The general incentives for participation in the platform work as follows. The genral incentive allocation is described [below](/governance/Governance-Token#general-incentives).
+The general incentives for participation in the platform work as follows. The general incentive allocation is described [below](/governance/Governance-Token#general-incentives).
 
 ### Opt-In
 
 Currently there is a distinction between minters of uUSD and of uDEFI. The vaults for the uDEFI token will allow to opt-in on the [holder conversion right](/syntheticAssets/stableTokens/incentiveFeatures/userConversionRights/Holder-Conversion-Right). Those vaults that do not opt-in, will never be selected for a holder conversion and the collateral in the vault cannot be exchanged for outstanding tokens. However, these vaults will also not receive any YOU tokens. Any one vault can only do the opt-in decision once and it is non reversible. The below description is for all uUSD vaults and uDEFI vaults which have opted in. In the future this will likely be harmonised between different tracker tokens.
 
-### Claim Weight Calculations
+### Staking Calculations
 
-The allocation of YOU tokens is mainly driven by the fee generation for the platform. 
+The allocation of staking rewards for YOU tokens is mainly driven by the fee generation for the platform. 
 
 
 #### Fee types
 
 There are 
-1. upfront fees, i.e. the [minting fee](/syntheticAssets/stableTokens/lifecycle/Minting-and-Burning/#minting-fee), and 
-2. period fees, i.e. the [interest rate spread](/syntheticAssets/stableTokens/incentiveFeatures/interestRates/Interest-Rate-Applied#platform-interest-income) on tracker tokens.
+1. Upfront fees, 
+    - The [minting fee](/syntheticAssets/stableTokens/lifecycle/Minting-and-Burning/#minting-fee) charged upon minting tracker tokens.
+    - The [swap fees](/swap/Swap-Details#fee-allocation) charged on the swap feature.
+ 
+2. Period fees, i.e. the [interest rate spread](/syntheticAssets/stableTokens/incentiveFeatures/interestRates/Interest-Rate-Applied#platform-interest-income) on tracker tokens.
 
 Once there are types assets on the platform which have a different mix of upfront and period fees, there needs to be a way of comparing the two types of fees.
 
