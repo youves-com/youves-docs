@@ -1,23 +1,19 @@
 ---
-title: Platform Revenues, Expenses and Profits
+title: Platform Economics and Staking Rewards
 ---
 
-## Revenues
+## Collection of Platform Fees
 
-The platform collects fees from its users as a result of different events and transactions. When [minting](/syntheticAssets/stableTokens/lifecycle/Minting-and-Burning/) youves tracker tokens, 1.5625% of the price of the minted youves tracker token is deducted from the minter's wallet (in tracker tokens). Furthermore, the platform applies [interest rates](/syntheticAssets/stableTokens/incentiveFeatures/interestRates/Interest-Rate-Introduction). There is a liability interest rate/lending fee on the outstanding balances of minters and there is an asset interest rate on the total youves tracker token balance of holders. The minters pay the liability interest rate and the holders receive the asset interest rate. The liability interest rate is roughly 1.00% per annum higher than the asset interest rate. This difference is claimed by the platform on an ongoing basis.
+Platform fees accrue from its users as a result of different events and transactions. When [minting](/syntheticAssets/stableTokens/lifecycle/Minting-and-Burning/) youves tracker tokens, 1.5625% of the price of the minted youves tracker token is deducted from the minter's wallet (in tracker tokens). Furthermore, the platform applies [interest rates](/syntheticAssets/stableTokens/incentiveFeatures/interestRates/Interest-Rate-Introduction). There is a liability interest rate/lending fee on the outstanding balances of minters and there is an asset interest rate on the total youves tracker token balance of holders. The minters pay the liability interest rate, and the holders receive the asset interest rate. The liability interest rate is roughly 1.00% per annum higher than the asset interest rate. This difference is claimed by the platform on an ongoing basis.
 
-The fees are incorporated in the profit calculation whenever they are recognised by the platform. The minting fee is recognized at the act of minting. The amount of interest difference is recognized whenever the platform updates its interest rate calculation. 
+The collected fees are used to calculate [staking rewards](/governance/Staking-Stability-Mechanism#governance-token-staking) based on when the fees are recognised by the platform. The minting fee is recognized at the act of minting. The amount of interest difference is recognized whenever the platform updates its interest rate calculation. 
 
-## Expenses
+## Cost for Gas and Storage Fees
 
-Expenses incurred by the platform predominantly consist of blockchain related fees for gas and storage when updating the smart contracts on calculation requests originating from the platform, other expenses are the costs of running and maintaining the frontend. Currently, these expenses are covered by the developer of the platform ([ubinetic AG](https://ubinetic.com/)). This may change in the future.
+Costs incurred by the platform predominantly consist of blockchain related fees for gas and storage when deploying new smart contracts or when updating the smart contracts on calculation requests originating from the platform. These are deducted from the accrued platform fees when calculating the staking rewards.
 
-## Profits
 
-Typically, profits are calculated by deducting the expenses from the revenues. As the expenses are currently negligible and covered by the developer [ubinetic AG](https://ubinetic.com/), the platform's profits are for now equal to the revenues.
-This may change in the future, especially if gas and storage costs rise significantly.
-
-## Profit Claims
+## Staking Rewards
 
 Minters may claim free governance tokens ([YOU tokens](/governance/Governance-Token)) depending on the volume of their minting activity or they can buy them on the secondary market. 
 

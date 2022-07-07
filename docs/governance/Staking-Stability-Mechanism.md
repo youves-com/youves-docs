@@ -6,7 +6,7 @@ import useBaseUrl from "@docusaurus/useBaseUrl";
 
 ## Governance Token Staking
 
-Holders of governance tokens can choose to stake their governance tokens in the staking pool of the stability mechanism. As a result, these governance token holders may claim a share of the platform profits in proportion to their share of the staking pool. Each second the platform [profit](/platformOverview/PlatformOverview-Revenues) is allocated to the holders of staked governance tokens.
+Holders of governance tokens can choose to stake their governance tokens in the staking pool to support the stability mechanism. As a result, these governance token holders may claim a share of the platform staking rewards in proportion to their share of the staking pool. Each second the platform [staking rewards](/platformOverview/PlatformOverview-Revenues) are allocated to the holders of staked governance tokens.
 
 ### Unified Staking
 In order to avoid the creation of more and more staking pools for each new tracker token, a unified YOU staking pool for all tracker tokens is created. The new YOU staking pool will pay rewards in YOU that it purchases on the markets by swapping revenues from individual tracker tokens, as long as the market impact of trading is not too big and the pegs of the tracker tokens hold.
