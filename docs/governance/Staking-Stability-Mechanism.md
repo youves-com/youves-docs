@@ -12,11 +12,11 @@ Holders of governance tokens can choose to stake their governance tokens in the 
 In order to avoid the creation of more and more staking pools for each new tracker token, a unified YOU staking pool for all tracker tokens is created. The new YOU staking pool will pay rewards in YOU that it purchases on the markets by swapping revenues from individual tracker tokens, as long as the market impact of trading is not too big and the pegs of the tracker tokens hold.
 
 1. There will be a single YOU token staking pool on youves that pays rewards in YOU. Any unswapped rewards in other tokens will not be paid out and are redistributed to the remaining users in the staking pool.
-2. The tracker tokens will have their profit share retained in the unified staking pool. The profit remains there until they are traded for YOU tokens.
+2. The tracker tokens will have their staking reward share retained in the unified staking pool. The staking reward remains there until they are traded for YOU tokens.
 3. Four times a day, at 05:00, 11:00, 17:00 and 23:00 UTC a new five minute trading window will start. 
 4. During 12 hours before the beginning of each trading window, the following aggregate values are observed:
      - The median of hourly values of the YOU vs. the tracker tokens. 
-5. Based on the information, the platform aims to swap the accumulated profit share amounts on each tracker token address against YOU tokens on an exchange. This includes uUSD, uDEFI, uBTC and any potential other tracker tokens and also the fee earnings for the flat-curve DEX. For each token this trading will be done as long as the both of the following conditions are fulfilled:
+5. Based on the information, the platform aims to swap the accumulated staking reward share amounts on each tracker token address against YOU tokens on an exchange. This includes uUSD, uDEFI, uBTC and any potential other tracker tokens and also the fee earnings for the flat-curve DEX. For each token this trading will be done as long as the both of the following conditions are fulfilled:
      - The specific tracker token is no more than 2% off its soft peg.
      - The YOU price does not move by more than 5% vs. the observed median.
 6. If the full amount on an address of a specific tracker token cannot be swapped without violating the above condition, then only a fraction of the specific tracker token will be swapped up until the point where the condition starts to be breached.
