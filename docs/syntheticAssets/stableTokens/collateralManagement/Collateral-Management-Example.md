@@ -82,13 +82,12 @@ The [youves frontend](https://app.youves.com/) does not supports manual step-in 
 Please note that Better CallDev may not always have data representing the latest block on the tezos chain.
 #### Find a Vault
 1. Go to the vaults [map](https://app.youves.com/uusd/tez/vaults-overview) and select the token - collateral combination of interest.
-<img alt="" src="/img/"/>
 2. Find a vault in the [map](https://app.youves.com/uusd/tez/vaults-overview) appears to be open for step-ins.
-<img alt="" src="/img/"/>
+<img alt="" src="/img/vaults_list.PNG"/>
 3. Click on the owner address below the `KT1...` contract address to get to [tezblock](https://tezblock.io/). This is typically a `tz...` wallet address, but can also be another `KT1...` contract address.  
-<img alt="" src="/img/"/>
+
 4. In tezblock, copy the owner address by clicking the copy button.
-<img alt="" src="/img/"/>
+<img alt="" src="/img/tezblock_contract_address.PNG"/>
 
 #### Check the Vault Details   
 5. Open the [list of token - collateral combinations](/syntheticAssets/stableTokens/collateralManagement/Collateral-Management-Details#eligibleCollateral) 
@@ -152,3 +151,7 @@ Please note that Better CallDev may not always have data representing the latest
     - To actually execute the liquidation/step-in click either wallet or Spire, depending on the wallet set-up and confirm the transaction.
     - In case this fails, some of the error codes can be compared to the [list](/platformOverview/PlatformOverview-Details#error-messages). 
 
+
+### Executing a Step-in via a bot
+
+Experienced developers may use the [liquidation bot GitHub repository](https://github.com/youves-com/youves-tracker-liquidation-bot) for inspiration.
