@@ -39,13 +39,13 @@ Once there are types assets on the platform which have a different mix of upfron
 |:---|:---|:---|:---|:---|:---|:---|
 | 1| n/a | uBTC | BTC | tez | no | outstanding token amount<sup>2</sup> * target price<sup>3</sup>|
 | 2| n/a | uBTC | BTC | tez | yes | 0 |
-| 3| n/a | uBTC | BTC | tzBTC LB | no | outstanding token amount<sup>2</sup> * target price<sup>3</sup>|
-| 4| n/a | uBTC | BTC | tzBTC LB | yes | 0 |
+| 3| n/a | uBTC | BTC | SIRS | no | outstanding token amount<sup>2</sup> * target price<sup>3</sup>|
+| 4| n/a | uBTC | BTC | SIRS | yes | 0 |
 | 5| n/a | uDEFI | DEFI | uUSD | no | outstanding token amount<sup>2</sup> * target price<sup>3</sup>|
 | 6| n/a | uDEFI | DEFI | uUSD | yes | 0 |
 | 7| n/a | uUSD | USD | tez | n/a | outstanding token amount<sup>2</sup> * target price<sup>3</sup>|
-| 8| n/a | uUSD | USD | tzBTC LB | no | outstanding token amount<sup>2</sup> * target price<sup>3</sup>|
-| 9| n/a | uUSD | USD | tzBTC LB | yes | 0 |
+| 8| n/a | uUSD | USD | SIRS | no | outstanding token amount<sup>2</sup> * target price<sup>3</sup>|
+| 9| n/a | uUSD | USD | SIRS | yes | 0 |
 |10| n/a | uXAU | XAU | uUSD | no | outstanding token amount<sup>2</sup> * target price<sup>3</sup>|
 |11| n/a | uXAU | XAU | uUSD | yes | 0 |
 

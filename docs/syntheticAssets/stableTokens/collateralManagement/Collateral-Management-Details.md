@@ -17,20 +17,20 @@ The user may choose between the following eligible collateral types:
 |#|Token Ticker|Collateral Ticker|Target Collateral Ratio|Emergency Collateral Ratio|Engine Address|
 |:---|:---|:---|---:|---:|:---|
 |1|uBTC|XTZ or tez|300%|200%|[KT1VjQoL5QvyZtm9m1voQKNTNcQLi5QiGsRZ](https://better-call.dev/mainnet/KT1VjQoL5QvyZtm9m1voQKNTNcQLi5QiGsRZ/storage)|
-|2|uBTC|tzBTC LB|300%|200%|[KT1NFWUqr9xNvVsz2LXCPef1eRcexJz5Q2MH](https://better-call.dev/mainnet/KT1NFWUqr9xNvVsz2LXCPef1eRcexJz5Q2MH/storage)|
+|2|uBTC|SIRS|300%|200%|[KT1NFWUqr9xNvVsz2LXCPef1eRcexJz5Q2MH](https://better-call.dev/mainnet/KT1NFWUqr9xNvVsz2LXCPef1eRcexJz5Q2MH/storage)|
 |3|uDEFI|uUSD|300%|200%|[KT1B2GSe47rcMCZTRk294havTpyJ36JbgdeB](https://better-call.dev/mainnet/KT1B2GSe47rcMCZTRk294havTpyJ36JbgdeB/storage)|
 |4|uDEFI|XTZ or tez|300%|200%|[KT1LQcsXGpmLXnwrfftuQdCLNvLRLUAuNPCV](https://better-call.dev/mainnet/KT1LQcsXGpmLXnwrfftuQdCLNvLRLUAuNPCV/storage)|
-|5|uDEFI|tzBTC LB|300%|200%|[KT1E45AvpSr7Basw2bee3g8ri2LK2C2SV2XG](https://better-call.dev/mainnet/KT1E45AvpSr7Basw2bee3g8ri2LK2C2SV2XG/storage)|
+|5|uDEFI|SIRS|300%|200%|[KT1E45AvpSr7Basw2bee3g8ri2LK2C2SV2XG](https://better-call.dev/mainnet/KT1E45AvpSr7Basw2bee3g8ri2LK2C2SV2XG/storage)|
 |6|uUSD|XTZ or tez|300%|200%|[KT1FFE2LC5JpVakVjHm5mM36QVp2p3ZzH4hH](https://better-call.dev/mainnet/KT1FFE2LC5JpVakVjHm5mM36QVp2p3ZzH4hH/storage)|
 |7|uUSD|tzBTC|300%|200%|[KT1HxgqnVjGy7KsSUTEsQ6LgpD5iKSGu7QpA](https://better-call.dev/mainnet/KT1HxgqnVjGy7KsSUTEsQ6LgpD5iKSGu7QpA/storage)|
-|8|uUSD|tzBTC LB|300%|200%|[KT1FzcHaNhmpdYPNTgfb8frYXx7B5pvVyowu](https://better-call.dev/mainnet/KT1FzcHaNhmpdYPNTgfb8frYXx7B5pvVyowu/storage)|
+|8|uUSD|SIRS|300%|200%|[KT1FzcHaNhmpdYPNTgfb8frYXx7B5pvVyowu](https://better-call.dev/mainnet/KT1FzcHaNhmpdYPNTgfb8frYXx7B5pvVyowu/storage)|
 
 
 |Collateral Ticker|Collateral Description| Contract Address | Id |Decimals|
 |:---|:---|:---|:---|---:|
 |XTZ or tez|The native currency of the Tezos blockchain.    |n/a                                 |n/a |6 |
 |uUSD      |The youves uUSD stable token.                   |[KT1XRPEPXbZK25r3Htzp2o1x7xdMMmfocKNW](https://better-call.dev/mainnet/KT1XRPEPXbZK25r3Htzp2o1x7xdMMmfocKNW/tokens?token_id=0)|0   |12|
-|tzBTC LB  |The token of the tez/tzBTC lquidity baking.     |[KT1AafHA1C1vk959wvHWBispY9Y2f3fxBUUo](https://better-call.dev/mainnet/KT1AafHA1C1vk959wvHWBispY9Y2f3fxBUUo/tokens?token_id=0)|n/a |0 |
+|SIRS  |The token of the tez/tzBTC lquidity baking.     |[KT1AafHA1C1vk959wvHWBispY9Y2f3fxBUUo](https://better-call.dev/mainnet/KT1AafHA1C1vk959wvHWBispY9Y2f3fxBUUo/tokens?token_id=0)|n/a |0 |
 |tzBTC     |A wrapped bitcoin token on the Tezos blockchain.|[KT1PWx2mnDueood7fEmfbBDKx1D9BAnnXitn](https://better-call.dev/mainnet/KT1PWx2mnDueood7fEmfbBDKx1D9BAnnXitn/tokens?token_id=0)|n/a |8 |
 
 

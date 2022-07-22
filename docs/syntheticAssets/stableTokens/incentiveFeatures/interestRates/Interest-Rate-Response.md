@@ -13,7 +13,7 @@ For the introduction of the uDEFI a different interest rate response function wa
 |1 | uBTC| uUSD | once per 12 hours | linear | 0.10| +/-1.27E-10 | +0.40% and -0.40%| +5.6% and -5.6%|
 |2 | uDEFI| uUSD | once per 12 hours | linear | 0.10| +/-1.27E-10 | +0.40% and -0.40%| +5.6% and -5.6%|
 |3 | uUSD| tez (XTZ)| once per week | exponential| 0.25| +/-1.83E-9 | +5.9% and -5.6%| +5.9% and -5.6%|
-|4 | uUSD| tez/tzBTC LB token |  once per week | exponential| 0.25| +/-1.83E-9 | +5.9% and -5.6%| +5.9% and -5.6%|
+|4 | uUSD| SIRS  |  once per week | exponential| 0.25| +/-1.83E-9 | +5.9% and -5.6%| +5.9% and -5.6%|
 |5 | uXAU| uUSD | once per 12 hours | linear | 0.10| +/-1.27E-10 | +0.40% and -0.40%| +5.6% and -5.6%|
 
 ### Response Calculation Exponential
