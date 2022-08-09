@@ -8,7 +8,7 @@ title: Postmortem Incident 4
 
 **Authors:** werner
 
-**Status:** Inomplete, action items in progress
+**Status:** Incomplete, action items in progress
 
 **Summary:** 
 1. In uDEFI bailouts tez collateral was expected by the engine. 
@@ -64,7 +64,7 @@ The savings pools of uUSD and uBTC were not affected.
 ### Conclusion
 
 1. Avoid last minute changes to smart contracts.
-2. Also thoroughly test those edge cases which do not present economic attac vectors.
+2. Also thoroughly test those edge cases which do not present economic attack vectors.
 
 ## Timeline
 (all times UTC)
