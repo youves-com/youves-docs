@@ -73,3 +73,5 @@ The savings pools of uUSD and uBTC were not affected.
 - 2022-07-25 15:58 Deactivation of uDEFI savings pool in frontend.
 - 2022-08-10 12:00 Amendment proposal 008 with workout procedure for uDEFI savings pool and sundown procedure for uDEFI started.
 
+## Further Information 
+More details can be found in the [blog post](https://medium.com/@youves/issues-with-the-udefi-savings-pool-8c1ce9412899). 
