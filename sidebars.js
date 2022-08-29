@@ -44,6 +44,7 @@ module.exports = {
           label: "youves Tracker Tokens",
           items: [
             "syntheticAssets/stableTokens/StableToken-Introduction",
+            "syntheticAssets/stableTokens/StableToken-Introducer-Fee",
             {
               type: "category",
               label: "Lifecycle",
