@@ -2,12 +2,16 @@
 title: Introducer Fee Programme
 ---
 
-The in YIP-007 the v3 engine was proposed and accepted. It contains "*A referral system to attract the introduction of new users.*".
+In the YIP-007 the v3 engine was proposed and accepted. It contains "*A referral system to attract the introduction of new users.*".
 
-## Incentive
+## Overview
 
-Upon the creation of new vaults, an introducer can be specified (via wallet address). This introducer will receive a YOU token allocation equal to a fraction of the YOU token allocation of the new minter. The allocation to the introducer is paid additionally, it is not coming from the new minter's allocation.
-An introducer can only be set at the time of vault creation and it neither can be changed nor retrocatively added.
+Upon the creation of new vaults, an introducer can be specified (via wallet address). This introducer will receive a YOU token allocation equal to a fraction (the introducer ratio) of the YOU token allocation of the new minter. The allocation to the introducer is paid additionally, it is not coming from the new minter's allocation.
+
+Limitations in the setting of introducers:
+- An introducer can only be set at the time of vault creation. 
+- If an introducer is set, it cannot be changed later on. 
+- If no introducer is set, it cannot be retrocatively added.
 
 |#| Token   | Engine| Collateral| Introducer Ratio  | Deployed  |
 |:---|:---  | :---  | :---      | ---:              |:---       |
