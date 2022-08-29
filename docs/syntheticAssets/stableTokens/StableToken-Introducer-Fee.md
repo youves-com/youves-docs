@@ -6,12 +6,13 @@ In the YIP-007 the v3 engine was proposed and accepted. It contains "*A referral
 
 ## Overview
 
-Upon the creation of new vaults, an introducer can be specified (via wallet address). This introducer will receive a YOU token allocation equal to a fraction (the introducer ratio) of the YOU token allocation of the new minter. The allocation to the introducer is paid additionally, it is not coming from the new minter's allocation.
+Upon the creation of new vaults, an introducer can be specified (via wallet address). 
 
-Limitations in the setting of introducers:
 - An introducer can only be set at the time of vault creation. 
 - If an introducer is set, it cannot be changed later on. 
 - If no introducer is set, it cannot be retrocatively added.
+
+This introducer will receive a YOU token allocation equal to a fraction (the introducer ratio below) of the YOU token allocation of the new minter. The allocation to the introducer is paid additionally, it is not coming from the new minter's allocation.
 
 |#| Token   | Engine| Collateral| Introducer Ratio  | Deployed  |
 |:---|:---  | :---  | :---      | ---:              |:---       |
@@ -21,6 +22,8 @@ Limitations in the setting of introducers:
 |4| uUSD    | v3    | tzBTC     | 10.00%            | not yet   |
 |5| uBTC    | v3    | XTZ/tez   | 10.00%            | not yet   |
 |6| uBTC    | v3    | SIRS      | 10.00%            | not yet   |
+
+
 
 ### Example
 
