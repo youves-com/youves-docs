@@ -14,14 +14,14 @@ Upon the creation of new vaults, an introducer can be specified (via wallet addr
 
 This introducer will receive a YOU token allocation equal to a fraction (the introducer ratio below) of the YOU token allocation of the new minter. The allocation to the introducer is paid additionally, it is not coming from the new minter's allocation.
 
-|#| Token   | Engine| Collateral| Introducer Ratio  | Deployed  |
-|:---|:---  | :---  | :---      | ---:              |:---       |
-|1| uUSD    | v3    | USDT      | 10.00%            | yes       |
-|2| uUSD    | v3    | XTZ/tez   | 10.00%            | not yet   |
-|3| uUSD    | v3    | SIRS      | 10.00%            | not yet   |
-|4| uUSD    | v3    | tzBTC     | 10.00%            | not yet   |
-|5| uBTC    | v3    | XTZ/tez   | 10.00%            | not yet   |
-|6| uBTC    | v3    | SIRS      | 10.00%            | not yet   |
+|#| Token   | Engine| Collateral| Introducer Ratio  | Deployed  | 0 Minting Fees until |
+|:---|:---  | :---  | :---      | ---:              |:---       | :--- |
+|1| uUSD    | v3    | USDt      | 10.00%            | yes       | n/a  |
+|2| uUSD    | v3    | XTZ/tez   | 10.00%            | yes   | 14 October 2022 |
+|3| uUSD    | v3    | SIRS      | 10.00%            | not yet   | tbd |
+|4| uUSD    | v3    | tzBTC     | 10.00%            | yes   | 11 October 2022 |
+|5| uBTC    | v3    | XTZ/tez   | 10.00%            | yes   | 11 October 2022 |
+|6| uBTC    | v3    | SIRS      | 10.00%            | not yet   | tbd |
 
 
 
