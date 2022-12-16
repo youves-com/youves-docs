@@ -1,3 +1,3 @@
 
 
-For more information on Oracles, please go to [ubinetic.com/oracles](https://ubinetic.com/oracles/).
+For more information on Oracles, please go to [Acurast](https://acurast.com/).

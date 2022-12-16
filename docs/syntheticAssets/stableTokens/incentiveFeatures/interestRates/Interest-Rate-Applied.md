@@ -8,13 +8,28 @@ Each youves tracker token has its own set of asset and liability interest rates,
 
 ## Asset Interest Rates
 
-### Savings V1 Discontinued
+### Savings Pools
+
+The below table goives an overview of the features of the savings pools.
+
+|Savings pool version|Bailout feature|Lock up feature|Long term interest rates|Status|
+|:---|:---|:---|:---|:---|
+|V1|x|||inactive|
+|V2|x|x||inactive|
+|V3|||x|active|
+
+
+#### Savings pool V3
+
+The new savings pool V3 no longer has a lockup and also no longer has the bailout feature. It contains a long term interest rate feature, similar to the long term staking mechanism. 
+
+#### Savings Pool V1 -- Inactive
 
 The savings contract "savings V1", which was in place since the launch of youves on the mainnet does no longer give out rewards from Tuesday 26 November 12:00pm UTC. Any uUSD which are kept in "savings V1" will have to be actively moved by their owners. Any potential [bailout / minter conversion right](/syntheticAssets/stableTokens/incentiveFeatures/userConversionRights/Minter-Conversion-Right) will no longer be exercised against uUSD in "savings V1". 
 
-### New Savings V2
+#### Savings Pool V2 -- Inactive
 
-Tuesday 26th of October at 12:00pm UTC, the savings unlock period is be introduced to youves. The upgrade relates to the [amendment proposal YIP-001 C](https://gateway.pinata.cloud/ipfs/QmY28KtSZgR3DCEuByxe3feVBjoYTHYerRnZcn8BwBq3Cv) that was accepted in a vote by YOU holders.
+Tuesday 2021-10-26 at 12:00pm UTC, the savings unlock period was introduced to youves. The upgrade relates to the [amendment proposal YIP-001 C](https://gateway.pinata.cloud/ipfs/QmY28KtSZgR3DCEuByxe3feVBjoYTHYerRnZcn8BwBq3Cv) that was accepted in a vote by YOU holders.
 The introduction of the savings unlock period will be managed by introducing a new savings contract called “savings V2”. Putting uUSD into the "savings V2" works the same as it did with "savings V1". Holders of uUSD will have to unlock and claim interest from “savings V1” first and then lock-in their uUSD in the “savings V2” contract, to receive interest rewards going forward.
 
 The introduced unlock period of six weeks allows users to claim uUSD from the “savings v2” at any time. Instantly after claiming uUSD, the claimed amount is moved from the savings account into a vesting account where it vests for six weeks without receiving rewards. After the vesting period, funds can be withdrawn and transferred, used as collateral (uUSD) or used to repay outstanding debt.
@@ -42,6 +57,38 @@ The below example is on uUSD, the same logic applies to other tracker tokens als
 <img alt="Impact of uUSD in saving" src={useBaseUrl("/img/saving_impact_uUSD.svg")} />
 
 <img alt="Impact of uUSD in saving percentage" src={useBaseUrl("/img/saving_impact_percentage.svg")} />
+
+### Long-Term Interest Rates
+The interest rates incorporated in the savings pools have a long-term incentives program, similar to the long-term staking.
+The purpose of the long-term staking is to reward longer-term saving. It works similar to a normal savings pool, but the individual stakes are time-stamped. When claiming a wheighting factor is applied that grows linearly from 0% to 100% over the course of a time period, the `full_weight_period_in_days`. The `full_weight_period_in_days` is currently set to 180 days.
+
+#### Stakes
+In order to be able to flexibly manage one's tracker token stake, the V3 savings pools allow to create different stakes, which can be claimed independently. The flexibility offered is similar to interacting with the unified staking pool with different wallets.
+Please note that ever more stakes may also incurr higher gas fees.
+
+#### Mechanics
+1. On deposit, the stake is time-stamped and the user becomes eligible for ongoing interest rates earned by the savings pool; past rewards are not considered. This is the same methodology as in any normal savings pool.
+2. Every participant in the savings pool receives their unweighted interest rate ratuens token allocation on an ongoing basis.
+3. If another deposit is made by a user to an existing stake, then the weighted average is calculated as follows:
+     ```python
+    average_age = (new_deposit * 0 + previous_deposit * Min(100%, age_in_days / full_weight_period_in_days)) / (previous_deposit + new_deposit)
+     ```
+    And the timestamp is updated to match the calculated average age.
+4. Please note that the `previous_deposit` does not include any interest rate rewards.
+5. As both the deposit and the rewards are in tracker tokens and the interest rate rewards have a compounding nature, there is no “claim” of rewards, only withdrawal of deposit and reward.
+6. On withdrawal, the age is calculated based on the deposit time-stamp. Then this formula is applied:
+     ```python    
+    weighted_reward = unweighted_reward * MIN(100%, age_in_days / full_weight_period_in_days)
+     ```
+7. There is a residual payout
+     ```python
+    residual_reward = unweighted_reward - weighted_reward
+     ```
+8. The `residual_reward` is redistributed to the entire savings pool of the same pair and `unweighted_reward` is set to 0.
+
+
+<img alt="Early Withdrawal" width="100%" src={useBaseUrl("/img/longTerm_staking_withdraw.svg")} />
+
 
 ## Liability Interest Rates
 

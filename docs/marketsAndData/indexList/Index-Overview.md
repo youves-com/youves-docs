@@ -2,6 +2,8 @@
 title: Index Overview
 ---
 
+*The indices are no longer active.*
+
 Currently the following Indices are available on the youves platform.
 
 | #   | Name | Description                                                                           | Index Type |

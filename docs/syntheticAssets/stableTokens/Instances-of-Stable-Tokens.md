@@ -31,15 +31,15 @@ Synthetic non-crypto assets are based on “traditional finance” and do not ha
 There are different ways of dealing with this. The youves platform currently distinguishes between actions that require an oracle price feed and those that do not. Those that do not need an oracle price feed have no restrictions. Those actions that need an oracle price feed have restricted hours, as shown below.   
 
 Active non-stop
-- trading 
+- Trading 
 - Burning
 - Adding & removing liquidity from a DEX 
 
 Restricted hours
 - minting 
 - Bailouts
-- holder conversions 
-- step-ins 
+- Holder conversions 
+- Step-ins 
 
 
 |Ticker|Restricted Hours |

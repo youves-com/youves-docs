@@ -4,9 +4,21 @@ title: Collateral Management Explanations
 
 This section aims to illustrate the path dependent nature of the states of vaults. As smart contracts do not automatically run computation without off-chain input, the level of the collateral ratio needs to be actively calculated and observed through an action of a user in order to influence the state of a vault. Therefore, without a user interaction, the vault will not note if a certain collateral ratio is not observed.
 
-The [collateral ratio](/syntheticAssets/stableTokens/collateralManagement/Collateral-Management-Details) in a vault is influenced by a number of factors: Posting and withdrawing collateral by the minter, baking rewards and changes in the collateral FX.
+The [collateral ratio](/syntheticAssets/stableTokens/collateralManagement/Collateral-Management-Details) in a vault is influenced by a number of factors: Posting and withdrawing collateral by the minter, the value of the collateral, baking rewards (where applicable) and changes to the value of the outstanding tokens.
 
 Minters need to closely monitor the [collateral ratio](/syntheticAssets/stableTokens/collateralManagement/Collateral-Management-Details) in order to retain adequate levels and avoid a [step in](/syntheticAssets/stableTokens/collateralManagement/Collateral-Management-Details) by a third party. 
+
+## v3 Engines
+
+The v3 engines no longer have a [target collateral ratio](/syntheticAssets/stableTokens/collateralManagement/Collateral-Management-Details). The target collateral ratio that users can see on the platform is only enforced by the frontend.
+Liquidations in the v3 engines do not reinstate the target collateral ratio (the engines are not aware of it), but ony reinstate the emergency collateral ratio. 
+
+This setup also removes the path dependency of the status of a vault whether it can be liquidated or not. 
+
+- If a vault has a collateral ratio below the emergency collateral level it can be liquidated. 
+- If a vault has a collateral ratio at or above the emergency collatral level it cannot be liquidated.
+
+## Legacy v1 and v2 Engines
 
 In short the following rules apply:
 

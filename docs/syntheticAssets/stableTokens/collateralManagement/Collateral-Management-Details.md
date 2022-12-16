@@ -14,17 +14,44 @@ import useBaseUrl from "@docusaurus/useBaseUrl"
 The user may choose between the following eligible collateral types:
 
 
+
+
+### v3 Engines
+The v3 engines no longer have a built in [Target Collateral Ratio](https://docs.youves.com/syntheticAssets/stableTokens/collateralManagement/Collateral-Management-Details#terms), they just have the Emergency Collateral Ratio. This impacts the liquidations and the possible rewards of stepping in.
+The frontend enforces a 
+
+|Collateral \ Token             |uUSD   |uBTC   |
+|:---                           |:---   |:---   |
+|tez or XTZ                     |x      |x      |
+|[tzBTC](https://tzbtc.io/)     |x      |       |
+|[SIRS](https://siriustoken.io/)|x      |x      |
+|[USDt](https://tether.to/)     |x      |       |
+
+|#|Token Ticker|Collateral Ticker|Target Collateral Ratio*|Emergency Collateral Ratio|Holder Conversion Barrier**|Engine Address|
+|:---|:---|:---|---:|---:|---:|:---|
+|1|uBTC|XTZ or tez|200%|160%|200%|[KT1CP1C8afHqdNfBsSE3ggQhzM2iMHd4cRyt](https://better-call.dev/mainnet/KT1CP1C8afHqdNfBsSE3ggQhzM2iMHd4cRyt/storage)|
+|2|uBTC|SIRS      |200%|135%|200%|[KT1G6RzVX25YnoU55Xb7Vve3zvuZKmouf24a](https://better-call.dev/mainnet/KT1G6RzVX25YnoU55Xb7Vve3zvuZKmouf24a/storage)|
+|3|uUSD|XTZ or tez|200%|160%|200%|[KT1DHndgk8ah1MLfciDnCV2zPJrVbnnAH9fd](https://better-call.dev/mainnet/KT1DHndgk8ah1MLfciDnCV2zPJrVbnnAH9fd/storage)|
+|4|uUSD|tzBTC     |200%|135%|200%|[KT1V9Rsc4ES3eeQTr4gEfJmNhVbeHrAZmMgC](https://better-call.dev/mainnet/KT1V9Rsc4ES3eeQTr4gEfJmNhVbeHrAZmMgC/storage)|
+|5|uUSD|SIRS      |200%|135%|200%|[KT1F1JMgh6SfqBCK6T6o7ggRTdeTLw91KKks](https://better-call.dev/mainnet/KT1F1JMgh6SfqBCK6T6o7ggRTdeTLw91KKks/storage)|
+|6|uUSD|USDt      |115%|110%|115%|[KT1JmfujyCYTw5krfu9bSn7YbLYuz2VbNaje](https://better-call.dev/mainnet/KT1JmfujyCYTw5krfu9bSn7YbLYuz2VbNaje/storage)|
+
+- \* The Target Collateral ratio is only applied in the frontend. It is not enforced in the v3 engine smart contracts.
+- \** Vaults with a collateral ratio above the Holder Conversion Barrier cannot be targeted by the Holder Conversion.
+
+### Legacy v1 and v2 Engines 
 |#|Token Ticker|Collateral Ticker|Target Collateral Ratio|Emergency Collateral Ratio|Engine Address|
 |:---|:---|:---|---:|---:|:---|
-|1|uBTC|XTZ or tez|300%|200%|[KT1VjQoL5QvyZtm9m1voQKNTNcQLi5QiGsRZ](https://better-call.dev/mainnet/KT1VjQoL5QvyZtm9m1voQKNTNcQLi5QiGsRZ/storage)|
-|2|uBTC|SIRS|300%|200%|[KT1NFWUqr9xNvVsz2LXCPef1eRcexJz5Q2MH](https://better-call.dev/mainnet/KT1NFWUqr9xNvVsz2LXCPef1eRcexJz5Q2MH/storage)|
-|3|uDEFI|uUSD|300%|200%|[KT1B2GSe47rcMCZTRk294havTpyJ36JbgdeB](https://better-call.dev/mainnet/KT1B2GSe47rcMCZTRk294havTpyJ36JbgdeB/storage)|
+|1|uBTC |XTZ or tez|300%|200%|[KT1VjQoL5QvyZtm9m1voQKNTNcQLi5QiGsRZ](https://better-call.dev/mainnet/KT1VjQoL5QvyZtm9m1voQKNTNcQLi5QiGsRZ/storage)|
+|2|uBTC |SIRS      |300%|200%|[KT1NFWUqr9xNvVsz2LXCPef1eRcexJz5Q2MH](https://better-call.dev/mainnet/KT1NFWUqr9xNvVsz2LXCPef1eRcexJz5Q2MH/storage)|
+|3|uDEFI|uUSD      |300%|200%|[KT1B2GSe47rcMCZTRk294havTpyJ36JbgdeB](https://better-call.dev/mainnet/KT1B2GSe47rcMCZTRk294havTpyJ36JbgdeB/storage)|
 |4|uDEFI|XTZ or tez|300%|200%|[KT1LQcsXGpmLXnwrfftuQdCLNvLRLUAuNPCV](https://better-call.dev/mainnet/KT1LQcsXGpmLXnwrfftuQdCLNvLRLUAuNPCV/storage)|
-|5|uDEFI|SIRS|300%|200%|[KT1E45AvpSr7Basw2bee3g8ri2LK2C2SV2XG](https://better-call.dev/mainnet/KT1E45AvpSr7Basw2bee3g8ri2LK2C2SV2XG/storage)|
-|6|uUSD|XTZ or tez|300%|200%|[KT1FFE2LC5JpVakVjHm5mM36QVp2p3ZzH4hH](https://better-call.dev/mainnet/KT1FFE2LC5JpVakVjHm5mM36QVp2p3ZzH4hH/storage)|
-|7|uUSD|tzBTC|300%|200%|[KT1HxgqnVjGy7KsSUTEsQ6LgpD5iKSGu7QpA](https://better-call.dev/mainnet/KT1HxgqnVjGy7KsSUTEsQ6LgpD5iKSGu7QpA/storage)|
-|8|uUSD|SIRS|300%|200%|[KT1FzcHaNhmpdYPNTgfb8frYXx7B5pvVyowu](https://better-call.dev/mainnet/KT1FzcHaNhmpdYPNTgfb8frYXx7B5pvVyowu/storage)|
+|5|uDEFI|SIRS      |300%|200%|[KT1E45AvpSr7Basw2bee3g8ri2LK2C2SV2XG](https://better-call.dev/mainnet/KT1E45AvpSr7Basw2bee3g8ri2LK2C2SV2XG/storage)|
+|6|uUSD |XTZ or tez|300%|200%|[KT1FFE2LC5JpVakVjHm5mM36QVp2p3ZzH4hH](https://better-call.dev/mainnet/KT1FFE2LC5JpVakVjHm5mM36QVp2p3ZzH4hH/storage)|
+|7|uUSD |tzBTC     |300%|200%|[KT1HxgqnVjGy7KsSUTEsQ6LgpD5iKSGu7QpA](https://better-call.dev/mainnet/KT1HxgqnVjGy7KsSUTEsQ6LgpD5iKSGu7QpA/storage)|
+|8|uUSD |SIRS      |300%|200%|[KT1FzcHaNhmpdYPNTgfb8frYXx7B5pvVyowu](https://better-call.dev/mainnet/KT1FzcHaNhmpdYPNTgfb8frYXx7B5pvVyowu/storage)|
 
+### Collateral Addresses
 
 |Collateral Ticker|Collateral Description| Contract Address | Id |Decimals|
 |:---|:---|:---|:---|---:|

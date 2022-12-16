@@ -2,6 +2,7 @@
 title: DEFI Index Details
 ---
 
+*The indices are no longer active.*
 
 The DEFI Index aims to reflect the performance of a representative selection of tokens in the decentralised finance space.
 

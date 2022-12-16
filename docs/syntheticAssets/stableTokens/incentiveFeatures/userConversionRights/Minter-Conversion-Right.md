@@ -2,11 +2,13 @@
 title: Bailout / Minter Conversion Right
 ---
 
-## Bailout / Minter Conversion Right {#minter-conversion-right}
+## Bailout / Minter Conversion Right -- inactive {#minter-conversion-right} 
+
+*The new vaults and savings pools no longer support the bailout / minter conversion right.*
 
 Prices of the youves tracker tokens which are much higher than the target price are a problem for minters. In effect minters are [short](/glossary/Glossary#short) the [youves tracker tokens](/syntheticAssets/stableTokens/StableToken-Introduction) and are vulnerable to [short squeezes](/glossary/Glossary#shortsqueeze). Also if they want to close out their vaults during high prices for any reason they take a financial hit. To protect minters from excessively high prices of the youves tracker tokens, there is the possibility for minters to buy back an amount of youves tracker tokens out of the savings pool / minter conversion pool. They can buy back up to the [outstanding youves tracker tokens](/syntheticAssets/stableTokens/collateralManagement/Collateral-Management-Details) in their vault at the [minter conversion price](/syntheticAssets/stableTokens/incentiveFeatures/userConversionRights/User-Conversion-Terms). The advantage of this setup with the savings pool / minter conversion pool is that it allows for a conversion right, while at the same time ensuring that youves tracker tokens which are used for other purposes are not subject to a sudden potential conversion by a minter.
 
-## Savings Pool / Minter Conversion Pool {#minter-conversion-pool}
+### Savings Pool / Minter Conversion Pool {#minter-conversion-pool}
 
 The uUSD with SIRS or tzBTC collateral is currently excluded from the Bailout / Minter Conversion.
 

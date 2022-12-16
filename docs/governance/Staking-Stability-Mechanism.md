@@ -35,8 +35,8 @@ Please note that ever more stakes may also incurr higher gas fees.
 
 #### Mechanics
 1. On deposit, the stake is time-stamped and the user becomes eligible for ongoing rewards added to the staking pool balance; past rewards are not considered. This is the same methodology as in any normal staking pool.
-2. Every participant in the staking pool receives their unweighted YOU token allocation on an ongoing basis, based on the swapping activities of the unified stakinhg pool.
-3. If another deposit is made by a user to an existing staking pool, then the weighted average is calculated as follows:
+2. Every participant in the staking pool receives their unweighted YOU token allocation on an ongoing basis, based on the swapping activities of the unified staking pool.
+3. If another deposit is made by a user to an existing stake, then the weighted average is calculated as follows:
      ```python
     average_age = (new_deposit * 0 + previous_deposit * Min(100%, age_in_days / full_weight_period_in_days)) / (previous_deposit + new_deposit)
      ```

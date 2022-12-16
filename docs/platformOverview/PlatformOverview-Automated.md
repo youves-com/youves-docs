@@ -20,6 +20,8 @@ An example can be found in the [collateral management example](/syntheticAssets/
 
 ## Bailout / Minter Conversion Right {#minter-converion-right}
 
+*This feature is no longer active in the v3 savings pools.*
+
 > uUSD disappearing from the savings pool.
 
 The [user conversion rights](/syntheticAssets/stableTokens/incentiveFeatures/userConversionRights/User-Conversion-Introduction) can trigger an involuntary exchange of digital assets. In the case of the [bailout / minter conversion right](/syntheticAssets/stableTokens/incentiveFeatures/userConversionRights/Minter-Conversion-Right#minter-conversion-right) a minter can buy back and immediately burn youves tracker tokens staked in the [savings pool / minter conversion pool](/syntheticAssets/stableTokens/incentiveFeatures/userConversionRights/Minter-Conversion-Right#minter-conversion-pool) in exchange for locked collateral at an implied rate of 1.25 * [target price](/syntheticAssets/stableTokens/Instances-of-Stable-Tokens). 
