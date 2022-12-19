@@ -101,6 +101,14 @@ module.exports = {
           ],
           collapsed: true,
         },
+        {
+          type: "category",
+          label: "Checker Tokens",
+          items: [
+            "syntheticAssets/checkerTokens/CheckerToken-Introduction",
+          ],
+          collapsed: true,
+        },
       ],
       collapsed: true,
     },
