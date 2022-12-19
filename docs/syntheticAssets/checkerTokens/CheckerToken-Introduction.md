@@ -1,4 +1,66 @@
 ---
 title: Checker Token Introduction
 ---
+import useBaseUrl from "@docusaurus/useBaseUrl";
 
+# Introducing Checker
+Checker is a generic and open-source piece of software or an engine that enables the creation of robocoins. Robocoins are referred to as kit in the context of Checker. [Arthur Breitman](https://twitter.com/ArthurB) originally came up with the concept of Checker to allow synthetic assets of any sort to be brought on-chain. The Checker terminology is different from that of youves conventional synthetic assets.
+
+The detailed description of checker can be found on [https://checker.readthedocs.io/en/latest/](https://checker.readthedocs.io/en/latest/). 
+
+<img alt="Interest Rate Response" src={useBaseUrl("/img/checker_actors.svg")} />
+
+
+The Checker system aims to bring together two parties: the minters who lock collateral to mint and sell/short kit and the holder who buys/long kit. In other words, the minters get the short kit exposure while the holders get the long kit exposure.
+
+### Please Note
+
+The checker tokens are not pegged, their value can drift away from the value of the reference asset depending on a number of reasons. 
+However, any short term price movements of the reference assets should be tracked reasonably well by the checker tokens.  
+
+### Initial Values
+
+|#   | Name| Description                    | Value     |
+|---:|:--- |:---                            |---:       |
+|1   |Drift| The parameter which defines x  |0.01       |
+
+## What Are Robocoins
+Robocoins are cryptographic tokens that track an external measure of value by employing multiple feedback mechanisms to control its supply algorithmically.
+
+## What Is Drift
+The activities of the minters and holders (the two parties involved in the Checker system; the minters lock collateral to short kit and the holder buys kit) can be in a state of balance. In a case where this balance is not achievable, Checker begins to demonstrate its strengths through its drift feature. The drift basically finds and automatically corrects the imbalance.
+
+# Overview of the Checker System
+
+<img alt="Interest Rate Response" src={useBaseUrl("/img/checker_system.svg")} />
+
+The Checker system consists of the Checker engine, which mints the kit token, and an integrated CFMM. Outside the Checker engine is the collateral token and the oracle responsible for data feed. These components are pluggable into the Checker system.
+
+## Burrow
+This is where you can have control over a pool of assets while still segregating them. The burrow has the following characteristics:
+- Holds collateral.
+- Allows for individual Baker selection with the tez collateral.
+- Is governed by Checker rules.
+Constant Function Market Maker (CFMM)
+The CFMM is currently a constant product market maker which is prebuilt with the Checker source code. It receives part of the burrow fees as an incentive. This is where the price of the kit token is observed.
+
+## Liquidations and Auctions
+The Checker system contains a liquidation mechanism that executes liquidations using auctions that are independent of oracle feeds.  The liquidations on the Checker system has the following advantages;
+- Begins at the current CFMM price.
+- Ensures that the collateral is sold at the highest price the market is ready to pay. Lowers price over time until someone accepts the collateral at that price
+- Protection against oracle failures.
+- Highly gas efficient since you just need to make one transaction to participate in the auction and get the price without others repeatedly bidding and cluttering the network.
+
+More details can be found in the [Liquidations](http://localhost:3000/syntheticAssets/checkerTokens/CheckerToken-Liquidations) section.
+
+## Checker Engine
+This brings everything together. It’s at the heart of the Checker system and regulates the drift depending on the degree of pegging. If the price falls below the peg, the drift will catch up, and liquidations will take place at some point during this event. The fact that there is a chance of liquidation creates a number of arbitrage possibilities, which adjust the price in the direction of the peg and this is what makes Checker really elegant. One advantage with the Checker engine is that you don’t need to choose between getting the interest rate that the minter is paying or providing liquidity because the interest rate is accrued inside the token so you can basically earn the interest rate while providing liquidity.
+
+## Use Cases for Checker
+- The Checker system is already used for the ctez token. Learn more about how it works here.
+- Another application is the cCHF, which is already available on Tezos Ghostnet. You can use this to get a feel of how Checker works. One advantage with the cCHF using the Checker engine is that the holder gets the interest rate even if they choose to provide it as liquidity.
+
+## Some Clarifications on Checker
+- The accumulated interest rate (positive or negative) is reflected in the token or kit price, therefore the cCHF and CHF may not always be 1:1.
+- Minters need to constantly monitor the peg from the market and take action especially when dealing with a low liquidity market. The Checker system differs from others in that you can be liquidated above or below  the price at which you began due to the drift.
+- The Checker engine can synthesize any target fairly effectively, but it performs best when there is a lot of liquidity on both the holder and minter sides.
