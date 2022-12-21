@@ -4,7 +4,7 @@ title: Checker Token Introduction
 import useBaseUrl from "@docusaurus/useBaseUrl";
 
 # Introducing Checker
-Checker is a generic and open-source piece of software or an engine that enables the creation of robocoins. Robocoins are referred to as kit in the context of Checker. [Arthur Breitman](https://twitter.com/ArthurB) originally came up with the concept of Checker to allow synthetic assets of any sort to be brought on-chain. The Checker terminology is different from that of youves conventional synthetic assets.
+Checker is a generic and open-source piece of software or an engine that enables the creation of robocoins. Robocoins are referred to as kit in the context of Checker. [Arthur Breitman](https://twitter.com/ArthurB) originally came up with the concept of Checker to allow synthetic assets of any sort to be brought on-chain. The Checker terminology is significantly different from that of youves conventional synthetic assets, such as uUSD and uBTC.
 
 The detailed description of checker can be found on [https://checker.readthedocs.io/en/latest/](https://checker.readthedocs.io/en/latest/). 
 
@@ -15,14 +15,20 @@ The Checker system aims to bring together two parties: the minters who lock coll
 
 ### Please Note
 
-The checker tokens are not pegged, their value can drift away from the value of the reference asset depending on a number of reasons. 
-However, any short term price movements of the reference assets should be tracked reasonably well by the checker tokens.  
+The checker tokens are *not pegged,* the mechanics aim to track the movements of the reference asset reasonably well. However, the value of checker can drift away from the reference asset over time. This drift depends on several factors.
 
 ### Initial Values
 
-|#   | Name| Description                    | Value     |
-|---:|:--- |:---                            |---:       |
-|1   |Drift| The parameter which defines x  |0.01       |
+The implementation on the youves platform has certain parameters set at different values than described in [https://checker.readthedocs.io/en/latest/](https://checker.readthedocs.io/en/latest/). The below list shows the parameters and their values on youves.
+
+|#|Parameter |Value on youves|Value in Readthedocs|
+|---:|:---|---:|---:|
+|1|LP fee share|50% of fee|100% of fee|
+|2|Touch reward low bracket|0.0001 kit/min|0.1kit/min|
+|3|Touch reward high bracket|0.001 kit / min|1kit/min|
+|4|cCHF initial price|0.7|n/a|
+
+
 
 ## What Are Robocoins
 Robocoins are cryptographic tokens that track an external measure of value by employing multiple feedback mechanisms to control its supply algorithmically.
