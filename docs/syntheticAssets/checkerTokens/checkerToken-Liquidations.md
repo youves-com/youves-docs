@@ -9,7 +9,7 @@ If a checker vault becomes undercollateralized (*overburrowed* in Checker termin
 This is how a liquidation auction takes place from the perspective of a bidder:
 
 1. The price of collateral declines in comparison with the price of cCHF. The vault of *tz1user* becomes untercollateralized. The view `is_burrow_overburrowed` returns `true` for this vault.
-2. The price of the collateral declines further or the Checker contract's `protected_index` catches up to the `index`. The view `is_burrow_liquidatable` now also returns `true` for this vault. The vault can now be partially liquidated.
+2. The price of the collateral declines further or the Checker contract's `protected_index` catches up to the `index`. The view `is_burrow_liquidatable` now also returns `true` for this vault. The vault can now be partially (or fully) liquidated.
 3. A user observes that the vault of *tz1user* is now liquidateable and marks this vault for liquidation by calling the entrypoint `mark_for_liquidation`. This user, let's call him *the marker*, immediately receives 10% of the collateral that will be auctioned off as a reward for marking the vault.
 4. The vault of *tz1user* is now *marked for liquidation*. A part of his collateral is queued for the next upcoming liquidation auction.
 5. A touch is done on the Checker contract by calling the entrypoint `touch` which starts the `current_auction`.
@@ -24,4 +24,4 @@ Once all slices have been processed, the liquidation auction winner can claim hi
 
 NOTE: When a user is marked for liquidation, he has the possibility to cancel the liquidation, by adding more collateral or payback (*burn* in Checker terminology) cCHF to cover. If the user adds enough collateral or pays back enough cCHF and has a Collateralization Ratio of less than 100%, he can cancel the liquidation of his collateral part (*slice*). This would usually be done via the frontend, but can also be done by calling the entrypoint `cancel_liquidation_slice`, providing the slice ID of the auction slice to be cancelled. Cancelling liquidation slices can only be done if the user is not undercollateralized and the auction slice is not part of a current or completed auction. 
 
-
+More information about the liquidation auctions can be found [here](https://checker.readthedocs.io/en/latest/design.html?highlight=drift#liquidation).
