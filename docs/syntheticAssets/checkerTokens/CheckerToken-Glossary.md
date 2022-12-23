@@ -34,7 +34,7 @@ A coin / token created and destroyed as part of the system. cCHF is our name for
 ### Liquidation auction
 In *Checker*, *liquidation auctions* are being used to auction off *slices* of collateral of undercollaterlized *burrows* (vaults). *Liquidation auctions* are an integral part of *Checker*.
 
-Only one auction can take place at any time. It is referred to as the `current_auction` in the contract's storage. In our cCHF contract, details about the current *liquidation auction* can be viewed in the contract view: `current_liquidation_auction_details`. A liquidation auction is used to auction off collateral of *overburrowed* vaults for kit (cCHF)
+Only one auction can take place at any time. It is referred to as the `current_auction` in the contract's storage. In our cCHF contract, details about the current *liquidation auction* can be viewed in the contract view: `current_liquidation_auction_details`. A liquidation auction is used to auction off collateral of *overburrowed* vaults for kit (cCHF).
 
 ### Circulating kit
 The amount of *kit* (cCHF) that exist. 
