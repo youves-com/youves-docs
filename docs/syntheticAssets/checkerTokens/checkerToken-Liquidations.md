@@ -9,7 +9,7 @@ If a checker vault becomes undercollateralized (*overburrowed* in Checker termin
 This is how a liquidation auction takes place from the perspective of a bidder:
 
 1. The price of collateral declines in comparison with the price of cCHF. The vault of *tz1user* becomes untercollateralized. The view `is_burrow_overburrowed` returns `true` for this vault.
-2. The price of the collateral declines further or the Checker contract's `protected_index` catches up to the `index`. The view `is_burrow_liquidatable` now returns `true` for this vault.
+2. The price of the collateral declines further or the Checker contract's `protected_index` catches up to the `index`. The view `is_burrow_liquidatable` now also returns `true` for this vault. The vault can now be partially liquidated.
 3. A user observes that the vault of *tz1user* is now liquidateable and marks this vault for liquidation by calling the endpoint `mark_for_liquidation`. This user, let's call him *the marker*, immediately receives 10% of the collateral that will be auctioned off as a reward.
 4. The vault of *tz1user* is now *marked for liquidation*. A part of his collateral is queued for the next upcoming liquidation auction.
 5. A touch is done on the Checker contract by calling the endpoint `touch` which starts the `current_auction`.
