@@ -22,7 +22,7 @@ This introducer will receive a YOU token allocation equal to a fraction (the int
 |4| uUSD      | v3    | tzBTC     | 10.00%           | 
 |5| uBTC      | v3    | XTZ/tez   | 10.00%           | 
 |6| uBTC      | v3    | SIRS      | 10.00%           | 
-
+|7| uBTC      | v3    | tzBTC     | 10.00%           | 
 
 
 ### Example
