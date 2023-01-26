@@ -100,7 +100,7 @@ module.exports = {
           collapsed: true,
         },
         {
-          type: "category",
+          type: "category", 
           label: "Option Spreads",
           items: [
             "syntheticAssets/optionSpreads/OptionSpreads-Introduction",
