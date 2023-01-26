@@ -66,14 +66,14 @@ g.	The fee is uUSD 1.25 (0.5% of notional) for each the buyer and the seller.
 
 
 
-## Option Ticker Construction
+## Option Ticker Construction 
 
 The available option spread underlyings can be found [here](/syntheticAssets/optionSpreads/Instances-of-OptionSpreads).
 
 An option spread on tez/USD with maturity date 2021-10-22,  would have the following ticker:
 `osXTZUSDx5le2703`
 
-|Abreviation|Meaning|
+|Abreviation|Meaning| 
 |:---|:---|
 |os| Option Spread|
 |XTZUSD| currency pair|
