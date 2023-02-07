@@ -1,5 +1,5 @@
 ---
-title: Youves contracts per February 7, 2023
+title: Smart Contracts
 ---
 
 ## Youves tokens
