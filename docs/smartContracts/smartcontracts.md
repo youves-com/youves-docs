@@ -1,4 +1,6 @@
-# Youves contracts per Nov 3rd, 2022
+---
+title: Youves contracts per February 7, 2023
+---
 
 ## Youves tokens
 | symbol | decimals | type | mainnet contract | token ID |
