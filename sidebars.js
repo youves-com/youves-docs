@@ -171,6 +171,5 @@ module.exports = {
     },
 
     "glossary/Glossary",
-    "smartcontracts/Smart Contracts",
   ],
 };
