@@ -1,0 +1,83 @@
+# Youves contracts per Nov 3rd, 2022
+
+## Youves tokens
+| symbol | decimals | type | mainnet contract | token ID |
+|--------|----------|------|------------------|----------|
+| uusd | 12 | FA 2 | [KT1XRPEPXbZK25r3Htzp2o1x7xdMMmfocKNW](https://better-call.dev/mainnet/KT1XRPEPXbZK25r3Htzp2o1x7xdMMmfocKNW/storage) | 0 |
+| udefi | 12 | FA 2 | [KT1XRPEPXbZK25r3Htzp2o1x7xdMMmfocKNW](https://better-call.dev/mainnet/KT1XRPEPXbZK25r3Htzp2o1x7xdMMmfocKNW/storage) | 1 |
+| ubtc | 12 | FA 2 | [KT1XRPEPXbZK25r3Htzp2o1x7xdMMmfocKNW](https://better-call.dev/mainnet/KT1XRPEPXbZK25r3Htzp2o1x7xdMMmfocKNW/storage) | 2 |
+| you | 12 | FA 2 | [KT1Xobej4mc6XgEjDoJoHtTKgbD1ELMvcQuL](https://better-call.dev/mainnet/KT1Xobej4mc6XgEjDoJoHtTKgbD1ELMvcQuL/storage) | 0 |
+
+## Youves Synthetic Assets Engine contracts
+| engine | mainnet contract | active/legacy |
+|--------|------------------|---------------|
+| uusd with tez V1: | [KT1FFE2LC5JpVakVjHm5mM36QVp2p3ZzH4hH](https://better-call.dev/mainnet/KT1FFE2LC5JpVakVjHm5mM36QVp2p3ZzH4hH/storage) | legacy |
+| uusd with tzbtc V2: | [KT1HxgqnVjGy7KsSUTEsQ6LgpD5iKSGu7QpA](https://better-call.dev/mainnet/KT1HxgqnVjGy7KsSUTEsQ6LgpD5iKSGu7QpA/storage) | legacy |
+| uusd with sirs V2: | [KT1FzcHaNhmpdYPNTgfb8frYXx7B5pvVyowu](https://better-call.dev/mainnet/KT1FzcHaNhmpdYPNTgfb8frYXx7B5pvVyowu/storage) | legacy |
+| uusd with usdt V3: | [KT1JmfujyCYTw5krfu9bSn7YbLYuz2VbNaje](https://better-call.dev/mainnet/KT1JmfujyCYTw5krfu9bSn7YbLYuz2VbNaje/storage) | active |
+| uusd with tzBTC V3: | [KT1V9Rsc4ES3eeQTr4gEfJmNhVbeHrAZmMgC](https://better-call.dev/mainnet/KT1V9Rsc4ES3eeQTr4gEfJmNhVbeHrAZmMgC/storage) | active |
+| uusd with tez v3: | [KT1DHndgk8ah1MLfciDnCV2zPJrVbnnAH9fd](https://better-call.dev/mainnet/KT1DHndgk8ah1MLfciDnCV2zPJrVbnnAH9fd/storage) | active |
+| uusd with sirs V3: | [KT1F1JMgh6SfqBCK6T6o7ggRTdeTLw91KKks](https://better-call.dev/mainnet/KT1F1JMgh6SfqBCK6T6o7ggRTdeTLw91KKks/storage) | active |
+|  |  |  |
+| udefi with uusd V2: | [KT1B2GSe47rcMCZTRk294havTpyJ36JbgdeB](https://better-call.dev/mainnet/KT1B2GSe47rcMCZTRk294havTpyJ36JbgdeB/storage) | active |
+| udefi with tez V2: | [KT1LQcsXGpmLXnwrfftuQdCLNvLRLUAuNPCV](https://better-call.dev/mainnet/KT1LQcsXGpmLXnwrfftuQdCLNvLRLUAuNPCV/storage) | active |
+| udefi with sirs V2: | [KT1E45AvpSr7Basw2bee3g8ri2LK2C2SV2XG](https://better-call.dev/mainnet/KT1E45AvpSr7Basw2bee3g8ri2LK2C2SV2XG/storage) | active |
+|  |  |  |
+| ubtc with tez V2: | [KT1VjQoL5QvyZtm9m1voQKNTNcQLi5QiGsRZ](https://better-call.dev/mainnet/KT1VjQoL5QvyZtm9m1voQKNTNcQLi5QiGsRZ/storage) | legacy |
+| ubtc with sirs V2: | [KT1NFWUqr9xNvVsz2LXCPef1eRcexJz5Q2MH](https://better-call.dev/mainnet/KT1NFWUqr9xNvVsz2LXCPef1eRcexJz5Q2MH/storage) | legacy |
+| ubtc with tez V3: | [KT1CP1C8afHqdNfBsSE3ggQhzM2iMHd4cRyt](https://better-call.dev/mainnet/KT1CP1C8afHqdNfBsSE3ggQhzM2iMHd4cRyt/storage) | active |
+| ubtc with sirs V3: | [KT1G6RzVX25YnoU55Xb7Vve3zvuZKmouf24a](https://better-call.dev/mainnet/KT1G6RzVX25YnoU55Xb7Vve3zvuZKmouf24a/storage) | active |
+| * ubtc with tzbtc V3: | [KT1XH5rKSd6Ae3DAMYi26gEZP1gxAoQRYRfS](https://better-call.dev/mainnet/KT1XH5rKSd6Ae3DAMYi26gEZP1gxAoQRYRfS/storage) | active |
+
+## Youves Staking Pool contracts
+| Staking Pool | Mainnet contract | active/legacy/test |
+|--------------|------------------|--------------------|
+| unified staking | [KT1UZcNDxTdkn33Xx5HRkqQoZedc3mEs11yV](https://better-call.dev/mainnet/KT1UZcNDxTdkn33Xx5HRkqQoZedc3mEs11yV/storage) | active |
+| ubtc staking | [KT19bkpis4NSDnt6efuh65vYxMaMHBoKoLEw](https://better-call.dev/mainnet/KT19bkpis4NSDnt6efuh65vYxMaMHBoKoLEw/storage) | legacy |
+| uusd staking | [KT1Lz5S39TMHEA7izhQn8Z1mQoddm6v1jTwH](https://better-call.dev/mainnet/KT1Lz5S39TMHEA7izhQn8Z1mQoddm6v1jTwH/storage) | legacy |
+| unified staking test mainnet | [KT1XUwJ7vRJaZRx3PuYbKxvmHmshZ5qFX3tM](https://better-call.dev/mainnet/KT1XUwJ7vRJaZRx3PuYbKxvmHmshZ5qFX3tM/storage) | test |
+
+## Youves Flat curve DEXes
+| flat curve | Mainnet contract | active/legacy |
+|------------|------------------|---------------|
+| wUSDC / uUSD: | [KT1JeWiS8j1kic4PHx7aTnEr9p4xVtJNzk5b](https://better-call.dev/mainnet/KT1JeWiS8j1kic4PHx7aTnEr9p4xVtJNzk5b/storage) | active |
+| kUSD / uUSD: | [KT1AVbWyM8E7DptyBCu4B5J5B7Nswkq7Skc6](https://better-call.dev/mainnet/KT1AVbWyM8E7DptyBCu4B5J5B7Nswkq7Skc6/storage) | active |
+| USDtz / uUSD: | [KT1Xbx9pykNd38zag4yZvnmdSNBknmCETvQV](https://better-call.dev/mainnet/KT1Xbx9pykNd38zag4yZvnmdSNBknmCETvQV/storage) | active |
+| tzBTC / uBTC: | [KT1XvH5f2ja2jzdDbv6rxPmecZFU7s3obquN](https://better-call.dev/mainnet/KT1XvH5f2ja2jzdDbv6rxPmecZFU7s3obquN/storage) | active |
+| tzBTC/ wwBTC | [KT1T974a8qau4xP3RAAWPYCZM9xtwU9FLjPS](https://better-call.dev/mainnet/KT1T974a8qau4xP3RAAWPYCZM9xtwU9FLjPS/storage) | active |
+| USDt / uUSD | [KT1UJBvm4hv11Uvu6r4c8zE5K2EfmwiRVgsm](https://better-call.dev/mainnet/KT1UJBvm4hv11Uvu6r4c8zE5K2EfmwiRVgsm/storage) | active |
+| USDC.e / uUSD | [KT1NgbaaYhtXh3MwJoYYxrrKUwG3RX5LYVL6](https://better-call.dev/mainnet/KT1NgbaaYhtXh3MwJoYYxrrKUwG3RX5LYVL6/storage) | active |
+| uBTC / wBTC.e | [KT1CkpDuwCFrnoqTam6upYiPBiFNsSEVbBei](https://better-call.dev/mainnet/KT1CkpDuwCFrnoqTam6upYiPBiFNsSEVbBei/storage) | active |
+
+## Youves Farms
+| LP pair | mainnet contract | active/legacy |
+|---------|------------------|---------------|
+| uusd/usdt | [KT1USKq4gHFVs7WJSVsqKn8j8P4tmqZcgSbd](https://better-call.dev/mainnet/KT1USKq4gHFVs7WJSVsqKn8j8P4tmqZcgSbd/storage) | active |
+| uusd/usdce | [KT1CpXvNd293VvHkY7M9krjBvwEFuvura65Q](https://better-call.dev/mainnet/KT1CpXvNd293VvHkY7M9krjBvwEFuvura65Q/storage) | active |
+| uusd/ubtc | [KT1KGfEyxBeCU873RfuwrU1gy8sjC1s82WZV](https://better-call.dev/mainnet/KT1KGfEyxBeCU873RfuwrU1gy8sjC1s82WZV/storage) | active |
+| uusd/kusd | [KT1HaWDWv7XPsZ54JbDquXV6YgyazQr9Jkp3](https://better-call.dev/mainnet/KT1HaWDWv7XPsZ54JbDquXV6YgyazQr9Jkp3/storage) | active |
+| uusd/you | [KT1Goz5Dsi8Hf7fqjx5nSEcjp6osD9ufECB2](https://better-call.dev/mainnet/KT1Goz5Dsi8Hf7fqjx5nSEcjp6osD9ufECB2/storage) | active |
+| uusd/xtz | [KT1RLGwCgeq2ab92yznQnJinpqy9kG13dFh2](https://better-call.dev/mainnet/KT1RLGwCgeq2ab92yznQnJinpqy9kG13dFh2/storage) | active |
+| you/xtz | [KT1M9T11hrSuDXWDqjTUC2iNPCyypA3BsMrm](https://better-call.dev/mainnet/KT1M9T11hrSuDXWDqjTUC2iNPCyypA3BsMrm/storage) | active |
+| uusd/quipu | [KT18x3gGRMKyhzcBnKYSRrfqjnzu4fPE1Lzy](https://better-call.dev/mainnet/KT18x3gGRMKyhzcBnKYSRrfqjnzu4fPE1Lzy/storage) | active |
+|  |  |  |
+| uusd/usdtz | [KT1JFsKh3Wcnd4tKzF6EwugwTVGj3XfGPfeZ](https://better-call.dev/mainnet/KT1JFsKh3Wcnd4tKzF6EwugwTVGj3XfGPfeZ/storage) | inactive |
+| uusd/wUSDC | [KT1Ug9wWbRuUs1XXRuK11o6syWdTFZQsmvw3](https://better-call.dev/mainnet/KT1Ug9wWbRuUs1XXRuK11o6syWdTFZQsmvw3/storage) | inactive |
+| uusd/wUSDC | [KT1TkNadQ9Cw5ZNRyS4t9SKmUbmAMkqY8bkV](https://better-call.dev/mainnet/KT1TkNadQ9Cw5ZNRyS4t9SKmUbmAMkqY8bkV/storage) | inactive |
+| uusd/udefi | [KT1W78rDHfwp3CKev7u7dWRJTBqLdwYVcPg9](https://better-call.dev/mainnet/KT1W78rDHfwp3CKev7u7dWRJTBqLdwYVcPg9/storage) | inactive |
+
+## Youves Savings Pools
+| Synthetic Asset | mainnet contract | active/inactive |
+|-----------------|------------------|-----------------|
+| uusd | [KT18bG4ctcB6rh7gPEPjNsWF8XkQXL2Y1pJe](https://better-call.dev/mainnet/KT18bG4ctcB6rh7gPEPjNsWF8XkQXL2Y1pJe/storage) | active |
+| ubtc | [KT1WT8hZsixALTmxcM3SDzCyh4UF8hYXVaUb](https://better-call.dev/mainnet/KT1WT8hZsixALTmxcM3SDzCyh4UF8hYXVaUb/storage) | active |
+| uusd legacy | [KT1TMfRfmJ5mkJEXZGRCsqLHn2rgnV1SdUzb](https://better-call.dev/mainnet/KT1TMfRfmJ5mkJEXZGRCsqLHn2rgnV1SdUzb/storage) | inactive |
+| ubtc legacy | [KT1KNbtEBKumoZoyp5uq6A4v3ETN7boJ9ArF](https://better-call.dev/mainnet/KT1KNbtEBKumoZoyp5uq6A4v3ETN7boJ9ArF/storage) | inactive |
+| udefi | [KT1Kvg5eJVuYfTC1bU1bwWyn4e1PRGKAf6sy](https://better-call.dev/mainnet/KT1Kvg5eJVuYfTC1bU1bwWyn4e1PRGKAf6sy/storage) | inactive |
+
+## Helpers / Proxies
+| Description | mainnet contract | active/inactive |
+|-----------------|------------------|-----------------|
+| * Proxy for Unified Staking rewards | [KT1EhQsrb7f5rHWBE9MizBtS5wmAw3F8USxB](https://better-call.dev/mainnet/KT1EhQsrb7f5rHWBE9MizBtS5wmAw3F8USxB/storage) | active |
+
+* Added since last update
