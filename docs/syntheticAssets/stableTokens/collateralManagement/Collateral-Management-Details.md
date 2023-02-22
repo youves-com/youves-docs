@@ -35,6 +35,7 @@ The frontend enforces a
 |4|uUSD|tzBTC     |200%|135%|200%|[KT1V9Rsc4ES3eeQTr4gEfJmNhVbeHrAZmMgC](https://better-call.dev/mainnet/KT1V9Rsc4ES3eeQTr4gEfJmNhVbeHrAZmMgC/storage)|
 |5|uUSD|SIRS      |200%|135%|200%|[KT1F1JMgh6SfqBCK6T6o7ggRTdeTLw91KKks](https://better-call.dev/mainnet/KT1F1JMgh6SfqBCK6T6o7ggRTdeTLw91KKks/storage)|
 |6|uUSD|USDt      |115%|110%|115%|[KT1JmfujyCYTw5krfu9bSn7YbLYuz2VbNaje](https://better-call.dev/mainnet/KT1JmfujyCYTw5krfu9bSn7YbLYuz2VbNaje/storage)|
+|7|uUSD|tzBTC      |115%|110%|115%|[KT1XH5rKSd6Ae3DAMYi26gEZP1gxAoQRYRfS](https://better-call.dev/mainnet/KT1XH5rKSd6Ae3DAMYi26gEZP1gxAoQRYRfS/storage)|
 |7|uXTZ|USDt      |200%|160%|200%|[KT1AnDFRcdB652Jy5JFtmu7SampSPAzDkK7g](https://better-call.dev/mainnet/KT1AnDFRcdB652Jy5JFtmu7SampSPAzDkK7g/storage)|
 
 
