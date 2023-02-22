@@ -10,6 +10,8 @@ The following instances of youves tracker tokens are available. They all have th
 |uUSD|The U.S. Dollar (USD), the official currency of United States of America| [0](https://better-call.dev/mainnet/KT1XRPEPXbZK25r3Htzp2o1x7xdMMmfocKNW/tokens?token_id=0) | Mainnet|  Active | Yes |
 |uDEFI|The ubinetic Decentralised Finance Index (DEFI), the ubinetic index tracking five major decentralised finance tokens.|[1](https://better-call.dev/mainnet/KT1XRPEPXbZK25r3Htzp2o1x7xdMMmfocKNW/tokens?token_id=1)| Mainnet| Active | Yes |
 |uBTC|The Bitcoin price (BTC) measured in USD.|[2](https://better-call.dev/mainnet/KT1XRPEPXbZK25r3Htzp2o1x7xdMMmfocKNW/tokens?token_id=2)| Mainnet | Active | Yes |
+|uXTZ|The Tez price (XTZ) measured in USD.|[2](https://better-call.dev/mainnet/KT1XRPEPXbZK25r3Htzp2o1x7xdMMmfocKNW/tokens?token_id=3)| Mainnet | Active | Yes |
+
 
 
 For all of the above, the target price of one tracker token is one unit of the tracked underlying. 

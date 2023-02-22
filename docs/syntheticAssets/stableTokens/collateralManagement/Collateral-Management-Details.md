@@ -20,12 +20,12 @@ The user may choose between the following eligible collateral types:
 The v3 engines no longer have a built in [Target Collateral Ratio](https://docs.youves.com/syntheticAssets/stableTokens/collateralManagement/Collateral-Management-Details#terms), they just have the Emergency Collateral Ratio. This impacts the liquidations and the possible rewards of stepping in.
 The frontend enforces a 
 
-|Collateral \ Token             |uUSD   |uBTC   |
-|:---                           |:---   |:---   |
-|tez or XTZ                     |x      |x      |
-|[tzBTC](https://tzbtc.io/)     |x      |       |
-|[SIRS](https://siriustoken.io/)|x      |x      |
-|[USDt](https://tether.to/)     |x      |       |
+|Collateral \ Token             |uUSD   |uBTC   | uXTZ  |
+|:---                           |:---   |:---   |       |
+|tez or XTZ                     |x      |x      |       |
+|[tzBTC](https://tzbtc.io/)     |x      |x      |       |
+|[SIRS](https://siriustoken.io/)|x      |x      |       |
+|[USDt](https://tether.to/)     |x      |       |x      |
 
 |#|Token Ticker|Collateral Ticker|Target Collateral Ratio*|Emergency Collateral Ratio|Holder Conversion Barrier**|Engine Address|
 |:---|:---|:---|---:|---:|---:|:---|
@@ -35,6 +35,8 @@ The frontend enforces a
 |4|uUSD|tzBTC     |200%|135%|200%|[KT1V9Rsc4ES3eeQTr4gEfJmNhVbeHrAZmMgC](https://better-call.dev/mainnet/KT1V9Rsc4ES3eeQTr4gEfJmNhVbeHrAZmMgC/storage)|
 |5|uUSD|SIRS      |200%|135%|200%|[KT1F1JMgh6SfqBCK6T6o7ggRTdeTLw91KKks](https://better-call.dev/mainnet/KT1F1JMgh6SfqBCK6T6o7ggRTdeTLw91KKks/storage)|
 |6|uUSD|USDt      |115%|110%|115%|[KT1JmfujyCYTw5krfu9bSn7YbLYuz2VbNaje](https://better-call.dev/mainnet/KT1JmfujyCYTw5krfu9bSn7YbLYuz2VbNaje/storage)|
+|7|uXTZ|USDt      |200%|160%|200%|[KT1AnDFRcdB652Jy5JFtmu7SampSPAzDkK7g](https://better-call.dev/mainnet/KT1AnDFRcdB652Jy5JFtmu7SampSPAzDkK7g/storage)|
+
 
 - \* The Target Collateral ratio is only applied in the frontend. It is not enforced in the v3 engine smart contracts.
 - \** Vaults with a collateral ratio above the Holder Conversion Barrier cannot be targeted by the Holder Conversion.
@@ -59,6 +61,7 @@ The frontend enforces a
 |uUSD      |The youves uUSD stable token.                   |[KT1XRPEPXbZK25r3Htzp2o1x7xdMMmfocKNW](https://better-call.dev/mainnet/KT1XRPEPXbZK25r3Htzp2o1x7xdMMmfocKNW/tokens?token_id=0)|0   |12|
 |SIRS  |The token of the tez/tzBTC lquidity baking.     |[KT1AafHA1C1vk959wvHWBispY9Y2f3fxBUUo](https://better-call.dev/mainnet/KT1AafHA1C1vk959wvHWBispY9Y2f3fxBUUo/tokens?token_id=0)|n/a |0 |
 |tzBTC     |A wrapped bitcoin token on the Tezos blockchain.|[KT1PWx2mnDueood7fEmfbBDKx1D9BAnnXitn](https://better-call.dev/mainnet/KT1PWx2mnDueood7fEmfbBDKx1D9BAnnXitn/tokens?token_id=0)|n/a |8 |
+|USDt     |The Tether token (USDt) native on the Tezos blockchain.|[KT1XnTn74bUtxHfDtBmm2bGZAQfhPbvKWR8o](https://better-call.dev/mainnet/KT1XnTn74bUtxHfDtBmm2bGZAQfhPbvKWR8o/tokens?token_id=0)|n/a |8 |
 
 
 ## Baking
