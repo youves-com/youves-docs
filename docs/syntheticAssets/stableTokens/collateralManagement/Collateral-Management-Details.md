@@ -21,7 +21,7 @@ The v3 engines no longer have a built in [Target Collateral Ratio](https://docs.
 The frontend enforces a 
 
 |Collateral \ Token             |uUSD   |uBTC   | uXTZ  |
-|:---                           |:---   |:---   |       |
+|:---                           |:---   |:---   |:---   |
 |tez or XTZ                     |x      |x      |       |
 |[tzBTC](https://tzbtc.io/)     |x      |x      |       |
 |[SIRS](https://siriustoken.io/)|x      |x      |       |
