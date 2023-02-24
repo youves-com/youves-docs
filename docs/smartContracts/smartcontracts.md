@@ -20,6 +20,7 @@ title: Smart Contracts
 | uusd with tzBTC V3: | [KT1V9Rsc4ES3eeQTr4gEfJmNhVbeHrAZmMgC](https://better-call.dev/mainnet/KT1V9Rsc4ES3eeQTr4gEfJmNhVbeHrAZmMgC/storage) | active |
 | uusd with tez v3: | [KT1DHndgk8ah1MLfciDnCV2zPJrVbnnAH9fd](https://better-call.dev/mainnet/KT1DHndgk8ah1MLfciDnCV2zPJrVbnnAH9fd/storage) | active |
 | uusd with sirs V3: | [KT1F1JMgh6SfqBCK6T6o7ggRTdeTLw91KKks](https://better-call.dev/mainnet/KT1F1JMgh6SfqBCK6T6o7ggRTdeTLw91KKks/storage) | active |
+| uusd with tez V3 0% minting fee: | [KT1TcCSR24TmDvwTfHkyWbwMB111gtNYxEcA](https://better-call.dev/mainnet/KT1TcCSR24TmDvwTfHkyWbwMB111gtNYxEcA/storage) | active |
 |  |  |  |
 | udefi with uusd V2: | [KT1B2GSe47rcMCZTRk294havTpyJ36JbgdeB](https://better-call.dev/mainnet/KT1B2GSe47rcMCZTRk294havTpyJ36JbgdeB/storage) | active |
 | udefi with tez V2: | [KT1LQcsXGpmLXnwrfftuQdCLNvLRLUAuNPCV](https://better-call.dev/mainnet/KT1LQcsXGpmLXnwrfftuQdCLNvLRLUAuNPCV/storage) | active |
