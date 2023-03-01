@@ -20,6 +20,7 @@ title: Smart Contracts
 | uusd with tzBTC V3: | [KT1V9Rsc4ES3eeQTr4gEfJmNhVbeHrAZmMgC](https://better-call.dev/mainnet/KT1V9Rsc4ES3eeQTr4gEfJmNhVbeHrAZmMgC/storage) | active |
 | uusd with tez v3: | [KT1DHndgk8ah1MLfciDnCV2zPJrVbnnAH9fd](https://better-call.dev/mainnet/KT1DHndgk8ah1MLfciDnCV2zPJrVbnnAH9fd/storage) | active |
 | uusd with sirs V3: | [KT1F1JMgh6SfqBCK6T6o7ggRTdeTLw91KKks](https://better-call.dev/mainnet/KT1F1JMgh6SfqBCK6T6o7ggRTdeTLw91KKks/storage) | active |
+| * uusd with tez 0% minting fee V3: | [KT1TcCSR24TmDvwTfHkyWbwMB111gtNYxEcA](https://better-call.dev/mainnet/KT1TcCSR24TmDvwTfHkyWbwMB111gtNYxEcA/storage) | active |
 |  |  |  |
 | udefi with uusd V2: | [KT1B2GSe47rcMCZTRk294havTpyJ36JbgdeB](https://better-call.dev/mainnet/KT1B2GSe47rcMCZTRk294havTpyJ36JbgdeB/storage) | active |
 | udefi with tez V2: | [KT1LQcsXGpmLXnwrfftuQdCLNvLRLUAuNPCV](https://better-call.dev/mainnet/KT1LQcsXGpmLXnwrfftuQdCLNvLRLUAuNPCV/storage) | active |
@@ -31,7 +32,9 @@ title: Smart Contracts
 | ubtc with sirs V3: | [KT1G6RzVX25YnoU55Xb7Vve3zvuZKmouf24a](https://better-call.dev/mainnet/KT1G6RzVX25YnoU55Xb7Vve3zvuZKmouf24a/storage) | active |
 | ubtc with tzbtc V3: | [KT1XH5rKSd6Ae3DAMYi26gEZP1gxAoQRYRfS](https://better-call.dev/mainnet/KT1XH5rKSd6Ae3DAMYi26gEZP1gxAoQRYRfS/storage) | active |
 |  |  |  |
-| * uxtz with USDt V3: | [KT1AnDFRcdB652Jy5JFtmu7SampSPAzDkK7g](https://better-call.dev/mainnet/KT1AnDFRcdB652Jy5JFtmu7SampSPAzDkK7g/storage) | active |
+| uxtz with USDt V3: | [KT1AnDFRcdB652Jy5JFtmu7SampSPAzDkK7g](https://better-call.dev/mainnet/KT1AnDFRcdB652Jy5JFtmu7SampSPAzDkK7g/storage) | active |
+| * uxtz with tez V3: | [KT1Mf9Nr1KyGC6gUz9pGQnngzWbbZ6thShvc](https://better-call.dev/mainnet/KT1Mf9Nr1KyGC6gUz9pGQnngzWbbZ6thShvc/storage) | active |
+
 
 
 ## Youves Staking Pool contracts
@@ -53,7 +56,7 @@ title: Smart Contracts
 | USDt / uUSD | [KT1UJBvm4hv11Uvu6r4c8zE5K2EfmwiRVgsm](https://better-call.dev/mainnet/KT1UJBvm4hv11Uvu6r4c8zE5K2EfmwiRVgsm/storage) | active |
 | USDC.e / uUSD | [KT1NgbaaYhtXh3MwJoYYxrrKUwG3RX5LYVL6](https://better-call.dev/mainnet/KT1NgbaaYhtXh3MwJoYYxrrKUwG3RX5LYVL6/storage) | active |
 | uBTC / wBTC.e | [KT1CkpDuwCFrnoqTam6upYiPBiFNsSEVbBei](https://better-call.dev/mainnet/KT1CkpDuwCFrnoqTam6upYiPBiFNsSEVbBei/storage) | active |
-| * uxtz / tez | [KT1WgguedKZWucrdRKQXaRECEPMZennaVPck](https://better-call.dev/mainnet/KT1WgguedKZWucrdRKQXaRECEPMZennaVPck/storage) | active |
+| uxtz / tez | [KT1WgguedKZWucrdRKQXaRECEPMZennaVPck](https://better-call.dev/mainnet/KT1WgguedKZWucrdRKQXaRECEPMZennaVPck/storage) | active |
 
 ## Youves Farms
 | LP pair | mainnet contract | active/legacy |
@@ -66,7 +69,7 @@ title: Smart Contracts
 | uusd/xtz | [KT1RLGwCgeq2ab92yznQnJinpqy9kG13dFh2](https://better-call.dev/mainnet/KT1RLGwCgeq2ab92yznQnJinpqy9kG13dFh2/storage) | active |
 | you/xtz | [KT1M9T11hrSuDXWDqjTUC2iNPCyypA3BsMrm](https://better-call.dev/mainnet/KT1M9T11hrSuDXWDqjTUC2iNPCyypA3BsMrm/storage) | active |
 | uusd/quipu | [KT18x3gGRMKyhzcBnKYSRrfqjnzu4fPE1Lzy](https://better-call.dev/mainnet/KT18x3gGRMKyhzcBnKYSRrfqjnzu4fPE1Lzy/storage) | active |
-| * uxtz/tez | [KT1HbzGokeEZ4hu1KRAAw2fyB61RCpBhQXKA](https://better-call.dev/mainnet/KT1HbzGokeEZ4hu1KRAAw2fyB61RCpBhQXKA/storage) | active |
+| uxtz/tez | [KT1HbzGokeEZ4hu1KRAAw2fyB61RCpBhQXKA](https://better-call.dev/mainnet/KT1HbzGokeEZ4hu1KRAAw2fyB61RCpBhQXKA/storage) | active |
 |  |  |  |
 | uusd/usdtz | [KT1JFsKh3Wcnd4tKzF6EwugwTVGj3XfGPfeZ](https://better-call.dev/mainnet/KT1JFsKh3Wcnd4tKzF6EwugwTVGj3XfGPfeZ/storage) | inactive |
 | uusd/wUSDC | [KT1Ug9wWbRuUs1XXRuK11o6syWdTFZQsmvw3](https://better-call.dev/mainnet/KT1Ug9wWbRuUs1XXRuK11o6syWdTFZQsmvw3/storage) | inactive |
@@ -78,7 +81,7 @@ title: Smart Contracts
 |-----------------|------------------|-----------------|
 | uusd | [KT18bG4ctcB6rh7gPEPjNsWF8XkQXL2Y1pJe](https://better-call.dev/mainnet/KT18bG4ctcB6rh7gPEPjNsWF8XkQXL2Y1pJe/storage) | active |
 | ubtc | [KT1WT8hZsixALTmxcM3SDzCyh4UF8hYXVaUb](https://better-call.dev/mainnet/KT1WT8hZsixALTmxcM3SDzCyh4UF8hYXVaUb/storage) | active |
-| * uxtz | [KT1KShHvxW69YukaGetdgYRTw31d9BX8ijfF](https://better-call.dev/mainnet/KT1KShHvxW69YukaGetdgYRTw31d9BX8ijfF/storage) | active |
+| uxtz | [KT1KShHvxW69YukaGetdgYRTw31d9BX8ijfF](https://better-call.dev/mainnet/KT1KShHvxW69YukaGetdgYRTw31d9BX8ijfF/storage) | active |
 |  |  |  |
 | uusd legacy | [KT1TMfRfmJ5mkJEXZGRCsqLHn2rgnV1SdUzb](https://better-call.dev/mainnet/KT1TMfRfmJ5mkJEXZGRCsqLHn2rgnV1SdUzb/storage) | inactive |
 | ubtc legacy | [KT1KNbtEBKumoZoyp5uq6A4v3ETN7boJ9ArF](https://better-call.dev/mainnet/KT1KNbtEBKumoZoyp5uq6A4v3ETN7boJ9ArF/storage) | inactive |
@@ -87,6 +90,7 @@ title: Smart Contracts
 ## Helpers / Proxies
 | Description | mainnet contract | active/inactive |
 |-----------------|------------------|-----------------|
-| * Proxy for Unified Staking rewards | [KT1EhQsrb7f5rHWBE9MizBtS5wmAw3F8USxB](https://better-call.dev/mainnet/KT1EhQsrb7f5rHWBE9MizBtS5wmAw3F8USxB/storage) | active |
+| Proxy for Unified Staking rewards | [KT1EhQsrb7f5rHWBE9MizBtS5wmAw3F8USxB](https://better-call.dev/mainnet/KT1EhQsrb7f5rHWBE9MizBtS5wmAw3F8USxB/storage) | active |
+| * New Proxy for Unified Staking rewards | [KT1KXvsh7vnPUkBj1oG1E3LUoFnKHsf7Wixo](https://better-call.dev/mainnet/KT1KXvsh7vnPUkBj1oG1E3LUoFnKHsf7Wixo/storage) | active |
 
 * Added since last update
