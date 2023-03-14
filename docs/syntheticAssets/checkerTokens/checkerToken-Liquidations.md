@@ -39,4 +39,7 @@ When a user is marked for liquidation, he has the possibility to cancel the liqu
 #### Burrow ids
 When marking vaults or querying the views we need to provide the `id` of the burrow (vault). In our implementation this always is `id` 0 which stands for the first borrow (vault) created. The contract would allow for a user to create more than one burrow, but the youves frontend does not support this. We advise to not create more than one burrow even if the contract would allow to do so. The frontend will not provide any detail information about vaults with ids other than 0.
 
+#### Excess cCHF
+In some cases, when the bid raises more cCHF than a vault has outstanding, all of the outstanding cCHF will be burned (paid back) and the excess cCHF will be paid to the vault owner who's vault got liquidated. 
+
 More information about the liquidation auctions can be found [here](https://checker.readthedocs.io/en/latest/design.html?highlight=drift#liquidation).
