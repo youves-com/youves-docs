@@ -19,8 +19,9 @@ This is how a liquidation auction takes place from the perspective of a bidder:
 
 5. A touch is done on the Checker contract by calling the entrypoint `touch` which starts the `current_auction`. This is usually done by bots, but anybody can call the `touch`entrypoint at any time.
 6. The liquidation auction starts at a calculated price which declines over time, the auction is in `descending` state. Bidders can now start to bid. The view `current_liquidation_auction_details` shows the minimum amount of cCHF that needs to be bid.
-7. A first bidder steps forward and offers the `minimum_bid`. The auction now changes to `ascending` mode and the `minimum_bid` starts to increase. A countdown starts and counts down 20 blocks and 20 minutes (1200 seconds). Every new bid, resets that countdown.
-8. Once the countdown has run down, on blocks and seconds (whichever comes last), the auction can be closed by touching the contract again using the `touch` entrypoint. This ends the current auction and immediately starts the next auction if there is any collateral queued for being auctioned off.
+7. A first bidder steps forward and offers the `minimum_bid` by calling `liquidation_auction_place_bid` with the current `auction_id` and his bid amount as parameters. The auction now changes to `ascending` mode and the `minimum_bid` starts to increase. A countdown starts and counts down 20 blocks and 20 minutes (1200 seconds). 
+8. A second bidder takes part and offers a higher bid than the current `minimum_bid`(which is always higher than the first bid) by calling `liquidation_auction_place_bid` with the current `auction_id` and his bid amount as parameters. The countdown of 20 blocks and 20 minutes is reset and starts over.
+9. Once the countdown has run down, on blocks and seconds (whichever comes last), the auction can be closed by touching the contract again using the `touch` entrypoint. This ends the current auction and immediately triggers the start of the next auction if there is any collateral queued for being auctioned off.
 
 ### After the liquidation auction ended
 
