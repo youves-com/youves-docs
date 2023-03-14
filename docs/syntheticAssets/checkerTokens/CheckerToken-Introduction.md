@@ -47,7 +47,9 @@ This is where you can have control over a pool of assets while still segregating
 - Holds collateral.
 - Allows for individual Baker selection with the tez collateral.
 - Is governed by Checker rules.
-Constant Function Market Maker (CFMM)
+- On youves we call a burrow a vault to stay consistent with youves terminology 
+
+## Constant Function Market Maker (CFMM)
 The CFMM is currently a constant product market maker which is prebuilt with the Checker source code. It receives part of the burrow fees as an incentive. This is where the price of the kit token is observed.
 
 ## Liquidations and Auctions
@@ -63,8 +65,8 @@ More details can be found in the [Liquidations](http://localhost:3000/syntheticA
 This brings everything together. It’s at the heart of the Checker system and regulates the drift depending on the degree of pegging. If the price falls below the peg, the drift will catch up, and liquidations will take place at some point during this event. The fact that there is a chance of liquidation creates a number of arbitrage possibilities, which adjust the price in the direction of the peg and this is what makes Checker really elegant. One advantage with the Checker engine is that you don’t need to choose between getting the interest rate that the minter is paying or providing liquidity because the interest rate is accrued inside the token so you can basically earn the interest rate while providing liquidity.
 
 ## Use Cases for Checker
-- The Checker system is already used for the ctez token. Learn more about how it works here.
-- Another application is the cCHF, which is already available on Tezos Ghostnet. You can use this to get a feel of how Checker works. One advantage with the cCHF using the Checker engine is that the holder gets the interest rate even if they choose to provide it as liquidity.
+- The Checker system is already used for the ctez token. Learn more about how it works [here](https://github.com/tezos-checker/ctez/blob/main/description.md).
+- Another application that is being worked on is [kvadrat.finance], also see their [testnet instance](https://kvadrat.finance/). 
 
 ## Some Clarifications on Checker
 - The accumulated interest rate (positive or negative) is reflected in the token or kit price, therefore the cCHF and CHF may not always be 1:1.
