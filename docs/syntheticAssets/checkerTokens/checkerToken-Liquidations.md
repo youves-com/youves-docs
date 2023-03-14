@@ -10,9 +10,9 @@ This is how a liquidation auction takes place from the perspective of a bidder:
 
 ### Before a liquidation auction starts
 
-1. The price of the collateral declines in comparison with the price of cCHF. The vault of *tz1user* becomes untercollateralized. The view `is_burrow_overburrowed` returns `true` for this vault.
+1. The price of the collateral declines in comparison with the price of cCHF. The vault of *tz1user* becomes untercollateralized. The view `is_burrow_overburrowed` returns `true` for this vault. To check a vault in this view, provide it's owners address, in this case *tz1user* with the id 0.
 2. The price of the collateral declines further or the Checker contract's `protected_index` catches up to the `index`. The view `is_burrow_liquidatable` now also returns `true` for this vault. The vault can now be partially (or fully) liquidated.
-3. A user observes that the vault of *tz1user* is now liquidateable and marks this vault for liquidation by calling the entrypoint `mark_for_liquidation`. This user, let's call him *the marker*, immediately receives 10% of the collateral that will be auctioned off as a reward for marking the vault.
+3. A user observes that the vault of *tz1user* is now liquidateable and marks this vault for liquidation by calling the entrypoint `mark_for_liquidation`. This user, let's call him *the marker*, immediately receives 10% of the collateral that will be auctioned off as a reward for marking the vault. The `mark_for_liquidation`entrypoint needs the parameters `address` which is the owners address *tz1user* and the id 0.
 4. The vault of *tz1user* is now *marked for liquidation*. A part of his collateral is queued for the next upcoming liquidation auction.
 
 ### The liquidation auction starts
@@ -32,6 +32,11 @@ Once all slices have been processed, the liquidation auction winner can claim hi
 
 ### Cancelling a queued slice
 
-NOTE: When a user is marked for liquidation, he has the possibility to cancel the liquidation, by adding more collateral or payback (*burn* in Checker terminology) cCHF to cover. If the user adds enough collateral or pays back enough cCHF and has a Collateralization Ratio of less than 100%, he can cancel the liquidation of his collateral part (*slice*). This can be done via the frontend, but can also be done by calling the entrypoint `cancel_liquidation_slice`, providing the slice ID of the auction slice to be cancelled. Cancelling liquidation slices can only be done if the user is not undercollateralized/overburrowed and the auction slice is not part of a current or completed auction. 
+When a user is marked for liquidation, he has the possibility to cancel the liquidation, by adding more collateral or payback (*burn* in Checker terminology) cCHF to cover. If the user adds enough collateral or pays back enough cCHF and has a Collateralization Ratio of less than 100%, he can cancel the liquidation of his collateral part (*slice*). This can be done via the frontend, but can also be done by calling the entrypoint `cancel_liquidation_slice`, providing the slice ID of the auction slice to be cancelled. Cancelling liquidation slices can only be done if the user is not undercollateralized/overburrowed and the auction slice is not part of a current or completed auction. 
+
+### Additional information
+
+#### Burrow ids
+When marking vaults or querying the views we need to provide the `id` of the burrow (vault). In our implementation this always is `id` 0 which stands for the first borrow (vault) created. The contract would allow for a user to create more than one burrow, but the youves frontend does not support this. We advise to not create more than one burrow even if the contract would allow to do so. The frontend will not provide any detail information about vaults with ids other than 0.
 
 More information about the liquidation auctions can be found [here](https://checker.readthedocs.io/en/latest/design.html?highlight=drift#liquidation).
