@@ -26,7 +26,7 @@ The implementation on the youves platform has certain parameters set at differen
 |1|LP fee share|50% of fee|100% of fee|
 |2|Touch reward low bracket|0.0001 kit/min|0.1kit/min|
 |3|Touch reward high bracket|0.001 kit / min|1kit/min|
-|4|cCHF initial price|0.7|n/a|
+|4|cCHF initial price|~ 2.71828 (&#8455;, Eulers Number)|n/a|
 
 
 
