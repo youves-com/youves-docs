@@ -71,7 +71,7 @@ This brings everything together. It’s at the heart of the Checker system and r
 ## Important Clarifications on Checker
 - The accumulated interest rate (positive or negative) is reflected in the token or kit price, therefore the cCHF and CHF will not keep a constant peg as you would expect in a so called stablecoin.
 
-- In order to counter the (false!) expectation that cCHF is a 1:1 pegged stablecoin to the Swiss Franc, we deliberately set the ratio of CHF / cCHF to be  ~ 2.71828 : 1 (&#8455; Eulers number). 
+- In order to counter the (false!) expectation that cCHF is a 1:1 pegged stablecoin to the Swiss Franc, we deliberately set the ratio of CHF / cCHF to be  ~ 2.71828 : 1 (&#8455;, Eulers number). 
 
 - cCHF is not a stablecoin, it’s a robocoin that tracks an external measure of value. cCHF is not expected to keep a constant peg to the tracked measure of value which is CHF. Ideally the peg remains relatively stable, but it can deviate over time, depending on the interactions of minters and holders.
 
