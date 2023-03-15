@@ -68,7 +68,15 @@ This brings everything together. It’s at the heart of the Checker system and r
 - The Checker system is already used for the ctez token. Learn more about how it works [here](https://github.com/tezos-checker/ctez/blob/main/description.md).
 - Another application that is being worked on is [kvadrat.finance], also see their [testnet instance](https://kvadrat.finance/). 
 
-## Some Clarifications on Checker
-- The accumulated interest rate (positive or negative) is reflected in the token or kit price, therefore the cCHF and CHF may not always be 1:1.
+## Important Clarifications on Checker
+- The accumulated interest rate (positive or negative) is reflected in the token or kit price, therefore the cCHF and CHF will not keep a constant peg as you would expect in a so called stablecoin.
+
+- In order to counter the (false!) expectation that cCHF is a 1:1 pegged stablecoin to the Swiss Franc, we deliberately set the ratio of CHF / cCHF to be  ~ 2.71828 : 1 (&#8455; Eulers number). 
+
+- cCHF is not a stablecoin, it’s a robocoin that tracks an external measure of value. cCHF is not expected to keep a constant peg to the tracked measure of value which is CHF. Ideally the peg remains relatively stable, but it can deviate over time, depending on the interactions of minters and holders.
+
+- The cCHF engine has no minting fee but a one-time vault creation fee of 1tez is paid when creating a vault.
+
+- For now minters will NOT receive any YOU rewards at this time. This will be activated at a later stage after being announced.
+
 - Minters need to constantly monitor the peg from the market and take action especially when dealing with a low liquidity market. The Checker system differs from others in that you can be liquidated above or below  the price at which you began due to the drift.
-- The Checker engine can synthesize any target fairly effectively, but it performs best when there is a lot of liquidity on both the holder and minter sides.
