@@ -2,7 +2,7 @@
 title: Security Audit
 ---
 
-Smart contracts used for the platform are always internally reviewed by several ecosystem members including ubinetic AG. 
+Smart contracts used for the platform are always internally reviewed by several ecosystem members including the developer team. 
 
 They have also been reviewed externally by 
 1. [Least Authority](https://leastauthority.com/) on 21 September 2021.

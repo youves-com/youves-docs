@@ -80,7 +80,7 @@ There is a given number of governance tokens (YOU tokens) available that minters
 
 ### Developer Share
 
-11.11% of the YOU tokens created go to the developer ubinetic AG for the creation and maintenance of the platform in perpetuity. Initially this is 5,000 YOU tokens per week. 
+11.11% of the YOU tokens created go to the developer team for the creation and maintenance of the platform in perpetuity. Initially this is 5,000 YOU tokens per week. 
 
 ### Availability Schedule
 The weekly available YOU token number is reduced by 50% after every 52 week span. 
@@ -93,7 +93,7 @@ The weekly available YOU token number is reduced by 50% after every 52 week span
 
 #### Figures
 
-|52-Week Period|Period Start|YOU Tokens <br/>Per Week <br/>Liquidity Incentives|YOU Tokens <br/>Per Week <br/>General Incentives|YOU Tokens <br/>Per Week <br/>ubinetic|YOU Tokens <br/>Per Week <br/>Total|YOU Tokens <br/>Per 52 Weeks<br/>Liquidity Incentives|YOU Tokens <br/>Per 52 Weeks<br/>General Incentives|YOU Tokens <br/>Per 52 Weeks<br/>ubinetic|YOU Tokens <br/>Per 52 Weeks <br/>Total|
+|52-Week Period|Period Start|YOU Tokens <br/>Per Week <br/>Liquidity Incentives|YOU Tokens <br/>Per Week <br/>General Incentives|YOU Tokens <br/>Per Week <br/>team|YOU Tokens <br/>Per Week <br/>Total|YOU Tokens <br/>Per 52 Weeks<br/>Liquidity Incentives|YOU Tokens <br/>Per 52 Weeks<br/>General Incentives|YOU Tokens <br/>Per 52 Weeks<br/>team|YOU Tokens <br/>Per 52 Weeks <br/>Total|
 |:---|:---|:---|:---|:---|:---|:---|:---|:---|:---|
 |1|2021-07-22 12:00|10,000.00|30,000.00|5,000.00|45,000.00|520,000.00|1,560,000.00|260,000.00|2,340,000.00|
 |2|2022-07-21 12:00|5,000.00|15,000.00|2,500.00|22,500.00|260,000.00|780,000.00|130,000.00|1,170,000.00|

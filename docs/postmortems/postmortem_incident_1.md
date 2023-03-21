@@ -51,7 +51,7 @@ the defined point.
 
 ### What went well
 
-- As soon as the ubinetic team was made aware of the issue, the mitigation was implemented and deployed within less than 1 hour 30 minutes (including the multisig ceremony).
+- As soon as the team was made aware of the issue, the mitigation was implemented and deployed within less than 1 hour 30 minutes (including the multisig ceremony).
 - The youves multisig parties understood the urgency and reacted on this unplanned issue within 5 minutes. (thank you!!!)
 
 ### What went wrong
