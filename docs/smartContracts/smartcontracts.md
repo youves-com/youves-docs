@@ -94,4 +94,4 @@ title: Smart Contracts
 | Proxy for Unified Staking rewards | [KT1EhQsrb7f5rHWBE9MizBtS5wmAw3F8USxB](https://better-call.dev/mainnet/KT1EhQsrb7f5rHWBE9MizBtS5wmAw3F8USxB/storage) | active |
 | New Proxy for Unified Staking rewards | [KT1KXvsh7vnPUkBj1oG1E3LUoFnKHsf7Wixo](https://better-call.dev/mainnet/KT1KXvsh7vnPUkBj1oG1E3LUoFnKHsf7Wixo/storage) | inactive |
 
-* Added since last update
+\* Added since last update
