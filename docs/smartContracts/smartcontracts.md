@@ -8,6 +8,7 @@ title: Smart Contracts
 | uusd | 12 | FA 2 | [KT1XRPEPXbZK25r3Htzp2o1x7xdMMmfocKNW](https://better-call.dev/mainnet/KT1XRPEPXbZK25r3Htzp2o1x7xdMMmfocKNW/storage) | 0 |
 | udefi | 12 | FA 2 | [KT1XRPEPXbZK25r3Htzp2o1x7xdMMmfocKNW](https://better-call.dev/mainnet/KT1XRPEPXbZK25r3Htzp2o1x7xdMMmfocKNW/storage) | 1 |
 | ubtc | 12 | FA 2 | [KT1XRPEPXbZK25r3Htzp2o1x7xdMMmfocKNW](https://better-call.dev/mainnet/KT1XRPEPXbZK25r3Htzp2o1x7xdMMmfocKNW/storage) | 2 |
+| uxtz | 12 | FA 2 | [KT1XRPEPXbZK25r3Htzp2o1x7xdMMmfocKNW](https://better-call.dev/mainnet/KT1XRPEPXbZK25r3Htzp2o1x7xdMMmfocKNW/storage) | 3 |
 | you | 12 | FA 2 | [KT1Xobej4mc6XgEjDoJoHtTKgbD1ELMvcQuL](https://better-call.dev/mainnet/KT1Xobej4mc6XgEjDoJoHtTKgbD1ELMvcQuL/storage) | 0 |
 
 ## Youves Synthetic Assets Engine contracts
