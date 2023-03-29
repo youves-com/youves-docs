@@ -101,6 +101,18 @@ module.exports = {
           ],
           collapsed: true,
         },
+        
+      ],
+      collapsed: true,
+    },
+    {
+      type: "category",
+      label: "Checker Tokens",
+      items: [
+        "syntheticAssets/checkerTokens/CheckerToken-Introduction",
+        "syntheticAssets/checkerTokens/CheckerToken-Liquidations",
+        "syntheticAssets/checkerTokens/CheckerToken-FAQ",
+        "syntheticAssets/checkerTokens/CheckerToken-Glossary",
       ],
       collapsed: true,
     },
