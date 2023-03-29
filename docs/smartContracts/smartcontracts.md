@@ -37,7 +37,8 @@ title: Smart Contracts
 | uxtz with USDt V3: | [KT1AnDFRcdB652Jy5JFtmu7SampSPAzDkK7g](https://better-call.dev/mainnet/KT1AnDFRcdB652Jy5JFtmu7SampSPAzDkK7g/storage) | active |
 | uxtz with tez V3: | [KT1Mf9Nr1KyGC6gUz9pGQnngzWbbZ6thShvc](https://better-call.dev/mainnet/KT1Mf9Nr1KyGC6gUz9pGQnngzWbbZ6thShvc/storage) | active |
 | uxtz with SIRS V3: | [KT1ByNrcyDxYLmamuJbeFJukYkLJaZ1W86Yr](https://better-call.dev/mainnet/KT1ByNrcyDxYLmamuJbeFJukYkLJaZ1W86Yr/storage) | active |
-
+|  |  |  |
+| cCHF with tez (Checker): | [KT1LrEJsaTR5vMdwjvASTtFPUbk2wnX3P166](https://better-call.dev/mainnet/KT1LrEJsaTR5vMdwjvASTtFPUbk2wnX3P166/storage) | active |
 
 ## Youves Staking Pool contracts
 | Staking Pool | Mainnet contract | active/legacy/test |
