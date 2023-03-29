@@ -8,12 +8,11 @@ Checker is a generic and open-source piece of software or an engine that enables
 
 The detailed description of checker can be found on [https://checker.readthedocs.io/en/latest/](https://checker.readthedocs.io/en/latest/). 
 
-
 The Checker system aims to bring together two parties: the minters who lock collateral to mint and sell/short kit and the holder who buys/long kit. In other words, the minters get the short kit exposure while the holders get the long kit exposure.
 
 ### Please Note
 
-The checker tokens are *not pegged,* the mechanics aim to track the movements of the reference asset reasonably well. However, the value of checker can drift away from the reference asset over time. This drift depends on several factors.
+The checker tokens are *not pegged,* the mechanics aim to track the movements of the reference asset reasonably well. However, the value of checker can drift away from the reference asset over time. This drift depends on several factors. Read more here: [The instantaneous drift](https://checker.readthedocs.io/en/latest/design.html?highlight=drift#the-instantaneous-drift).
 
 ### Initial Values
 
@@ -24,8 +23,7 @@ The implementation on the youves platform has certain parameters set at differen
 |1|LP fee share|50% of fee|100% of fee|
 |2|Touch reward low bracket|0.0001 kit/min|0.1kit/min|
 |3|Touch reward high bracket|0.001 kit / min|1kit/min|
-|4|cCHF initial price|~ 2.71828 (&#8455;, Eulers Number)|n/a|
-
+|4|CHF/cCHF target ratio| 1:~2.71828 (&#8455;, Eulers Number)|n/a|
 
 
 ## What Are Robocoins
@@ -36,12 +34,10 @@ The activities of the minters and holders (the two parties involved in the Check
 
 # Overview of the Checker System
 
-<img alt="Interest Rate Response" src={useBaseUrl("/img/checker_system.svg")} />
-
 The Checker system consists of the Checker engine, which mints the kit token, and an integrated CFMM. Outside the Checker engine is the collateral token and the oracle responsible for data feed. These components are pluggable into the Checker system.
 
-## Burrow
-This is where you can have control over a pool of assets while still segregating them. The burrow has the following characteristics:
+## Burrow (Vault)
+This is where you can have control over a pool of assets while still segregating them. On youves we use the term 'vault'. The burrow has the following characteristics:
 - Holds collateral.
 - Allows for individual Baker selection with the tez collateral.
 - Is governed by Checker rules.
@@ -69,12 +65,12 @@ This brings everything together. It’s at the heart of the Checker system and r
 ## Important Clarifications on Checker
 - The accumulated interest rate (positive or negative) is reflected in the token or kit price, therefore the cCHF and CHF will not keep a constant peg as you would expect in a so called stablecoin.
 
-- In order to counter the (false!) expectation that cCHF is a 1:1 pegged stablecoin to the Swiss Franc, we deliberately set the ratio of CHF / cCHF to be  ~ 2.71828 : 1 (&#8455;, Eulers number). 
+- In order to counter the (false!) expectation that cCHF is a 1:1 pegged stablecoin to the Swiss Franc, we deliberately set the target ratio of CHF / cCHF to be  ~ 2.71828 : 1 (&#8455;, Eulers number). This means that the tracked price of CHF/XTZ is multiplied by &#8455; before being set as the `index` value. 
 
-- cCHF is not a stablecoin, it’s a robocoin that tracks an external measure of value. cCHF is not expected to keep a constant peg to the tracked measure of value which is CHF. Ideally the peg remains relatively stable, but it can deviate over time, depending on the interactions of minters and holders.
+- cCHF is not a stablecoin, it’s a robocoin that tracks an external measure of value. cCHF is not expected to keep a peg to the tracked measure of value which is CHF. The peg can deviate over time, but ideally remains stable, depending on how often the parameters of the engine are updated (eg. calling the `touch` entrypoint)
 
 - The cCHF engine has no minting fee but a one-time vault creation fee of 1tez is paid when creating a vault.
 
-- For now minters will NOT receive any YOU rewards at this time. This will be activated at a later stage after being announced.
+- cCHF minters will also receive YOU tokens as a reward, similar to most other youves engines (except the ones with 0% minting fee).
 
-- Minters need to constantly monitor the peg from the market and take action especially when dealing with a low liquidity market. The Checker system differs from others in that you can be liquidated above or below  the price at which you began due to the drift.
+- Minters need to constantly monitor the peg from the market and take action especially when dealing with a low liquidity market. The Checker system differs from others in that you can be liquidated above or below the price at which you began due to the drift.
