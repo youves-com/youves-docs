@@ -22,7 +22,7 @@ title: Smart Contracts
 | uusd with tez v3: | [KT1DHndgk8ah1MLfciDnCV2zPJrVbnnAH9fd](https://better-call.dev/mainnet/KT1DHndgk8ah1MLfciDnCV2zPJrVbnnAH9fd/storage) | active |
 | uusd with sirs V3: | [KT1F1JMgh6SfqBCK6T6o7ggRTdeTLw91KKks](https://better-call.dev/mainnet/KT1F1JMgh6SfqBCK6T6o7ggRTdeTLw91KKks/storage) | active |
 | uusd with tez 0% minting fee V3: | [KT1TcCSR24TmDvwTfHkyWbwMB111gtNYxEcA](https://better-call.dev/mainnet/KT1TcCSR24TmDvwTfHkyWbwMB111gtNYxEcA/storage) | active |
-| * uusd with sirs 0% minting fee V3: | [KT1H2514Wb6G38fmgU3vpAwkWEpFC9sq7HPH](https://better-call.dev/mainnet/KT1H2514Wb6G38fmgU3vpAwkWEpFC9sq7HPH/storage) | active |
+| uusd with sirs 0% minting fee V3: | [KT1H2514Wb6G38fmgU3vpAwkWEpFC9sq7HPH](https://better-call.dev/mainnet/KT1H2514Wb6G38fmgU3vpAwkWEpFC9sq7HPH/storage) | active |
 |  |  |  |
 | udefi with uusd V2: | [KT1B2GSe47rcMCZTRk294havTpyJ36JbgdeB](https://better-call.dev/mainnet/KT1B2GSe47rcMCZTRk294havTpyJ36JbgdeB/storage) | active |
 | udefi with tez V2: | [KT1LQcsXGpmLXnwrfftuQdCLNvLRLUAuNPCV](https://better-call.dev/mainnet/KT1LQcsXGpmLXnwrfftuQdCLNvLRLUAuNPCV/storage) | active |
@@ -38,7 +38,7 @@ title: Smart Contracts
 | uxtz with tez V3: | [KT1Mf9Nr1KyGC6gUz9pGQnngzWbbZ6thShvc](https://better-call.dev/mainnet/KT1Mf9Nr1KyGC6gUz9pGQnngzWbbZ6thShvc/storage) | active |
 | uxtz with SIRS V3: | [KT1ByNrcyDxYLmamuJbeFJukYkLJaZ1W86Yr](https://better-call.dev/mainnet/KT1ByNrcyDxYLmamuJbeFJukYkLJaZ1W86Yr/storage) | active |
 |  |  |  |
-| cCHF with tez (Checker): | [KT1LrEJsaTR5vMdwjvASTtFPUbk2wnX3P166](https://better-call.dev/mainnet/KT1LrEJsaTR5vMdwjvASTtFPUbk2wnX3P166/storage) | active |
+| * cCHF with tez (Checker): | [KT1LrEJsaTR5vMdwjvASTtFPUbk2wnX3P166](https://better-call.dev/mainnet/KT1LrEJsaTR5vMdwjvASTtFPUbk2wnX3P166/storage) | active |
 
 ## Youves Staking Pool contracts
 | Staking Pool | Mainnet contract | active/legacy/test |
