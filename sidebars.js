@@ -111,6 +111,7 @@ module.exports = {
       items: [
         "syntheticAssets/checkerTokens/CheckerToken-Introduction",
         "syntheticAssets/checkerTokens/CheckerToken-Liquidations",
+        "syntheticAssets/checkerTokens/CheckerToken-FAQ",
         "syntheticAssets/checkerTokens/CheckerToken-Glossary",
       ],
       collapsed: true,
