@@ -10,6 +10,8 @@ The detailed description of checker can be found on [https://checker.readthedocs
 
 The Checker system aims to bring together two parties: the minters who lock collateral to mint and sell/short kit and the holder who buys/long kit. In other words, the minters get the short kit exposure while the holders get the long kit exposure.
 
+<img alt="Minting Process, using tez collateral" src={useBaseUrl("/img/checker_actors.svg")} />
+
 ### Please Note
 
 The checker tokens are *not pegged,* the mechanics aim to track the movements of the reference asset reasonably well. However, the value of checker can drift away from the reference asset over time. This drift depends on several factors. Read more here: [The instantaneous drift](https://checker.readthedocs.io/en/latest/design.html?highlight=drift#the-instantaneous-drift).
@@ -35,6 +37,8 @@ The activities of the minters and holders (the two parties involved in the Check
 # Overview of the Checker System
 
 The Checker system consists of the Checker engine, which mints the kit token, and an integrated CFMM. Outside the Checker engine is the collateral token and the oracle responsible for data feed. These components are pluggable into the Checker system.
+
+<img alt="Minting Process, using tez collateral" src={useBaseUrl("/img/checker_system.svg")} />
 
 ## Burrow (Vault)
 This is where you can have control over a pool of assets while still segregating them. On youves we use the term 'vault'. The burrow has the following characteristics:
