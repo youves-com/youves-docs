@@ -67,7 +67,6 @@ title: Smart Contracts
 | uusd/usdce | [KT1CpXvNd293VvHkY7M9krjBvwEFuvura65Q](https://better-call.dev/mainnet/KT1CpXvNd293VvHkY7M9krjBvwEFuvura65Q/storage) | active |
 | uusd/ubtc | [KT1KGfEyxBeCU873RfuwrU1gy8sjC1s82WZV](https://better-call.dev/mainnet/KT1KGfEyxBeCU873RfuwrU1gy8sjC1s82WZV/storage) | active |
 | uusd/kusd | [KT1HaWDWv7XPsZ54JbDquXV6YgyazQr9Jkp3](https://better-call.dev/mainnet/KT1HaWDWv7XPsZ54JbDquXV6YgyazQr9Jkp3/storage) | active |
-| you/xtz | [KT1M9T11hrSuDXWDqjTUC2iNPCyypA3BsMrm](https://better-call.dev/mainnet/KT1M9T11hrSuDXWDqjTUC2iNPCyypA3BsMrm/storage) | active |
 | uxtz/tez | [KT1HbzGokeEZ4hu1KRAAw2fyB61RCpBhQXKA](https://better-call.dev/mainnet/KT1HbzGokeEZ4hu1KRAAw2fyB61RCpBhQXKA/storage) | active |
 |  |  |  |
 | uusd/usdtz | [KT1JFsKh3Wcnd4tKzF6EwugwTVGj3XfGPfeZ](https://better-call.dev/mainnet/KT1JFsKh3Wcnd4tKzF6EwugwTVGj3XfGPfeZ/storage) | inactive |
@@ -77,6 +76,7 @@ title: Smart Contracts
 | uusd/quipu | [KT18x3gGRMKyhzcBnKYSRrfqjnzu4fPE1Lzy](https://better-call.dev/mainnet/KT18x3gGRMKyhzcBnKYSRrfqjnzu4fPE1Lzy/storage) | inactive |
 | uusd/you | [KT1Goz5Dsi8Hf7fqjx5nSEcjp6osD9ufECB2](https://better-call.dev/mainnet/KT1Goz5Dsi8Hf7fqjx5nSEcjp6osD9ufECB2/storage) | inactive |
 | uusd/xtz | [KT1RLGwCgeq2ab92yznQnJinpqy9kG13dFh2](https://better-call.dev/mainnet/KT1RLGwCgeq2ab92yznQnJinpqy9kG13dFh2/storage) | inactive |
+| you/xtz | [KT1M9T11hrSuDXWDqjTUC2iNPCyypA3BsMrm](https://better-call.dev/mainnet/KT1M9T11hrSuDXWDqjTUC2iNPCyypA3BsMrm/storage) | active |
 
 ## Youves Savings Pools
 | Synthetic Asset | mainnet contract | active/inactive |
