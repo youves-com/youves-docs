@@ -1,5 +1,5 @@
 ---
-title: Checker Token Glossary
+title: Checker Token FAQ
 ---
 
 # Checker / cCHF FAQ
