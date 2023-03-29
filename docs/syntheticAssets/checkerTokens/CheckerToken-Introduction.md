@@ -53,7 +53,7 @@ The Checker system contains a liquidation mechanism that executes liquidations u
 - Protection against oracle failures.
 - Highly gas efficient since you just need to make one transaction to participate in the auction and get the price without others repeatedly bidding and cluttering the network.
 
-More details can be found in the [Liquidations](http://localhost:3000/syntheticAssets/checkerTokens/CheckerToken-Liquidations) section.
+More details can be found in the [Liquidations](/syntheticAssets/checkerTokens/CheckerToken-Liquidations) section.
 
 ## Checker Engine
 This brings everything together. It’s at the heart of the Checker system and regulates the drift depending on the degree of pegging. If the price falls below the peg, the drift will catch up, and liquidations will take place at some point during this event. The fact that there is a chance of liquidation creates a number of arbitrage possibilities, which adjust the price in the direction of the peg and this is what makes Checker really elegant. One advantage with the Checker engine is that you don’t need to choose between getting the interest rate that the minter is paying or providing liquidity because the interest rate is accrued inside the token so you can basically earn the interest rate while providing liquidity.
