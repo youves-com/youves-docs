@@ -110,7 +110,7 @@ module.exports = {
       label: "Checker Tokens",
       items: [
         "syntheticAssets/checkerTokens/CheckerToken-Introduction",
-        "syntheticAssets/checkerTokens/CheckerToken-Liquidations",
+        "syntheticAssets/checkerTokens/checkerToken-Liquidations",
         "syntheticAssets/checkerTokens/CheckerToken-FAQ",
         "syntheticAssets/checkerTokens/CheckerToken-Glossary",
       ],
