@@ -8,8 +8,6 @@ Checker is a generic and open-source piece of software or an engine that enables
 
 The detailed description of checker can be found on [https://checker.readthedocs.io/en/latest/](https://checker.readthedocs.io/en/latest/). 
 
-<img alt="Interest Rate Response" src={useBaseUrl("/img/checker_actors.svg")} />
-
 
 The Checker system aims to bring together two parties: the minters who lock collateral to mint and sell/short kit and the holder who buys/long kit. In other words, the minters get the short kit exposure while the holders get the long kit exposure.
 
