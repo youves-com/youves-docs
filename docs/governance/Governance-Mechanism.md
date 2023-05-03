@@ -1,8 +1,6 @@
----
-title: Governance Mechanism
----
+# youves DAO - How it works
 
-### Introduction to the youves DAO
+### Introduction
 
 The youves DAO process is a decentralized governance process implemented by the youves DAO contract. The youves implementation is build upon the [Murmuration DAO](https://github.com/Hover-Labs/murmuration) that was developed for the [governance process of kolibri.finance](https://governance.kolibri.finance/). The youves DAO contract is set up as the administrator on all youves-related smart contracts. As an administrator, the DAO contract has the right to change parameters and values on existing smart contracts. 
 
@@ -236,14 +234,19 @@ The youves governance contract was deployed with the following start parameters 
 | Voting Period lenght                           | 40320 Blocks                         | roughly 7 days at 4 blocks per minute                      |
 | Execution Timelock start after `endVote`       | 11520 Blocks                         | roughly 2 days after `endVote` at 4 blocks per minute      |
 | Cancellation Timelock start after `endVote`    | 23040 Blocks                         | roughly 4 days after `endVote` at 4 blocks per minute      |
-| Quorum at start                                | ??? %                                | ???.                                          |
-| Quorum Cap Upper                               | ???                                  | ???.                                          |
-| Quorum Cap Lower                               | ???                                  | ???.                                          |
+| Quorum at start                                | TBD                              | TBD                                         |
+| Quorum Cap Upper                               | TBD                                | TBD                                          |
+| Quorum Cap Lower                               | TBD                                 | TBD                                          |
 | Supermajority percentage                       | 80%                                  | 80% of the combined vote weight of all Yay and Nay votes |
 | Community Fund Address                         | KT1UZcNDxTdkn33Xx5HRkqQoZedc3mEs11yV | Unified Staking pool                                       |
 | Break Glass Guardian                           | KT1Q8yKdJaU5VcBL8JcxUT9PU99m53ubERk4 | The youves keyholder multisig contract                     |
 
 These parameters can be changed by the Break Glass Guardian or by a DAO proposal.
 
+### Code
 
+The code of the youves DAO contract can be found on the [youves GitHub](https://github.com/youves-com/youves-smart-contract/tree/main/contracts/dao).
 
+### Security Audit
+
+The youves DAO contract has been reviewed by [inference AG](https://inference.ag/). The final audit report will be published here: [inference AG report repo on GitHub](https://github.com/InferenceAG/ReportPublications).
