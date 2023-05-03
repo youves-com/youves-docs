@@ -245,4 +245,4 @@ The code of the youves DAO contract can be found on the [youves GitHub](https://
 
 ### Security Audit
 
-The youves DAO contract has been reviewed by [inference AG](https://inference.ag/). The final audit report will be published here: [inference AG report repo on GitHub](https://github.com/InferenceAG/ReportPublications).
+The youves DAO contract has been reviewed by [inference AG](https://inference.ag/). The final audit report will be published in the [inference AG audit report repo on GitHub](https://github.com/InferenceAG/ReportPublications).
