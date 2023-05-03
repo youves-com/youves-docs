@@ -92,10 +92,6 @@ A proposal could also include additional smart contracts which the proposer had 
 #### Proposal escrow
 When a proposal is submitted, the proposer needs to pay an escrow amount in YOU tokens. The amount needed is defined in `escrow_amount`. If the proposal fails to reach the percentage of vote weight defined in `min_yes_votes_percentage_for_escrow_return`, the escrow amount is sent to the address defined in `community_fund_address`. The community can decide on how to use those funds by submitting a proposal (eg. move it into the unified staking contract, or use it as a reward for a proposal etc.).
 
-#### Voting by submitting a dummy lambda
-
-While in theory the process could be used to propose a lambda that does not change anything, such a proposal would only have informational character and it's execution cannot be enforced. At this moment we do not consider the youves DAO process to be the right place for proposals of this kind.
-
 The proposal has now been submitted by the proposer and the DAO contract has successfully registered it:
 
 
