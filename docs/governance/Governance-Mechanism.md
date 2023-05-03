@@ -1,4 +1,4 @@
-# youves DAO - How it works
+# youves DAO
 
 ### Introduction
 
