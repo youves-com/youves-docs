@@ -249,4 +249,6 @@ The youves DAO contract has been reviewed by [inference AG](https://inference.ag
 
 ### Deployed contract
 
-The youves DA0 contract was deployed on Tezos mainnet at block level 3'471'614: [KT1C3T98TqCm38cHPauZ4SopkQ4torCsxgab](https://tzkt.io/oo1BPHfDvUVDvJuow7dAhrirdmwoJkbccyhRFEwRwAe8MJ2iLQ7/47332334)
+The youves DAO was deployed Tezos mainnet. This happened at block level 3'471'614 in operation [oo1BPHfDvUVDvJuow7dAhrirdmwoJkbccyhRFEwRwAe8MJ2iLQ7](https://tzkt.io/oo1BPHfDvUVDvJuow7dAhrirdmwoJkbccyhRFEwRwAe8MJ2iLQ7/47332334) on May 4, 2023.
+
+The youves DAO's address is: [KT1C3T98TqCm38cHPauZ4SopkQ4torCsxgab](https://better-call.dev/mainnet/KT1C3T98TqCm38cHPauZ4SopkQ4torCsxgab/storage).
