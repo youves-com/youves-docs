@@ -224,15 +224,15 @@ The youves governance contract was deployed with the following start parameters 
 
 | Parameter                                      | Value                                | Comment                                                    |
 | ---------------------------------------------- | ------------------------------------ | ---------------------------------------------------------- |
-| Escrow Amount and currency                     | 100 YOU tokens                       | Escrow amount to be paid by the proposer                   |
-| Minimum of yes votes for escrow to be returned | 20%                                  | 20% of the combined vote weight of all Yay and Nay votes |
-| Vote Delay Period lenght                       | 17280 Blocks                         | roughly 72 hours at 4 blocks per minute                    |
+| Escrow Amount and currency                     | 500 YOU tokens                       | Escrow amount to be paid by the proposer                   |
+| Minimum of yes votes for escrow to be returned | 30%                                  | 30% of the combined vote weight of all Yay and Nay votes |
+| Vote Delay Period lenght                       | 11520 Blocks                         | roughly 48 hours at 4 blocks per minute                    |
 | Voting Period lenght                           | 40320 Blocks                         | roughly 7 days at 4 blocks per minute                      |
 | Execution Timelock start after `endVote`       | 11520 Blocks                         | roughly 2 days after `endVote` at 4 blocks per minute      |
 | Cancellation Timelock start after `endVote`    | 23040 Blocks                         | roughly 4 days after `endVote` at 4 blocks per minute      |
-| Quorum at start                                | TBD                              | TBD                                         |
-| Quorum Cap Upper                               | TBD                                | TBD                                          |
-| Quorum Cap Lower                               | TBD                                 | TBD                                          |
+| Quorum at start                                | 1'235'000'000'000'000'000            | 1'235'000 YOU                                    |
+| Quorum Cap Upper                               | 3'744'000'000'000'000'000            | 3'744'000 YOU                                      |
+| Quorum Cap Lower                               |   800'000'000'000'000'000            |   800'000 YOU                                          |
 | Supermajority percentage                       | 80%                                  | 80% of the combined vote weight of all Yay and Nay votes |
 | Community Fund Address                         | KT1UZcNDxTdkn33Xx5HRkqQoZedc3mEs11yV | Unified Staking pool                                       |
 | Break Glass Guardian                           | KT1Q8yKdJaU5VcBL8JcxUT9PU99m53ubERk4 | The youves keyholder multisig contract                     |
@@ -246,3 +246,7 @@ The code of the youves DAO contract can be found on the [youves GitHub](https://
 ### Security Audit
 
 The youves DAO contract has been reviewed by [inference AG](https://inference.ag/). The final audit report will be published in the [inference AG audit report repo on GitHub](https://github.com/InferenceAG/ReportPublications).
+
+### Deployed contract
+
+The youves DA0 contract was deployed on Tezos mainnet at block level 3'471'614: [KT1C3T98TqCm38cHPauZ4SopkQ4torCsxgab](https://tzkt.io/oo1BPHfDvUVDvJuow7dAhrirdmwoJkbccyhRFEwRwAe8MJ2iLQ7/47332334)
