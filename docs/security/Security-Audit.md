@@ -16,3 +16,4 @@ The Audit reports can be found in the links below:
 1. [youves engine](https://github.com/InferenceAG/ReportPublications/blob/master/Inference%20AG%20-%20Ubinetic%20%20-%20Youves%20engine%20-%20v1.0.pdf)
 2. [youves flat curve swap](https://github.com/InferenceAG/ReportPublications/blob/master/Inference%20AG%20-%20Ubinetic%20%20-%20Youves%20flat%20curve%20swap%20-%20v1.0.pdf)
 3. [Oracle](https://github.com/InferenceAG/ReportPublications/blob/master/Inference%20AG%20-%20Ubinetic%20-%20Oracle%20-%20v1.0.pdf)
+4. [youves DAO](https://github.com/InferenceAG/ReportPublications/blob/master/Inference%20AG%20-%20Youves%20-%20DAO%20-%201.0.pdf)
