@@ -7,7 +7,7 @@ title: Postmortem Incident 6
 
 **Authors:** florin, markus, ale
 
-**Status:** incomplete
+**Status:** Incomplete, action items in progress
 
 **Summary:**
 The Youves team wanted to launch the uBTC with tzBTC as collateral engine and 0% minting fee. Following the launching plan
@@ -52,10 +52,10 @@ A new uBTC with tzBTC collateral and 0% minting fee will be deployed, wired and 
 **Timeline:**
 (all times UTC)
 
-2023-05-08 10:30 - Issue was found by markus and reported to the Youves team
-2023-05-08 11:30 - Investigated and found the source of the bug and confirmed this is not affecting other engines.
-2023-05-08 12:15 - Requested multisig signers to approve the operation of removing the engine from the Youves platform.
-2023-05-08 13:32 - The faulty engine was removed from the Youves environment.
+- 2023-05-08 10:30 - Issue was found by markus and reported to the Youves team
+- 2023-05-08 11:30 - Investigated and found the source of the bug and confirmed this is not affecting other engines.
+- 2023-05-08 12:15 - Requested multisig signers to approve the operation of removing the engine from the Youves platform.
+- 2023-05-08 13:32 - The faulty engine was removed from the Youves environment.
 
 ## Lessons Learned
 
