@@ -178,6 +178,7 @@ module.exports = {
         "postmortems/postmortem_incident_3",
         "postmortems/postmortem_incident_4",
         "postmortems/postmortem_incident_5",
+        "postmortems/postmortem_incident_6",
       ],
       collapsed: true,
     },
