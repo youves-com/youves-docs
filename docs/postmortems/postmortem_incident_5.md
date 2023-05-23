@@ -69,11 +69,11 @@ A proxy contract to the Unified Staking Pool contract is deployed with the addre
 **Timeline:**
 (all times UTC)
 
-2022-11-08 20:30 ale and markus observe uusd/tez (v3) vaults not being liquidated
-2022-11-09 00:33 User 'chas' reports the Unified Staking Pool missing a 'default' entry point
-2022-11-09 07:30 Solution is defined, development of the proxy contract starts
-2022-11-09 09:45 Deployment of the proxy contract & definition of multisig lambdas
-2022-11-09 16:03 Execution of rewiring.
+- 2022-11-08 20:30 ale and markus observe uusd/tez (v3) vaults not being liquidated
+- 2022-11-09 00:33 User 'chas' reports the Unified Staking Pool missing a 'default' entry point
+- 2022-11-09 07:30 Solution is defined, development of the proxy contract starts
+- 2022-11-09 09:45 Deployment of the proxy contract & definition of multisig lambdas
+- 2022-11-09 16:03 Execution of rewiring.
 
 ## Lessons Learned
 
