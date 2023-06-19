@@ -10,4 +10,4 @@ Minters can take advantage of or [leverage](/glossary/Glossary#leverage) their y
 
 Holders of synthetic assets can earn [passive income](/syntheticAssets/stableTokens/incentiveFeatures/interestRates/Interest-Rate-Applied). These assets represent new, transparent assets on the blockchain.
 
-The platform is self-governing, and users can participate in the [governance process](/governance/Governance-Mechanism) by voting with their staked YOU [governance tokens](/governance/Governance-Token). Users can share ideas and propose improvements through the Youves governance forum. This forum is a space for the community to collaborate and contribute to the development of the platform.
+The platform is self-governing, and users can participate in the [governance process](/governance/Governance-Mechanism) by voting with their staked YOU [governance tokens](/governance/Governance-Token). Users can share ideas and propose improvements through the youves governance forum. This forum is a space for the community to collaborate and contribute to the development of the platform.
