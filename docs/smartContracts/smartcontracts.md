@@ -34,8 +34,8 @@ title: Smart Contracts
 | ubtc with tez V3: | [KT1CP1C8afHqdNfBsSE3ggQhzM2iMHd4cRyt](https://better-call.dev/mainnet/KT1CP1C8afHqdNfBsSE3ggQhzM2iMHd4cRyt/storage) | active |
 | ubtc with sirs V3: | [KT1G6RzVX25YnoU55Xb7Vve3zvuZKmouf24a](https://better-call.dev/mainnet/KT1G6RzVX25YnoU55Xb7Vve3zvuZKmouf24a/storage) | active |
 | ubtc with tzbtc V3: | [KT1XH5rKSd6Ae3DAMYi26gEZP1gxAoQRYRfS](https://better-call.dev/mainnet/KT1XH5rKSd6Ae3DAMYi26gEZP1gxAoQRYRfS/storage) | active |
-| ubtc with sirs V3 0% minting fee|[KT1SEjPmaeVPMu4Ep94ggF3tLqzFM83T3pBd](https://better-call.dev/mainnet/KT1SEjPmaeVPMu4Ep94ggF3tLqzFM83T3pBd/storage)||
-| * ubtc with tzbtc V3 0% minting fee|[KT18x66448Gt3kYYkfvx4Cg2dP9cRPfjQwVv](https://better-call.dev/mainnet/KT18x66448Gt3kYYkfvx4Cg2dP9cRPfjQwVv/storage)||
+| ubtc with sirs V3 0% minting fee|[KT1SEjPmaeVPMu4Ep94ggF3tLqzFM83T3pBd](https://better-call.dev/mainnet/KT1SEjPmaeVPMu4Ep94ggF3tLqzFM83T3pBd/storage)|active|
+| * ubtc with tzbtc V3 0% minting fee|[KT18x66448Gt3kYYkfvx4Cg2dP9cRPfjQwVv](https://better-call.dev/mainnet/KT18x66448Gt3kYYkfvx4Cg2dP9cRPfjQwVv/storage)|active|
 |  |  |  |
 | uxtz with USDt V3: | [KT1AnDFRcdB652Jy5JFtmu7SampSPAzDkK7g](https://better-call.dev/mainnet/KT1AnDFRcdB652Jy5JFtmu7SampSPAzDkK7g/storage) | active |
 | uxtz with tez V3: | [KT1Mf9Nr1KyGC6gUz9pGQnngzWbbZ6thShvc](https://better-call.dev/mainnet/KT1Mf9Nr1KyGC6gUz9pGQnngzWbbZ6thShvc/storage) | active |
