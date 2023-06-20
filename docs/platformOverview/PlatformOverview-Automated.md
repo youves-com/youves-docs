@@ -8,10 +8,10 @@ Below is a short list of mechanisms which have previously caused questions.
 
 ## Step In / Liquidation
 
-> Both outstanding youves tracker tokens and locked collateral in my vault are lower than before.
+> The value of both outstanding youves tracker tokens and locked collateral in my vault is lower than before.
 
 
-The user's collateral in a vault is exposed to the risk of loss. In case the [collateral ration](/syntheticAssets/stableTokens/collateralManagement/Collateral-Management-Details#terms) drops to the [emergency collateral ratio](/syntheticAssets/stableTokens/collateralManagement/Collateral-Management-Details#terms), the [step in mechanism / liquidation](/syntheticAssets/stableTokens/collateralManagement/Collateral-Management-Details#terms) of the [collateral management](/syntheticAssets/stableTokens/collateralManagement/Collateral-Management-Details) can be activated by another user. This user can post and immediately burn youves tracker tokens in the vault and gets a bonus out of the excess collateral of the vault. 
+The user's collateral in a vault is exposed to the risk of loss. If the [collateral ratio](/syntheticAssets/stableTokens/collateralManagement/Collateral-Management-Details#terms) drops to the [emergency collateral ratio](/syntheticAssets/stableTokens/collateralManagement/Collateral-Management-Details#terms), the [step in mechanism / liquidation](/syntheticAssets/stableTokens/collateralManagement/Collateral-Management-Details#terms) of the [collateral](/syntheticAssets/stableTokens/collateralManagement/Collateral-Management-Details) can be activated by another user (usually by bots). This user can post and immediately burn(payback) part of the outstanding youves tracker tokens in the vault and as a compensation, gets a bonus out of the excess collateral of the vault.
 
 ### Example
 
@@ -35,8 +35,7 @@ An example can be found in the [bailout / minter conversion right](/syntheticAss
 
 > Both outstanding youves tracker tokens and locked collateral in my vault are lower than before.
 
-For uDEFI the [holder conversion right](/syntheticAssets/stableTokens/incentiveFeatures/userConversionRights/Holder-Conversion-Right) only affects those vaults which have [opted-in](/syntheticAssets/stableTokens/incentiveFeatures/userConversionRights/Holder-Conversion-Right#opt-in) of the conversion feature.
-The [user conversion rights](/syntheticAssets/stableTokens/incentiveFeatures/userConversionRights/User-Conversion-Introduction) can trigger an involuntary exchange of digital assets. In the case of the [holder conversion right](/syntheticAssets/stableTokens/incentiveFeatures/userConversionRights/Holder-Conversion-Right), a holder of youves tracker tokens can exchange them against locked collateral from a vault at an implied rate of 0.9375 * [target price](/syntheticAssets/stableTokens/Instances-of-Stable-Tokens). The youves tracker tokens are immediately burned in the vault and the tez are taken out of the released collateral.  
+The [user conversion rights](/syntheticAssets/stableTokens/incentiveFeatures/userConversionRights/User-Conversion-Introduction) can trigger an involuntary exchange of digital assets. In the case of the [holder conversion right](/syntheticAssets/stableTokens/incentiveFeatures/userConversionRights/Holder-Conversion-Right), a holder of youves tracker tokens can exchange them against locked collateral from a vault at an implied rate of 0.9375 * [target price](/syntheticAssets/stableTokens/Instances-of-Stable-Tokens). This means the holder pays a premium of 6.25% for the conversion. By confirming the conversion, youves tracker tokens are immediately burned in a vault and the corresponding collateral value at the conversion price is taken out of the vault and released to the holder.  
 
 ### Example 
 
