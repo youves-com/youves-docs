@@ -11,7 +11,7 @@ Below is a short list of mechanisms which have previously caused questions.
 > The value of both outstanding youves tracker tokens and locked collateral in my vault is lower than before.
 
 
-The user's collateral in a vault is exposed to the risk of loss. If the [collateral ratio](/syntheticAssets/stableTokens/collateralManagement/Collateral-Management-Details#terms) drops to the [emergency collateral ratio](/syntheticAssets/stableTokens/collateralManagement/Collateral-Management-Details#terms), the [step in mechanism / liquidation](/syntheticAssets/stableTokens/collateralManagement/Collateral-Management-Details#terms) of the [collateral](/syntheticAssets/stableTokens/collateralManagement/Collateral-Management-Details) can be activated by another user (usually by bots). This user can post and immediately burn(payback) part of the outstanding youves tracker tokens in the vault and as a compensation, gets a bonus out of the excess collateral of the vault.
+The user's collateral in a vault is exposed to the risk of loss. If the [collateral ratio](/syntheticAssets/stableTokens/collateralManagement/Collateral-Management-Details#terms) drops to the [emergency collateral ratio](/syntheticAssets/stableTokens/collateralManagement/Collateral-Management-Details#terms), the [step in mechanism / liquidation](/syntheticAssets/stableTokens/collateralManagement/Collateral-Management-Details#terms) of the [collateral](/syntheticAssets/stableTokens/collateralManagement/Collateral-Management-Details) can be activated by another user (usually by bots). This user can post and immediately burn (payback) part of the outstanding youves tracker tokens in the vault and as a compensation, gets a bonus out of the excess collateral of the vault.
 
 ### Example
 
