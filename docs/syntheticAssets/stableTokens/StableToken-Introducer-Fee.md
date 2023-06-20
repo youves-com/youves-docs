@@ -1,29 +1,38 @@
 ---
-title: Introducer Fee Programme
+title: Introducer Reward Programme
 ---
 
-In the YIP-007 the v3 engine was proposed and accepted. It contains "*A referral system to attract the introduction of new users.*".
+The v3 engine, proposed and accepted in YIP-007 contains "*A referral system to attract the introduction of new users.*"
 
 ## Overview
 
-Upon the creation of new vaults, an introducer can be specified (via wallet address). 
+Existing youves users can create an introducer link for their connected wallet, after connecting to the frontend. It can be found in the account menu (“Share introducer link”).It can also be created manually by replacing [walletaddress] with the introducers tezos address:
 
+https://app.youves.com/?ref=[walletaddress]
+
+If a new user enters the platform via introducer link, the frontend will identify the introducer and submit it when the new user creates a vault.
+
+The following applies:
 - An introducer can only be set at the time of vault creation. 
 - If an introducer is set, it cannot be changed later on. 
-- If no introducer is set, it cannot be retrocatively added.
+- Once a vault has been created without an introducer, it is not possible to add one at a later time.
 
-This introducer will receive a YOU token allocation equal to a fraction (the introducer ratio below) of the YOU token allocation of the new minter. The allocation to the introducer is paid additionally, it is not coming from the new minter's allocation.
+The introducer will receive a YOU token allocation equal to a fraction (the introducer ratio below) of the YOU token allocation of the new minter. The allocation to the introducer is paid additionally, it is not coming from the new minter's allocation.
 
-|#| Token     | Engine| Collateral| Introducer Ratio | 
-| :--- | :--- | :---  | :---      | ---:             |
-|1| uUSD      | v3    | USDt      | 10.00%           | 
-|2| uUSD      | v3    | XTZ/tez   | 10.00%           | 
-|3| uUSD      | v3    | SIRS      | 10.00%           | 
-|4| uUSD      | v3    | tzBTC     | 10.00%           | 
-|5| uBTC      | v3    | XTZ/tez   | 10.00%           | 
-|6| uBTC      | v3    | SIRS      | 10.00%           | 
-|7| uBTC      | v3    | tzBTC     | 10.00%           | 
-|8| uXTZ      | v3    | USDt      | 10.00%           | 
+NOTE: The introducer reward doesn’t apply to the 0% minting fee engines and to the cCHF engine.
+
+|#| Token     | Engine| Collateral| Minting Fee | Introducer Ratio | 
+| :--- | :--- | :---  | :---      |  :---       |---:              |
+|1| uUSD      | v3    | USDt      | yes         | 10.00%           | 
+|2| uUSD      | v3    | XTZ/tez   | yes         | 10.00%           | 
+|3| uUSD      | v3    | SIRS      | yes         | 10.00%           | 
+|4| uUSD      | v3    | tzBTC     | yes         | 10.00%           | 
+|5| uBTC      | v3    | XTZ/tez   | yes         | 10.00%           | 
+|6| uBTC      | v3    | SIRS      | yes         | 10.00%           | 
+|7| uBTC      | v3    | tzBTC     | yes         | 10.00%           | 
+|8| uXTZ      | v3    | USDt      | yes         | 10.00%           |
+|8| uXTZ      | v3    | XTZ/tez   | yes         | 10.00%           |
+|8| uXTZ      | v3    | SIRS      | yes         | 10.00%           |
 
 
 ### Example
@@ -48,8 +57,7 @@ Any new minters which use the link will specify the user D as introducer in newl
 
 ## For developers
 
-Developers can implement the introducer logic directly in their applications, such as wallets, market places etc.
-This way their users can mint uUSD and/or uBTC directly out of the application and the developer gets the introducer allocation.
+Developers can implement the introducer logic directly in their applications, such as wallets, market places etc. This way, their users can mint uUSD or uBTC or uXTZ directly out of the application and the developer gets the introducer allocation.
 
 More information on the engines can be found in the links below:
 
