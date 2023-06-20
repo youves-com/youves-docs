@@ -4,39 +4,38 @@ title: Risks
 
 ### Introduction
 
-youves is a novel and experimental software platform with a considerable complexity. With the youves governance mechanisms, the platform will be improved and strengthened on an ongoing basis. Please note that you assume all risks in connection with your access and use of the platform, its features and functionalities. If you are a resident of the United States of America, you may not access the platform.
+youves is a DeFi platform with considerable complexity. With the [youves DAO](/governance/Governance-Mechanism), the platform will be improved and strengthened on an ongoing basis. However, please be aware that by accessing and using the platform, its features, and its functionalities, you are assuming all associated risks. If you reside in the United States of America, you may not access the platform due to regulatory reasons.
 
 ### Protocol Level Risks
 
-The platform and its smart contracts are built on the Tezos blockchain. Therefore, any potential defect of Tezos may affect the platform as well.
+As the platform and its smart contracts are built on the Tezos blockchain, any potential flaws in the Tezos blockchain may impact the platform.
 
 ### Infrastructure Risks
 
-Besides the functioning of the Tezos blockchain, an orderly interaction with the platform depends on a number of aspects, such as sufficient internet access.
+Aside from the proper operation of the Tezos blockchain, smooth interaction with the platform relies on several factors, such as adequate internet access.
 
 ### Economic Incentive Risks
 
-Great care has been put into the design and functioning of the platform. It cannot be excluded, however, that unforeseen combinations of various events create situations in which the platform's incentive structure no longer supports the continuous operation of the platform.
+Great care has been put into the design and functioning of the platform. Nonetheless, it is possible that unanticipated circumstances or a combination of events may arise, leading to a scenario where the platform's incentive structure no longer sustains its continuous operation.
 
 ### Market Risk
 
-Markets in crypto currencies are volatile and an exposure to these assets is inherently risky.
+Crypto markets are volatile and an exposure to these assets is inherently risky.
 
-Using a vault to mint and sell youves tracker tokens allows for the build-up of leverage in the underlying collateral. This leverage will amplify both positive and negative market movements.
+Using a vault to mint and sell youves tracker tokens allows for the build-up of leverage in the underlying collateral. This leverage amplifies both positive and negative market movements, increasing the potential risk and reward.
 
-There is a risk of gap events in the price of the involved assets, meaning that the prices could experience sudden material, discontinuous and adverse changes. These kinds of changes could prove to be too fast and too large for the safety measures of the platform to react.
+It's important to note that sudden, terrible, and significant changes in asset prices, known as "gap events" may occur, which could be too fast and too large for the platform's safety measures to respond to in time. As a result, these changes could have a considerable negative impact.
 
 ### Oracle Risk
 
-Oracles are the interface through which smart contracts receive data from the real world. This includes any data input which is not purely on-chain originated and in particular price information into the blockchain world.
-Oracles are a potential single point of failure. If a smart contract receives stale and/or incorrect information from an oracle, its proper functioning is in jeopardy. It is also very difficult to catch this type of malfunction without additional data sources.
-At the same time the computational limits of smart contracts create a strong incentive to place as much program logic off-chain into the oracle, which only exacerbates the issue. Hence the careful design of oracles is of critical importance.
+Oracles act as a connection between the real world and smart contracts, allowing smart contracts to receive data from outside the blockchain. This includes any data input that is not purely generated on-chain and in particular price information into the blockchain world. However, oracles can be a potential single point of failure because if a smart contract receives incorrect and/or outdated information, it may not work properly. Detecting these errors is also challenging without additional data sources. Additionally, smart contracts are limited in computational power, hence the need to move more program computations off-chain and into the oracle, which only makes the issue worse. Hence, the careful design of oracles is of critical importance.
 
 ### Risk of Holder Conversion Rights for Minters
 
-Minters run the risk that holders of youves tracker tokens ask them to deliver collateral in the value of the holder's conversion right strike price times the number of youves tracker tokens exercised by the holder which is below the target price. Right before exercising the conversion right, the youves tracker token will likely be worth less than the strike price, so the selected minter will probably pay more for the youves tracker token than the prevailing market price.
+Minters run the risk that holders of youves tracker tokens use the holder conversion right (the convert feature) and ask them to provide collateral that is worth the fixed price of the conversion right multiplied by the number of  youves tracker tokens the holder wants to convert. Just before exercising the conversion right, the market value of the youves tracker tokens is likely to be lower than what the value will be based on the fixed price of the conversion right. This means the chosen minter for the conversion will probably pay more for the youves tracker tokens than they are worth on the market.
 
 ### Risk of Bailout / Minter Conversion Right for Stable Token Stakers
+> Bailouts are no longer applicable with the v3 engines
 
 Holders of youves tracker tokens that choose to stake them in the monitor conversion pool run the risk that a minter will exercise its conversion right. As a result, holders then have to deliver youves tracker tokens against collateral in the value of the minter's conversion right strike price times the number of the minter's youves tracker tokens. Right before exercising the conversion right, the youves tracker token will likely be worth more than the strike price, so the selected holder will probably receive less for its youves tracker tokens than the prevailing market price.
 
@@ -46,7 +45,7 @@ Holders of governance tokens that choose to stake their governance tokens in the
 
 ### Liquidation Risk
 
-Minters need to maintain adequate collateral levels in vaults, otherwise they run the risk of being partially or fully liquidated by a third party and paying out a bonus out of their excess collateral.
+Minters need to maintain adequate collateral levels in vaults, otherwise they run the risk of being partially or fully liquidated by a third party. In the event of liquidation, the third party receives a bonus from the excess collateral in the Minters' vault.
 
 ### Underlying Reference Asset Risk
 
@@ -58,7 +57,7 @@ The youves tracker token has a soft peg and it does not guarantee to track the t
 
 ### Smart Contract Risk
 
-Smart contracts used for the platform are inherently complex and may contain errors. There is a formal deployment process for the smart contracts in place including a professional review. A risk remains, however, that certain code errors are undiscovered.
+Smart contracts used for the platform are inherently complex and may contain errors. Although there is a formal deployment process for the smart contracts in place including a professional review, a risk remains that certain code errors may go unnoticed.
 
 ### User Risks
 
