@@ -2,11 +2,11 @@
 title: Collateral Management Explanations
 ---
 
-This section aims to illustrate the path dependent nature of the states of vaults. As smart contracts do not automatically run computation without off-chain input, the level of the collateral ratio needs to be actively calculated and observed through an action of a user in order to influence the state of a vault. Therefore, without a user interaction, the vault will not note if a certain collateral ratio is not observed.
+This section aims to illustrate the path dependent nature of the states of vaults. As smart contracts do not automatically run computation without off-chain input. Therefore, a user must actively calculate and monitor the collateral ratio to change the state of a vault. Without any user interaction, the vault cannot recognize if a specific collateral ratio is not met.
 
 The [collateral ratio](/syntheticAssets/stableTokens/collateralManagement/Collateral-Management-Details) in a vault is influenced by a number of factors: Posting and withdrawing collateral by the minter, the value of the collateral, baking rewards (where applicable) and changes to the value of the outstanding tokens.
 
-Minters need to closely monitor the [collateral ratio](/syntheticAssets/stableTokens/collateralManagement/Collateral-Management-Details) in order to retain adequate levels and avoid a [step in](/syntheticAssets/stableTokens/collateralManagement/Collateral-Management-Details) by a third party. 
+Minters need to closely monitor the [collateral ratio](/syntheticAssets/stableTokens/collateralManagement/Collateral-Management-Details) in order for them to perform actions that restore adequate levels and hence avoid a [step in](/syntheticAssets/stableTokens/collateralManagement/Collateral-Management-Details) by a third party. 
 
 ## v3 Engines
 
@@ -20,13 +20,13 @@ This setup also removes the path dependency of the status of a vault whether it 
 
 ## Legacy v1 and v2 Engines
 
-In short the following rules apply:
+The following rules apply to the legacy version engines:
 
-1. If the collateral ratio in a vault is observed by a user at or above the [target collateral ratio](/syntheticAssets/stableTokens/collateralManagement/Collateral-Management-Details), then the vault is adequately collateralized and not open for step ins.
+1. If the collateral ratio in a vault is observed by a user at or above the [target collateral ratio](/syntheticAssets/stableTokens/collateralManagement/Collateral-Management-Details), then the vault is adequately collateralized and not open for step-ins.
 2. If the collateral ratio in a vault is observed by a user at or below the [emergency collateral ratio](/syntheticAssets/stableTokens/collateralManagement/Collateral-Management-Details), then the vault is NOT adequately collateralized and it is open for step ins.
-3. If the collateral ratio in a vault is observed by a user below the target collateral ratio and above the emergency collateral ratio, then the state of the vault depends on which of the two collateral ratios was last observed to be touched or breached. 
-    - If the collateral ratio was last observed to be at or above the target collateral ratio, then the vault is adequately collateralized and not open for step ins.
-    - If the collateral ratio was last observed to be at or below the emergency collateral ratio, then the vault is in NOT adequately collateralized and it is open for step ins.
+3. If the collateral ratio in a vault observed by a user is below the target collateral ratio and above the emergency collateral ratio, then the state of the vault depends on which of the two collateral ratios was last observed to be touched or breached.
+    - If the collateral ratio was last observed to be at or above the target collateral ratio, then the vault is adequately collateralized and not open for step-ins.
+    - If the collateral ratio was last observed to be at or below the emergency collateral ratio, then the vault is NOT adequately collateralized and it is open for step-ins.
 
 <img alt="flow chart" src="/img/flowchart_collateral.svg"/>
 
