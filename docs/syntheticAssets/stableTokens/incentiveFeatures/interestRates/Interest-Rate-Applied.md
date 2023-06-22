@@ -25,7 +25,7 @@ The new savings pool V3 no longer has a lockup and also no longer has the bailou
 
 #### Savings Pool V1 -- Inactive
 
-The savings contract "savings V1", which was in place since the launch of youves on the mainnet does no longer give out rewards from Tuesday 26 November 12:00pm UTC. Any uUSD which are kept in "savings V1" will have to be actively moved by their owners. Any potential [bailout / minter conversion right](/syntheticAssets/stableTokens/incentiveFeatures/userConversionRights/Minter-Conversion-Right) will no longer be exercised against uUSD in "savings V1". 
+The savings contract "savings V1", which was in place since the launch of youves on the mainnet does no longer give out rewards from Tuesday 26 November 2021 12:00pm UTC. Any uUSD which are kept in "savings V1" will have to be actively moved by their owners. Any potential [bailout / minter conversion right](/syntheticAssets/stableTokens/incentiveFeatures/userConversionRights/Minter-Conversion-Right) will no longer be exercised against uUSD in "savings V1". 
 
 #### Savings Pool V2 -- Inactive
 
@@ -64,11 +64,11 @@ The purpose of the long-term staking is to reward longer-term saving. It works s
 
 #### Stakes
 In order to be able to flexibly manage one's tracker token stake, the V3 savings pools allow to create different stakes, which can be claimed independently. The flexibility offered is similar to interacting with the unified staking pool with different wallets.
-Please note that ever more stakes may also incurr higher gas fees.
+Please note that every more stakes may also incur higher gas fees.
 
 #### Mechanics
 1. On deposit, the stake is time-stamped and the user becomes eligible for ongoing interest rates earned by the savings pool; past rewards are not considered. This is the same methodology as in any normal savings pool.
-2. Every participant in the savings pool receives their unweighted interest rate ratuens token allocation on an ongoing basis.
+2. Every participant in the savings pool receives their unweighted interest rate returns token allocation on an ongoing basis.
 3. If another deposit is made by a user to an existing stake, then the weighted average is calculated as follows:
      ```python
     average_age = (new_deposit * 0 + previous_deposit * Min(100%, age_in_days / full_weight_period_in_days)) / (previous_deposit + new_deposit)
@@ -101,7 +101,7 @@ The liability interest rate is applied to outstanding youves tracker tokens of e
    - The outstanding youves tracker token amount is also uUSD 1,000,000.
    - The interest rate spread per second is 3.16E-10.
    - As a consequence, the liability interest rate per second is 1.89E-09 (roughly 6.04% per annum).
-2. During the course of the four hours (14,400 seconds), the total change in libilities though the liability rate on the platform will be roughly uUSD 26.87, resulting in an outstanding youves tracker token amount of roughly 1,000,026.87.
+2. During the course of the four hours (14,400 seconds), the total change in liabilities through the liability rate on the platform will be roughly uUSD 26.87, resulting in an outstanding youves tracker token amount of roughly 1,000,026.87.
 3. The liability interest rate affects all oustanding youves tracker tokens equally, there is no additional complexity as in the asset interest rates.
 
 ## Platform Interest Income
