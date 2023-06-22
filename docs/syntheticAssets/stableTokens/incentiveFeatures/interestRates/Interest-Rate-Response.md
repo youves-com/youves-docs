@@ -6,15 +6,13 @@ import useBaseUrl from "@docusaurus/useBaseUrl";
 
 ## Response Calculations
 
-For the introduction of the uDEFI a different interest rate response function was chosen as the impression was that the response function of uUSD is both too small in size with respect to the deviations from the target price and too infrequent with the updates. Therefore, the uDEFI will use a different response function for now. After gathering some experience, the next steps will be decided with the community.
-
-|#| Asset | Collateral | Update Frequency | Response Function | Deviation for Maximum Response | Maximum Response | Maximum Response per Annum | Maximum Response per Week per Annum |
-|:---|:---|:---|:---|:---|:---|:---|:---|:---|
-|1 | uBTC| uUSD | once per 12 hours | linear | 0.10| +/-1.27E-10 | +0.40% and -0.40%| +5.6% and -5.6%|
-|2 | uDEFI| uUSD | once per 12 hours | linear | 0.10| +/-1.27E-10 | +0.40% and -0.40%| +5.6% and -5.6%|
-|3 | uUSD| tez (XTZ)| once per week | exponential| 0.25| +/-1.83E-9 | +5.9% and -5.6%| +5.9% and -5.6%|
-|4 | uUSD| SIRS  |  once per week | exponential| 0.25| +/-1.83E-9 | +5.9% and -5.6%| +5.9% and -5.6%|
-|5 | uXAU| uUSD | once per 12 hours | linear | 0.10| +/-1.27E-10 | +0.40% and -0.40%| +5.6% and -5.6%|
+|#| Asset | Implemented/active/inactive | Collateral | Update Frequency | Response Function | Deviation for Maximum Response | Maximum Response | Maximum Response per Annum | Maximum Response per Week per Annum |
+|:---|:---|:---|:---|:---|:---|:---|:---|:---|:---|
+|1 | uBTC| active | uUSD | once per 12 hours | linear | 0.10| +/-1.27E-10 | +0.40% and -0.40%| +5.6% and -5.6%|
+|2 | uDEFI| inactive |uUSD | once per 12 hours | linear | 0.10| +/-1.27E-10 | +0.40% and -0.40%| +5.6% and -5.6%|
+|3 | uUSD| active | tez (XTZ)| once per week | exponential| 0.25| +/-1.83E-9 | +5.9% and -5.6%| +5.9% and -5.6%|
+|4 | uUSD| active | SIRS  |  once per week | exponential| 0.25| +/-1.83E-9 | +5.9% and -5.6%| +5.9% and -5.6%|
+|5 | uXAU| not implemented | uUSD | once per 12 hours | linear | 0.10| +/-1.27E-10 | +0.40% and -0.40%| +5.6% and -5.6%|
 
 ### Response Calculation Exponential
 
