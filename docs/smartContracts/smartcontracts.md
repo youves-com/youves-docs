@@ -13,35 +13,35 @@ title: Smart Contracts
 | you | 12 | FA 2 | [KT1Xobej4mc6XgEjDoJoHtTKgbD1ELMvcQuL](https://better-call.dev/mainnet/KT1Xobej4mc6XgEjDoJoHtTKgbD1ELMvcQuL/storage) | 0 |
 
 ## Youves Synthetic Assets Engine contracts
-| engine | mainnet contract | active/legacy |
-|--------|------------------|---------------|
-| uusd with tez V1: | [KT1FFE2LC5JpVakVjHm5mM36QVp2p3ZzH4hH](https://better-call.dev/mainnet/KT1FFE2LC5JpVakVjHm5mM36QVp2p3ZzH4hH/storage) | legacy |
-| uusd with tzbtc V2: | [KT1HxgqnVjGy7KsSUTEsQ6LgpD5iKSGu7QpA](https://better-call.dev/mainnet/KT1HxgqnVjGy7KsSUTEsQ6LgpD5iKSGu7QpA/storage) | legacy |
-| uusd with sirs V2: | [KT1FzcHaNhmpdYPNTgfb8frYXx7B5pvVyowu](https://better-call.dev/mainnet/KT1FzcHaNhmpdYPNTgfb8frYXx7B5pvVyowu/storage) | legacy |
-| uusd with usdt V3: | [KT1JmfujyCYTw5krfu9bSn7YbLYuz2VbNaje](https://better-call.dev/mainnet/KT1JmfujyCYTw5krfu9bSn7YbLYuz2VbNaje/storage) | active |
-| uusd with tzBTC V3: | [KT1V9Rsc4ES3eeQTr4gEfJmNhVbeHrAZmMgC](https://better-call.dev/mainnet/KT1V9Rsc4ES3eeQTr4gEfJmNhVbeHrAZmMgC/storage) | active |
-| uusd with tez v3: | [KT1DHndgk8ah1MLfciDnCV2zPJrVbnnAH9fd](https://better-call.dev/mainnet/KT1DHndgk8ah1MLfciDnCV2zPJrVbnnAH9fd/storage) | active |
-| uusd with sirs V3: | [KT1F1JMgh6SfqBCK6T6o7ggRTdeTLw91KKks](https://better-call.dev/mainnet/KT1F1JMgh6SfqBCK6T6o7ggRTdeTLw91KKks/storage) | active |
-| uusd with tez 0% minting fee V3: | [KT1TcCSR24TmDvwTfHkyWbwMB111gtNYxEcA](https://better-call.dev/mainnet/KT1TcCSR24TmDvwTfHkyWbwMB111gtNYxEcA/storage) | active |
-| uusd with sirs 0% minting fee V3: | [KT1H2514Wb6G38fmgU3vpAwkWEpFC9sq7HPH](https://better-call.dev/mainnet/KT1H2514Wb6G38fmgU3vpAwkWEpFC9sq7HPH/storage) | active |
+| engine | mainnet contract | active/legacy |option contract|
+|--------|------------------|---------------|---------|
+| uusd with tez V1: | [KT1FFE2LC5JpVakVjHm5mM36QVp2p3ZzH4hH](https://better-call.dev/mainnet/KT1FFE2LC5JpVakVjHm5mM36QVp2p3ZzH4hH/storage) | legacy |KT1AY8xaXU3M3XnaUxa6teLENU5Ku6z3YDbW|
+| uusd with tzbtc V2: | [KT1HxgqnVjGy7KsSUTEsQ6LgpD5iKSGu7QpA](https://better-call.dev/mainnet/KT1HxgqnVjGy7KsSUTEsQ6LgpD5iKSGu7QpA/storage) | legacy |KT1MPUDs1CSo5QzxtittccisyR32S4EZ7NiV|
+| uusd with sirs V2: | [KT1FzcHaNhmpdYPNTgfb8frYXx7B5pvVyowu](https://better-call.dev/mainnet/KT1FzcHaNhmpdYPNTgfb8frYXx7B5pvVyowu/storage) | legacy |KT1LwikDGBoBmrwCZbk2LrfV7ZBj26hNLGy6|
+| uusd with usdt V3: | [KT1JmfujyCYTw5krfu9bSn7YbLYuz2VbNaje](https://better-call.dev/mainnet/KT1JmfujyCYTw5krfu9bSn7YbLYuz2VbNaje/storage) | active |KT1V4UcdgjuirVxeZcTrFXvDRCyhMqnqBeLX|
+| uusd with tzBTC V3: | [KT1V9Rsc4ES3eeQTr4gEfJmNhVbeHrAZmMgC](https://better-call.dev/mainnet/KT1V9Rsc4ES3eeQTr4gEfJmNhVbeHrAZmMgC/storage) | active |KT1FEvM2cmr9VPbWti9aHZU6UKim52KsYboh|
+| uusd with tez v3: | [KT1DHndgk8ah1MLfciDnCV2zPJrVbnnAH9fd](https://better-call.dev/mainnet/KT1DHndgk8ah1MLfciDnCV2zPJrVbnnAH9fd/storage) | active |KT1DP7rtzCGotqwgmZP8vViTVGz22mBwGGTT|
+| uusd with sirs V3: | [KT1F1JMgh6SfqBCK6T6o7ggRTdeTLw91KKks](https://better-call.dev/mainnet/KT1F1JMgh6SfqBCK6T6o7ggRTdeTLw91KKks/storage) | active |KT1X7NYegSr27zrCfHEWHBfzv2QJXtiyD2a2|
+| uusd with tez 0% minting fee V3: | [KT1TcCSR24TmDvwTfHkyWbwMB111gtNYxEcA](https://better-call.dev/mainnet/KT1TcCSR24TmDvwTfHkyWbwMB111gtNYxEcA/storage) | active |KT19esJWnECAyezS8w9B3SBBCJMeyFgkBE6L|
+| uusd with sirs 0% minting fee V3: | [KT1H2514Wb6G38fmgU3vpAwkWEpFC9sq7HPH](https://better-call.dev/mainnet/KT1H2514Wb6G38fmgU3vpAwkWEpFC9sq7HPH/storage) | active |KT1HNpkQQo5QAVC4yywN9fPNycBZaaB5c4oy|
 |  |  |  |
-| udefi with uusd V2: | [KT1B2GSe47rcMCZTRk294havTpyJ36JbgdeB](https://better-call.dev/mainnet/KT1B2GSe47rcMCZTRk294havTpyJ36JbgdeB/storage) | active |
-| udefi with tez V2: | [KT1LQcsXGpmLXnwrfftuQdCLNvLRLUAuNPCV](https://better-call.dev/mainnet/KT1LQcsXGpmLXnwrfftuQdCLNvLRLUAuNPCV/storage) | active |
-| udefi with sirs V2: | [KT1E45AvpSr7Basw2bee3g8ri2LK2C2SV2XG](https://better-call.dev/mainnet/KT1E45AvpSr7Basw2bee3g8ri2LK2C2SV2XG/storage) | active |
+| udefi with uusd V2: | [KT1B2GSe47rcMCZTRk294havTpyJ36JbgdeB](https://better-call.dev/mainnet/KT1B2GSe47rcMCZTRk294havTpyJ36JbgdeB/storage) | active |KT1Wqc19pqbYfzM3pVMZ35YdSxUvECwFfpVo|
+| udefi with tez V2: | [KT1LQcsXGpmLXnwrfftuQdCLNvLRLUAuNPCV](https://better-call.dev/mainnet/KT1LQcsXGpmLXnwrfftuQdCLNvLRLUAuNPCV/storage) | active |KT1BjNkpfeb5gWQqMTB8Px1z3EXE4F3Tpkat|
+| udefi with sirs V2: | [KT1E45AvpSr7Basw2bee3g8ri2LK2C2SV2XG](https://better-call.dev/mainnet/KT1E45AvpSr7Basw2bee3g8ri2LK2C2SV2XG/storage) | active |KT1UyfqcrxAmBqTbaVGbVUDSy6yLUxCUYmEw|
 |  |  |  |
-| ubtc with tez V2: | [KT1VjQoL5QvyZtm9m1voQKNTNcQLi5QiGsRZ](https://better-call.dev/mainnet/KT1VjQoL5QvyZtm9m1voQKNTNcQLi5QiGsRZ/storage) | legacy |
-| ubtc with sirs V2: | [KT1NFWUqr9xNvVsz2LXCPef1eRcexJz5Q2MH](https://better-call.dev/mainnet/KT1NFWUqr9xNvVsz2LXCPef1eRcexJz5Q2MH/storage) | legacy |
-| ubtc with tez V3: | [KT1CP1C8afHqdNfBsSE3ggQhzM2iMHd4cRyt](https://better-call.dev/mainnet/KT1CP1C8afHqdNfBsSE3ggQhzM2iMHd4cRyt/storage) | active |
-| ubtc with sirs V3: | [KT1G6RzVX25YnoU55Xb7Vve3zvuZKmouf24a](https://better-call.dev/mainnet/KT1G6RzVX25YnoU55Xb7Vve3zvuZKmouf24a/storage) | active |
-| ubtc with tzbtc V3: | [KT1XH5rKSd6Ae3DAMYi26gEZP1gxAoQRYRfS](https://better-call.dev/mainnet/KT1XH5rKSd6Ae3DAMYi26gEZP1gxAoQRYRfS/storage) | active |
-| ubtc with sirs V3 0% minting fee|[KT1SEjPmaeVPMu4Ep94ggF3tLqzFM83T3pBd](https://better-call.dev/mainnet/KT1SEjPmaeVPMu4Ep94ggF3tLqzFM83T3pBd/storage)|active|
-| * ubtc with tzbtc V3 0% minting fee|[KT18x66448Gt3kYYkfvx4Cg2dP9cRPfjQwVv](https://better-call.dev/mainnet/KT18x66448Gt3kYYkfvx4Cg2dP9cRPfjQwVv/storage)|active|
+| ubtc with tez V2: | [KT1VjQoL5QvyZtm9m1voQKNTNcQLi5QiGsRZ](https://better-call.dev/mainnet/KT1VjQoL5QvyZtm9m1voQKNTNcQLi5QiGsRZ/storage) | legacy |KT1WZY3DEBy6yTeXBe5BmMxMSV7RhDKDeS81|
+| ubtc with sirs V2: | [KT1NFWUqr9xNvVsz2LXCPef1eRcexJz5Q2MH](https://better-call.dev/mainnet/KT1NFWUqr9xNvVsz2LXCPef1eRcexJz5Q2MH/storage) | legacy |KT1CHzk4vojAF1gakAjB1mXa2nVrtyoe57v6|
+| ubtc with tez V3: | [KT1CP1C8afHqdNfBsSE3ggQhzM2iMHd4cRyt](https://better-call.dev/mainnet/KT1CP1C8afHqdNfBsSE3ggQhzM2iMHd4cRyt/storage) | active |KT1H4h1VunWkVE9Cuq1QDVy9xRNLBSbqXsr9|
+| ubtc with sirs V3: | [KT1G6RzVX25YnoU55Xb7Vve3zvuZKmouf24a](https://better-call.dev/mainnet/KT1G6RzVX25YnoU55Xb7Vve3zvuZKmouf24a/storage) | active |KT1J217QyWoPSE8EtAySMyJjr8ptTsakBszP|
+| ubtc with tzbtc V3: | [KT1XH5rKSd6Ae3DAMYi26gEZP1gxAoQRYRfS](https://better-call.dev/mainnet/KT1XH5rKSd6Ae3DAMYi26gEZP1gxAoQRYRfS/storage) | active |KT1DnPwdvntBac7xFmdLqNakKcLHVjYfW1WU|
+| ubtc with sirs V3 0% minting fee|[KT1SEjPmaeVPMu4Ep94ggF3tLqzFM83T3pBd](https://better-call.dev/mainnet/KT1SEjPmaeVPMu4Ep94ggF3tLqzFM83T3pBd/storage)|active|KT1NC8PcGG6QR6V2AezQTwd8xjgorDzkCzYy|
+| * ubtc with tzbtc V3 0% minting fee|[KT18x66448Gt3kYYkfvx4Cg2dP9cRPfjQwVv](https://better-call.dev/mainnet/KT18x66448Gt3kYYkfvx4Cg2dP9cRPfjQwVv/storage)|active|KT1Jf2UHSo6PbBfKYZiCzDq5UpeTKDQPeCJb|
 |  |  |  |
-| uxtz with USDt V3: | [KT1AnDFRcdB652Jy5JFtmu7SampSPAzDkK7g](https://better-call.dev/mainnet/KT1AnDFRcdB652Jy5JFtmu7SampSPAzDkK7g/storage) | active |
-| uxtz with tez V3: | [KT1Mf9Nr1KyGC6gUz9pGQnngzWbbZ6thShvc](https://better-call.dev/mainnet/KT1Mf9Nr1KyGC6gUz9pGQnngzWbbZ6thShvc/storage) | active |
-| uxtz with SIRS V3: | [KT1ByNrcyDxYLmamuJbeFJukYkLJaZ1W86Yr](https://better-call.dev/mainnet/KT1ByNrcyDxYLmamuJbeFJukYkLJaZ1W86Yr/storage) | active |
+| uxtz with USDt V3: | [KT1AnDFRcdB652Jy5JFtmu7SampSPAzDkK7g](https://better-call.dev/mainnet/KT1AnDFRcdB652Jy5JFtmu7SampSPAzDkK7g/storage) | active |KT1BUR5mjwBWzojKRqWrng8ASBh3N3LLV7NM|
+| uxtz with tez V3: | [KT1Mf9Nr1KyGC6gUz9pGQnngzWbbZ6thShvc](https://better-call.dev/mainnet/KT1Mf9Nr1KyGC6gUz9pGQnngzWbbZ6thShvc/storage) | active |KT1GL6CBm93edDHogUVQzasUd6m7384eZk3J|
+| uxtz with SIRS V3: | [KT1ByNrcyDxYLmamuJbeFJukYkLJaZ1W86Yr](https://better-call.dev/mainnet/KT1ByNrcyDxYLmamuJbeFJukYkLJaZ1W86Yr/storage) | active |KT1CHL9XVrt3Avr1mHkCiZBANEeJzbUSGqGB|
 |  |  |  |
-| cCHF with tez (Checker): | [KT1LrEJsaTR5vMdwjvASTtFPUbk2wnX3P166](https://better-call.dev/mainnet/KT1LrEJsaTR5vMdwjvASTtFPUbk2wnX3P166/storage) | active |
+| cCHF with tez (Checker): | [KT1LrEJsaTR5vMdwjvASTtFPUbk2wnX3P166](https://better-call.dev/mainnet/KT1LrEJsaTR5vMdwjvASTtFPUbk2wnX3P166/storage) | active |KT1PJkeVGVJAH4LRjWRbLU39D9EY7GkTfibQ (liquidation tracker)|
 
 ## Youves Staking Pool contracts
 | Staking Pool | Mainnet contract | active/legacy/test |
