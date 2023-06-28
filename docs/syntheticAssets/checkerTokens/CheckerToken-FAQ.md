@@ -103,7 +103,7 @@ The liquidation auction is completed in a series of steps:
 
 Once a vault can be liquidated as it is undercollateralized (or overburrowed in Checker lingo) it can be marked for liquidation by anyone (by calling the `mark_for_liquidation` entrypoint). 
 
-The user marking the vault for liquidation, let’s call him the ‘marker’, will immediately receive 1% of the collateral that will be put up for auction. The next time the `touch` entrypoint is called, the collateral is put into the auction queue. If there is no auction already running, a new auction will start now. 
+The user marking the vault for liquidation, let’s call him the ‘marker’, will immediately receive 1 tez (the vault creation fee) + 0.1% of the marked vaults total collateral. The next time the `touch` entrypoint is called, the collateral is put into the auction queue. If there is no auction already running, a new auction will start now. 
 
 #### When the liquidation auction starts:
 
