@@ -13,7 +13,7 @@ title: Smart Contracts
 | you | 12 | FA 2 | [KT1Xobej4mc6XgEjDoJoHtTKgbD1ELMvcQuL](https://better-call.dev/mainnet/KT1Xobej4mc6XgEjDoJoHtTKgbD1ELMvcQuL/storage) | 0 |
 
 ## Youves Synthetic Assets Engine contracts
-| engine | mainnet contract | active/legacy |option contract|
+| engine | contract | status |option contract|
 |--------|------------------|---------------|---------|
 | uusd with tez V1: | [KT1FFE2LC5JpVakVjHm5mM36QVp2p3ZzH4hH](https://better-call.dev/mainnet/KT1FFE2LC5JpVakVjHm5mM36QVp2p3ZzH4hH/storage) | legacy |KT1AY8xaXU3M3XnaUxa6teLENU5Ku6z3YDbW|
 | uusd with tzbtc V2: | [KT1HxgqnVjGy7KsSUTEsQ6LgpD5iKSGu7QpA](https://better-call.dev/mainnet/KT1HxgqnVjGy7KsSUTEsQ6LgpD5iKSGu7QpA/storage) | legacy |KT1MPUDs1CSo5QzxtittccisyR32S4EZ7NiV|
