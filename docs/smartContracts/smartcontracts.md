@@ -35,7 +35,7 @@ title: Smart Contracts
 | ubtc with sirs V3: | [KT1G6RzVX25YnoU55Xb7Vve3zvuZKmouf24a](https://better-call.dev/mainnet/KT1G6RzVX25YnoU55Xb7Vve3zvuZKmouf24a/storage) | active |KT1J217QyWoPSE8EtAySMyJjr8ptTsakBszP|
 | ubtc with tzbtc V3: | [KT1XH5rKSd6Ae3DAMYi26gEZP1gxAoQRYRfS](https://better-call.dev/mainnet/KT1XH5rKSd6Ae3DAMYi26gEZP1gxAoQRYRfS/storage) | active |KT1DnPwdvntBac7xFmdLqNakKcLHVjYfW1WU|
 | ubtc with sirs V3 0% minting fee|[KT1SEjPmaeVPMu4Ep94ggF3tLqzFM83T3pBd](https://better-call.dev/mainnet/KT1SEjPmaeVPMu4Ep94ggF3tLqzFM83T3pBd/storage)|active|KT1NC8PcGG6QR6V2AezQTwd8xjgorDzkCzYy|
-| * ubtc with tzbtc V3 0% minting fee|[KT18x66448Gt3kYYkfvx4Cg2dP9cRPfjQwVv](https://better-call.dev/mainnet/KT18x66448Gt3kYYkfvx4Cg2dP9cRPfjQwVv/storage)|active|KT1Jf2UHSo6PbBfKYZiCzDq5UpeTKDQPeCJb|
+| ubtc with tzbtc V3 0% minting fee|[KT18x66448Gt3kYYkfvx4Cg2dP9cRPfjQwVv](https://better-call.dev/mainnet/KT18x66448Gt3kYYkfvx4Cg2dP9cRPfjQwVv/storage)|active|KT1Jf2UHSo6PbBfKYZiCzDq5UpeTKDQPeCJb|
 |  |  |  |
 | uxtz with USDt V3: | [KT1AnDFRcdB652Jy5JFtmu7SampSPAzDkK7g](https://better-call.dev/mainnet/KT1AnDFRcdB652Jy5JFtmu7SampSPAzDkK7g/storage) | active |KT1BUR5mjwBWzojKRqWrng8ASBh3N3LLV7NM|
 | uxtz with tez V3: | [KT1Mf9Nr1KyGC6gUz9pGQnngzWbbZ6thShvc](https://better-call.dev/mainnet/KT1Mf9Nr1KyGC6gUz9pGQnngzWbbZ6thShvc/storage) | active |KT1GL6CBm93edDHogUVQzasUd6m7384eZk3J|
@@ -102,6 +102,33 @@ title: Smart Contracts
 ## DAO
 | Description | contract | active/inactive |
 |-----------------|------------------|-----------------|
-| * youves DAO | [KT1C3T98TqCm38cHPauZ4SopkQ4torCsxgab](https://better-call.dev/mainnet/KT1C3T98TqCm38cHPauZ4SopkQ4torCsxgab/storage) | active |
+| youves DAO | [KT1C3T98TqCm38cHPauZ4SopkQ4torCsxgab](https://better-call.dev/mainnet/KT1C3T98TqCm38cHPauZ4SopkQ4torCsxgab/storage) | active |
+
+## Oracle Contracts *
+
+|Pair(s)| Type| mainnet contract|has admin|
+|---|---|---|---|
+|XTZUSD|Proxy Oracle|[KT1SkFsTn2BZszPNiXoE99bU8BQEb4BNdqEV](https://better-call.dev/mainnet/KT1SkFsTn2BZszPNiXoE99bU8BQEb4BNdqEV)|no|
+|Multi|Generic|[KT1KzdDAVkEwLUhemZBp8asMJ9nvfbp6eV9C](https://better-call.dev/mainnet/KT1KzdDAVkEwLUhemZBp8asMJ9nvfbp6eV9C)|yes|
+|uUSDXTZ|DEX|[KT1SgGPgo88YkAvG6hQcnDvQEm6b4HGQ8sV6](https://better-call.dev/mainnet/KT1SgGPgo88YkAvG6hQcnDvQEm6b4HGQ8sV6)|no|
+|CHFXTZ|Proxy Oracle|[KT1TYSXHmkGu7QSsiQKCahWpKtG3JtFgN2kf](https://better-call.dev/mainnet/KT1TYSXHmkGu7QSsiQKCahWpKtG3JtFgN2kf)|yes|
+|Defi Index Oracle|Index oracle|[KT1P8Ep9y8EsDSD9YkvakWnDvF2orDcpYXSq](https://better-call.dev/mainnet/KT1P8Ep9y8EsDSD9YkvakWnDvF2orDcpYXSq)|yes|
+|Defi|Proxy Oracle|[KT1FJNdDbg7KmY9i7NcxSABpZmkbDWbdp7cR](https://better-call.dev/mainnet/KT1FJNdDbg7KmY9i7NcxSABpZmkbDWbdp7cR)|no|
+|SIRSUSD|Proxy Oracle|[KT1VCFYwXiFhmzjd6VRpkPJBF6DvRSf3sF2X](https://better-call.dev/mainnet/KT1VCFYwXiFhmzjd6VRpkPJBF6DvRSf3sF2X)|no|
+|SIRS|DEX|[KT1GqQqgLji2T5QMfzoAXgDt9T7ur1LhqfpD](https://better-call.dev/mainnet/KT1GqQqgLji2T5QMfzoAXgDt9T7ur1LhqfpD)|no|
+|USDTUSD|Proxy Oracle|[KT1XM1vtYnMkDFxUqy4uHCbXMw9h2qJZojWq](https://better-call.dev/mainnet/KT1XM1vtYnMkDFxUqy4uHCbXMw9h2qJZojWq)|no|
+|BTCUSD|Proxy oracle|[KT1R6XgLEtpWt4bUqG5aJzd8Pe2o1a4kHfKz](https://better-call.dev/mainnet/KT1R6XgLEtpWt4bUqG5aJzd8Pe2o1a4kHfKz)|no|
+|XTZUSD|Proxy Oracle|[KT1F6Amndd62P8yySM5NkyF4b1Kz27Ft4QeT](https://better-call.dev/mainnet/KT1F6Amndd62P8yySM5NkyF4b1Kz27Ft4QeT)|no|
+|SIRSUSD|Proxy Oracle|[KT1CeZvxMXqEjf2tQ7a5Ex7S9wVRLJWYaSUu](https://better-call.dev/mainnet/KT1CeZvxMXqEjf2tQ7a5Ex7S9wVRLJWYaSUu)|no|
+|SIRS|Proxy Oracle|[KT1KpFkAKgrAJNXZxhahFaTduTAoEc8jFpmQ](https://better-call.dev/mainnet/KT1KpFkAKgrAJNXZxhahFaTduTAoEc8jFpmQ)|no|
+|DEFIXTZ|Proxy oracle|[KT1E57j4ypKdPSBYrYxhQPfA43MEtxEN7Ro3](https://better-call.dev/mainnet/KT1E57j4ypKdPSBYrYxhQPfA43MEtxEN7Ro3)|no|
+|DEFISIRS|Proxy Oracle|[KT1ErdrsxBUQZhNUjw3u2STuKYwdFNtMwHjM](https://better-call.dev/mainnet/KT1ErdrsxBUQZhNUjw3u2STuKYwdFNtMwHjM)|no|
+|SIRSBTC|Proxy Oracle|[KT1STKjPTSejiDgJN89EGYnSRhU5zYABd6G3](https://better-call.dev/mainnet/KT1STKjPTSejiDgJN89EGYnSRhU5zYABd6G3)|no|
+|BTCXTZ|Proxy Oracle|[KT1CdMTeztkZJhVUYRDBBW7gaGQQq87jtjzk](https://better-call.dev/mainnet/KT1CdMTeztkZJhVUYRDBBW7gaGQQq87jtjzk)|no|
+|BTCXTZ|Proxy Oracle|[KT1QDWxfzptWPooyqmf1pjsjGkGcfu8dM32z](https://better-call.dev/mainnet/KT1QDWxfzptWPooyqmf1pjsjGkGcfu8dM32z)|no|
+|1:1|1:1 Oracle|[KT19cZHwuaPvNY85Un5dtmKzGGaMgbvadSBg](https://better-call.dev/mainnet/KT19cZHwuaPvNY85Un5dtmKzGGaMgbvadSBg)|yes|
+|XTZUSDT|Proxy oracle|[KT1PvKziQx7pJhfr3FdvkhMPwCwLxjd32HkZ](https://better-call.dev/mainnet/KT1PvKziQx7pJhfr3FdvkhMPwCwLxjd32HkZ)|yes|
+|1:1|1:1 Oracle|[KT1PuCU5UAoaX2Hjcns2SEmJWBC34tfLjzaS](https://better-call.dev/mainnet/KT1PuCU5UAoaX2Hjcns2SEmJWBC34tfLjzaS)|yes|
+|BTCXTZ|Proxy oracle|[KT1TSwSAU1qUyRFYBv6ix5YzqLBparxJ3FAk](https://better-call.dev/mainnet/KT1TSwSAU1qUyRFYBv6ix5YzqLBparxJ3FAk)|yes|
 
 \* Added since last update
