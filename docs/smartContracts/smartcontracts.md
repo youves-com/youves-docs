@@ -104,6 +104,11 @@ title: Smart Contracts
 |-----------------|------------------|-----------------|
 | youves DAO | [KT1C3T98TqCm38cHPauZ4SopkQ4torCsxgab](https://better-call.dev/mainnet/KT1C3T98TqCm38cHPauZ4SopkQ4torCsxgab/storage) | active |
 
+## youves Keyholder Multisig
+| Description | contract | active/inactive |
+|-----------------|------------------|-----------------|
+| youves Keyholder Multisig | [KT1Q8yKdJaU5VcBL8JcxUT9PU99m53ubERk4](https://better-call.dev/mainnet/KT1Q8yKdJaU5VcBL8JcxUT9PU99m53ubERk4/storage) | active |
+
 ## Oracle Contracts *
 
 |Pair(s)| Type| mainnet contract|has admin|
