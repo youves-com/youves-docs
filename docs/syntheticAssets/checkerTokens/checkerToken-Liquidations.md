@@ -12,7 +12,7 @@ This is how a liquidation auction takes place from the perspective of a bidder:
 
 1. The price of the collateral declines in comparison with the price of cCHF. The vault of *tz1user* becomes untercollateralized. The view `is_burrow_overburrowed` then returns `true` for this vault. To check a vault in this view provide it's owners address, in this case *tz1user* with the id 0.
 2. The price of the collateral declines further and/or the Checker contract's `protected_index` catches up to the `index`. The view `is_burrow_liquidatable` now also returns `true` for this vault. The vault can now be partially (or fully) liquidated.
-3. A user observes that the vault of *tz1user* is now liquidateable and marks this vault for liquidation by calling the entrypoint `mark_for_liquidation`. This user, let's call him *the marker*, immediately receives 10% of the collateral that will be auctioned off as a reward for marking the vault. The `mark_for_liquidation`entrypoint needs the parameters `address` which is the owners address *tz1user* and the id 0.
+3. A user observes that the vault of *tz1user* is now liquidateable and marks this vault for liquidation by calling the entrypoint `mark_for_liquidation`. This user, let's call him *the marker*, immediately 1 tez (the vault creation fee) + 0.1% of the marked vault's total collateral. The `mark_for_liquidation`entrypoint needs the parameters `address` which is the owners address *tz1user* and the id 0.
 4. The vault of *tz1user* is now *marked for liquidation*. A part of his collateral is queued for the next upcoming liquidation auction.
 
 ### The liquidation auction starts
