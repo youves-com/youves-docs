@@ -82,7 +82,9 @@ The touch entrypoint is important for this engine, because when called, it:
 4. processes liquidation slices (the collateral parts in an auction lot)
 5. updates the index with the target price from the oracle
 
-Because it is important for the cCHF engine that the touch entrypoint is called from time to time and because it can cost quite some gas, depending on the processing done, calling touch is incentivized with a reward in an amount of cCHF. The size of the reward is dependent on the time passed since the last time the touch entrypoint was called.
+Because it is important for the cCHF engine that the touch entrypoint is called from time to time and because it can cost quite some gas, depending on the processing done, calling touch is incentivized with a reward in an amount of cCHF. The size of the reward is dependent on the time passed since the last time the touch entrypoint was called. 
+
+The amount paid as touch reward is specified here: [Initial values](/syntheticAssets/checkerTokens/CheckerToken-Introduction.md#initial-values)
 
 
 ### Will a minter of cCHF receive rewards in YOU tokens?
