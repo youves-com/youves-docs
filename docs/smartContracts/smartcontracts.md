@@ -11,6 +11,7 @@ title: Smart Contracts
 | uxtz | 12 | FA 2 | [KT1XRPEPXbZK25r3Htzp2o1x7xdMMmfocKNW](https://better-call.dev/mainnet/KT1XRPEPXbZK25r3Htzp2o1x7xdMMmfocKNW/storage) | 3 |
 | cchf | 12 | FA 2 | [KT1LrEJsaTR5vMdwjvASTtFPUbk2wnX3P166](https://better-call.dev/mainnet/KT1LrEJsaTR5vMdwjvASTtFPUbk2wnX3P166/storage) | 0 |
 | you | 12 | FA 2 | [KT1Xobej4mc6XgEjDoJoHtTKgbD1ELMvcQuL](https://better-call.dev/mainnet/KT1Xobej4mc6XgEjDoJoHtTKgbD1ELMvcQuL/storage) | 0 |
+| yyXTZ (uxtz/xtz LP token)| 12 | FA 1.2 | [KT1NtfNBPAo8UrcMexMyrKR5WCHb3VRiocvx](https://better-call.dev/mainnet/KT1NtfNBPAo8UrcMexMyrKR5WCHb3VRiocvx/storage) | 0 |
 
 ## Youves Synthetic Assets Engine contracts
 | engine | contract | status |option contract|
@@ -54,15 +55,17 @@ title: Smart Contracts
 ## Youves Flat curve DEXes
 | flat curve | Mainnet contract | active/legacy |
 |------------|------------------|---------------|
-| wUSDC / uUSD: | [KT1JeWiS8j1kic4PHx7aTnEr9p4xVtJNzk5b](https://better-call.dev/mainnet/KT1JeWiS8j1kic4PHx7aTnEr9p4xVtJNzk5b/storage) | active |
-| kUSD / uUSD: | [KT1AVbWyM8E7DptyBCu4B5J5B7Nswkq7Skc6](https://better-call.dev/mainnet/KT1AVbWyM8E7DptyBCu4B5J5B7Nswkq7Skc6/storage) | active |
-| USDtz / uUSD: | [KT1Xbx9pykNd38zag4yZvnmdSNBknmCETvQV](https://better-call.dev/mainnet/KT1Xbx9pykNd38zag4yZvnmdSNBknmCETvQV/storage) | active |
-| tzBTC / uBTC: | [KT1XvH5f2ja2jzdDbv6rxPmecZFU7s3obquN](https://better-call.dev/mainnet/KT1XvH5f2ja2jzdDbv6rxPmecZFU7s3obquN/storage) | active |
-| tzBTC/ wwBTC | [KT1T974a8qau4xP3RAAWPYCZM9xtwU9FLjPS](https://better-call.dev/mainnet/KT1T974a8qau4xP3RAAWPYCZM9xtwU9FLjPS/storage) | active |
-| USDt / uUSD | [KT1UJBvm4hv11Uvu6r4c8zE5K2EfmwiRVgsm](https://better-call.dev/mainnet/KT1UJBvm4hv11Uvu6r4c8zE5K2EfmwiRVgsm/storage) | active |
-| USDC.e / uUSD | [KT1NgbaaYhtXh3MwJoYYxrrKUwG3RX5LYVL6](https://better-call.dev/mainnet/KT1NgbaaYhtXh3MwJoYYxrrKUwG3RX5LYVL6/storage) | active |
-| uBTC / wBTC.e | [KT1CkpDuwCFrnoqTam6upYiPBiFNsSEVbBei](https://better-call.dev/mainnet/KT1CkpDuwCFrnoqTam6upYiPBiFNsSEVbBei/storage) | active |
-| uxtz / tez | [KT1WgguedKZWucrdRKQXaRECEPMZennaVPck](https://better-call.dev/mainnet/KT1WgguedKZWucrdRKQXaRECEPMZennaVPck/storage) | active |
+| wUSDC / uUSD: | [KT1JeWiS8j1kic4PHx7aTnEr9p4xVtJNzk5b](https://better-call.dev/mainnet/KT1JeWiS8j1kic4PHx7aTnEr9p4xVtJNzk5b/storage) | mainnet,active |
+| kUSD / uUSD: | [KT1AVbWyM8E7DptyBCu4B5J5B7Nswkq7Skc6](https://better-call.dev/mainnet/KT1AVbWyM8E7DptyBCu4B5J5B7Nswkq7Skc6/storage) | mainnet,active |
+| USDtz / uUSD: | [KT1Xbx9pykNd38zag4yZvnmdSNBknmCETvQV](https://better-call.dev/mainnet/KT1Xbx9pykNd38zag4yZvnmdSNBknmCETvQV/storage) | mainnet,active |
+| tzBTC / uBTC: | [KT1XvH5f2ja2jzdDbv6rxPmecZFU7s3obquN](https://better-call.dev/mainnet/KT1XvH5f2ja2jzdDbv6rxPmecZFU7s3obquN/storage) | mainnet,active |
+| tzBTC/ wwBTC | [KT1T974a8qau4xP3RAAWPYCZM9xtwU9FLjPS](https://better-call.dev/mainnet/KT1T974a8qau4xP3RAAWPYCZM9xtwU9FLjPS/storage) | mainnet,active |
+| USDt / uUSD | [KT1UJBvm4hv11Uvu6r4c8zE5K2EfmwiRVgsm](https://better-call.dev/mainnet/KT1UJBvm4hv11Uvu6r4c8zE5K2EfmwiRVgsm/storage) | mainnet,active |
+| USDC.e / uUSD | [KT1NgbaaYhtXh3MwJoYYxrrKUwG3RX5LYVL6](https://better-call.dev/mainnet/KT1NgbaaYhtXh3MwJoYYxrrKUwG3RX5LYVL6/storage) | mainnet,active |
+| uBTC / wBTC.e | [KT1CkpDuwCFrnoqTam6upYiPBiFNsSEVbBei](https://better-call.dev/mainnet/KT1CkpDuwCFrnoqTam6upYiPBiFNsSEVbBei/storage) | mainnet,active |
+| uxtz / tez | [KT1WgguedKZWucrdRKQXaRECEPMZennaVPck](https://better-call.dev/mainnet/KT1WgguedKZWucrdRKQXaRECEPMZennaVPck/storage) | mainnet,active |
+| uxtz / tez with rewards (yyXTZ)| [KT1Vc1jG85EHH9SLqWCpH2DdtTtnCnCHor55](https://better-call.dev/mainnet/KT1Vc1jG85EHH9SLqWCpH2DdtTtnCnCHor55/storage) | ghostnet,active |
+| uxtz / tez with rewards (yyXTZ)| [KT1BFXgczFte2zftCTg7tL6Qk2capsFg6UFS](https://better-call.dev/mainnet/KT1BFXgczFte2zftCTg7tL6Qk2capsFg6UFS/storage) | mainnet,active |
 
 ## Youves Farms
 | LP pair | mainnet contract | active/legacy |
