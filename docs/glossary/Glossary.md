@@ -8,7 +8,7 @@
 <table>
   <tr><th>Term</th><th>Description</th></tr>
   <tr id="baker"><td>baker, baking</td><td>Validators of the Tezos blockchain are called bakers; baking tez means staking in the Tezos context.</td></tr>
-  <tr id="burn"><td>burn</td><td>To delete or terminate existing tokens.</td></tr>
+  <tr id="burn"><td>burn</td><td>To pay back previously minted synthetic asset tokens. These tokens will be deducted from the total supply of the synthetic asset.</td></tr>
   <tr id="claim"><td>claim</td><td>Activity required to request tokens from a smart contract.</td></tr>
   <tr id="collateral"><td>collateral</td><td>Assets pledged in youves vaults as security for the value of the minted and outstanding synthetic assets.</td></tr>
   <tr id="compounding"><td>compounding</td><td>Earning interest on youves stems from both, the initial principal and the accumulated earnings from preceding periods.</td></tr>
