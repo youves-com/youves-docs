@@ -9,7 +9,7 @@ The swap feature uses a CFMM with a curve which has the following features.
 1. It is flat around `x = y`. 
 2. As in a CPMM, even very high inputs of asset 1 in a trade will never empty the asset 2 side of the trade as the function can make the outgoing asset arbitrarily expensive.  
 
-This flat curve function is suitable for asset pairs that are highly correlated.  
+This flat curve function is suitable for asset pairs that are highly correlated.
 
 ### Formulas
 
