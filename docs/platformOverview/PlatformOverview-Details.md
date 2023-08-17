@@ -16,22 +16,22 @@ import useBaseUrl from "@docusaurus/useBaseUrl";
 | Total Amount in Vaults | The sum of all [available collateral](/syntheticAssets/stableTokens/collateralManagement/Collateral-Management-Details) in all vaults. |
 | Active Vaults | The number of vaults on the platform with a positive amount of [outstanding youves tracker tokens](/syntheticAssets/stableTokens/collateralManagement/Collateral-Management-Details). |
 | Total Supply YOU | The sum of all created YOU [governance tokens](/governance/Governance-Token), both claimed and unclaimed at this point in time. |
-| Total Amount Staked YOU | The sum of all YOU [governance tokens](/governance/Governance-Token) which have been staked in the staking pool of the [stability mechanism](/governance/Staking-Stability-Mechanism). |
+| Total Amount Staked YOU | The sum of all YOU [governance tokens](/governance/Governance-Token) that have been staked in the staking pool. |
 | Creation every 7 days | The rate of YOU [governance tokens](/governance/Governance-Token) creation over the current seven day period. |
-| Staking / saving Tracker Tokens | Staking tracker tokens in the [savings pool / minter conversion pool](/syntheticAssets/stableTokens/incentiveFeatures/interestRates/Interest-Rate-Applied) to earn the asset interest rate income. |
-| Currently Staked Tracker Tokens | The current amount of tracker tokens which are staked in the [savings pool / minter conversion pool](/syntheticAssets/stableTokens/incentiveFeatures/interestRates/Interest-Rate-Applied) |
+| Staking / saving Tracker Tokens | Staking tracker tokens in the [savings pool](/syntheticAssets/stableTokens/incentiveFeatures/interestRates/Interest-Rate-Applied) to earn the asset interest rate income. |
+| Currently Staked Tracker Tokens | The current amount of tracker tokens which are staked in the [savings pool](/syntheticAssets/stableTokens/incentiveFeatures/interestRates/Interest-Rate-Applied). |
 | tez Collateral | The [available collateral](/syntheticAssets/stableTokens/collateralManagement/Collateral-Management-Details) in tez (XTZ) |
-| Required tez Collateral | The amount of tez which results in a [collateral ratio](/syntheticAssets/stableTokens/collateralManagement/Collateral-Management-Details) equal to the [target collateral ratio](/syntheticAssets/stableTokens/collateralManagement/Collateral-Management-Details) at the current [collateral FX](/syntheticAssets/stableTokens/collateralManagement/Collateral-Management-Details) rate. |
+| Required tez Collateral | The amount of tez which results in a [collateral ratio](/syntheticAssets/stableTokens/collateralManagement/Collateral-Management-Details) equal to the [target collateral ratio](/syntheticAssets/stableTokens/collateralManagement/Collateral-Management-Details) at the current [collateral](/syntheticAssets/stableTokens/collateralManagement/Collateral-Management-Details) market rate. |
 | Withdrawable tez | The tez collateral minus the required tez collateral, subject to a floor of 0. |
 | Maximum Mintable Tracker Tokens | The total amount tracker tokens which, given the current [available collateral](/syntheticAssets/stableTokens/collateralManagement/Collateral-Management-Details), would result in a [collateral ratio](/syntheticAssets/stableTokens/collateralManagement/Collateral-Management-Details) equal to the [target collateral ratio](/syntheticAssets/stableTokens/collateralManagement/Collateral-Management-Details) at the current [collateral FX](/syntheticAssets/stableTokens/collateralManagement/Collateral-Management-Details) rate. |
 | Minted Tracker Tokens | The [outstanding youves tracker tokens](/syntheticAssets/stableTokens/collateralManagement/Collateral-Management-Details). |
 | Mintable Tracker Tokens | The additional amount tracker tokens which, given the current [available collateral](/syntheticAssets/stableTokens/collateralManagement/Collateral-Management-Details), would result in a [collateral ratio](/syntheticAssets/stableTokens/collateralManagement/Collateral-Management-Details) equal to the [target collateral ratio](/syntheticAssets/stableTokens/collateralManagement/Collateral-Management-Details) at the current [collateral FX](/syntheticAssets/stableTokens/collateralManagement/Collateral-Management-Details) rate. |
 |Accumulated YOU Tokens | You tokens available for [claim](/governance/Governance-Token) by user.|
 |Yearly Interest Rate | The interest rate transformed into a yearly figure by compounding. |
-| Staked Stable Tokens | The number of youves tracker tokens staked in the [savings pool / minter conversion pool](/syntheticAssets/stableTokens/incentiveFeatures/userConversionRights/Minter-Conversion-Right). |
+| Staked Tracker Tokens | The number of youves tracker tokens staked in the savings pool. |
 | Saving Ratio | Staked youves tracker tokens divided by the total outstanding youves tracker tokens. |
 | Savings Pool Yearly Interest Rate | The yearly interest rate divided by the saving ratio. |
-| Savings Pool Yearly Return | Staking pool yearly interest rate times saved youves tracker tokens. |
+| Savings Pool Yearly Return | Savings pool yearly interest rate times amount of tracker tokens locked in the savings pool. |
 
 
 ## Error Messages

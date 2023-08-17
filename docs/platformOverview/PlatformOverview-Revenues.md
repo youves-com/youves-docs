@@ -4,23 +4,26 @@ title: Platform Economics and Staking Rewards
 
 ## Collection of Platform Fees
 
-Platform fees accrue from its users as a result of different events and transactions. When [minting](/syntheticAssets/stableTokens/lifecycle/Minting-and-Burning/) youves tracker tokens, 1.5625% of the price of the minted youves tracker token is deducted from the minter's wallet (in tracker tokens). Furthermore, the platform applies [interest rates](/syntheticAssets/stableTokens/incentiveFeatures/interestRates/Interest-Rate-Introduction). There is a liability interest rate/lending fee on the outstanding balances of minters and there is an asset interest rate on the total youves tracker token balance of holders. The minters pay the liability interest rate, and the holders receive the asset interest rate. The liability interest rate is roughly 1.00% per annum higher than the asset interest rate. This difference is claimed by the platform on an ongoing basis.
+Platform fees are generated from its users when they interact with the platform in several events and transactions. 
 
-The collected fees are used to calculate [staking rewards](/governance/Staking-Stability-Mechanism#governance-token-staking) based on when the fees are recognised by the platform. The minting fee is recognized at the act of minting. The amount of interest difference is recognized whenever the platform updates its interest rate calculation. 
 
-## Cost for Gas and Storage Fees
+## Minting Fee
+By [minting](/syntheticAssets/stableTokens/lifecycle/Minting-and-Burning/) youves tracker tokens, the platform deducts a one-time [minting](/syntheticAssets/stableTokens/lifecycle/Minting-and-Burning/) fee from the amount of tokens minted from the user wallet in tracker tokens. At the instance of minting, the amount of tracker tokens received in a user wallet is usually lower than what was minted because of the minting fee deducted.
 
-Costs incurred by the platform predominantly consist of blockchain related fees for gas and storage when deploying new smart contracts or when updating the smart contracts on calculation requests originating from the platform. These are deducted from the accrued platform fees when calculating the staking rewards.
 
+## Interest Rate
+The platform applies [interest rates](/syntheticAssets/stableTokens/incentiveFeatures/interestRates/Interest-Rate-Introduction) to the balances of minters tracker tokens. There is a liability interest rate/lending fee on the outstanding balances of minters. The minters pay the liability interest rate. The interest rates are ongoing fees or rewards, learn more [here](/syntheticAssets/stableTokens/incentiveFeatures/interestRates/Interest-Rate-Introduction/). The interest rate is currently being paid to either liquidity providers in yield generating swap pools or in savings pools. 
+
+When the liability and asset interest rates are annualised, the liability interest rate is roughly 1.00% higher than the asset interest rate. This difference is claimed by the platform on an ongoing basis.
 
 ## Staking Rewards
 
-Minters may claim free governance tokens ([YOU tokens](/governance/Governance-Token)) depending on the volume of their minting activity or they can buy them on the secondary market. 
+Minters can claim governance tokens ([YOU tokens](/governance/Governance-Token)) for free based on their minting volume, or they can purchase them from the market.
 
-Besides voting on the further development of the platform, holders of YOU tokens have the possibility to stake their YOU tokens.
+Holders of the YOU governance token have the option to stake them.
 
-These stakers are eligible to receive staking rewards from the platform. However, if there are ever vaults with a collateral ratio under 100%, the [stability mechanism](/platformOverview/PlatformOverview-Automated#stability-mechanism) will be activated. As a consequence the YOU tokens in the staking pool will be locked and the necessary proportion of YOU tokens will be used to recapitalise these vaults all the way up to the [emergency level](/syntheticAssets/stableTokens/collateralManagement/Collateral-Management-Details#terms).
-In each second, the platform observes the recognised staking rewards vs. the number of staked YOU tokens, calculates the rewards per staked YOU token and does the allocation. 
+Stakers of the YOU token are eligible to earn staking rewards from the platform, but if there are ever vaults that have a collateral ratio lower than 100%, the [stability mechanism](/platformOverview/PlatformOverview-Automated#stability-mechanism) will be triggered. As a consequence, the stability mechanism involves locking up the YOU tokens in the staking pool, and using a necessary portion of YOU tokens to recapitalize the vaults up to the [emergency level](/syntheticAssets/stableTokens/collateralManagement/Collateral-Management-Details#terms).
+Every second, the platform observes the recognised staking rewards vs. the number of staked YOU tokens. It then calculates the rewards per staked YOU token and allocates them accordingly.
 
 These allocated staking rewards remain available to holders without expiry date and can be claimed at any point in time in the future.
 

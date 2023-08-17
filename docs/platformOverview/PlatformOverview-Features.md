@@ -3,15 +3,21 @@ title: Platform Feature Overview
 ---
 
 
-The following overview of three features should shed some light on similar, yet different aspects of the platform.
+This section provides an overview of three main youves features to clarify similar, yet different aspects of the platform.
 
 ### Minting youves Tracker Tokens
-Eligible collateral can be locked in a vault to mint youves tracker tokens. Minters can earn the YOU, the governance token of youves. Every week a fixed amount of YOU are issued that minters can claim. This number will halve periodically and as a consequence there is a limited supply of YOU. As there will likely be fewer minters in the beginning, more YOU will be allocated to the first movers. Finally in case the youves tracker tokens trades significantly below the target level, minters have a right to convert your youves tracker tokens to locked collateral. Conversion rights are not at the target value of a youves Tracker Token, but they protect holders from prices that are no longer stable, and allow you to access the collateral which is backing the youves tracker tokens. More information can be found in [minting and burning](/syntheticAssets/stableTokens/lifecycle/Minting-and-Burning). 
+Eligible collateral can be locked in the youves secure vaults to mint or create tracker tokens. Minters are incentivized on an ongoing basis with the YOU token, the governance token of youves. Each week, a fixed amount of YOU is made available for claim by minters, i.e., those who have set up a vault and the amount claimed by a minter is dependent on their minting volume. 
+
+NOTE: The YOU weekly creation rate will halve periodically (every 52 weeks). This means that there is a limited supply of YOU and as a result, more YOU tokens will be allocated to early minters, because there are likely fewer minters in the beginning.
+More information can be found in the [minting and burning](/syntheticAssets/stableTokens/lifecycle/Minting-and-Burning) section. 
 
 
 
 ### Saving youves Tracker Tokens
-youves tracker tokens can be created through minting or they can be bought on a DEX. This allows to diversify crypto holdings on-chain and it also pays an interest or lending fee. For that, holders of youves tracker tokens have to lock their youves tracker tokens into a savings contract on youves and will receive the asset interest rate. The savings contracts are systemically relevant, they are functioning as the pool of youves tracker tokens that will be used for the conversion rights for minters. The allocation of interest follows an incentive curve that reduces the yield with an increasing number of youves tracker tokens locked - again, first movers get more.  Minters eventually have to buy back youves tracker tokens to close their vaults. To protect them from high prices of youves tracker tokens relative to the target price, minters have the right to buy back tracker tokens at a price fixed relative to the target price. Only the youves tracker tokens which are put into the savings pool are available for conversion via the [bailout / minter conversion right](/syntheticAssets/stableTokens/incentiveFeatures/userConversionRights/Minter-Conversion-Right). More information can be found in [interest rate applied](/syntheticAssets/stableTokens/incentiveFeatures/interestRates/Interest-Rate-Applied). 
+youves tracker tokens can be created through minting or they can be bought on a DEX. This allows you to expand your cryptocurrency portfolio on the blockchain and also gives you the possibility to earn interest on your tokens. To receive this interest, holders of the youves tracker tokens must lock them in the youves savings pools. This interest is referred to as the "asset interest rate." The interest rate allocation for savers is also designed to incentivise early adopters, with the yield decreasing as more youves tracker tokens are locked into the savings pools.
+
+In the case that any of the youves tracker tokens lose their peg or trades significantly below their target level, holders have the right to state their intention to convert their tracker tokens at a fee. These conversions do not take place at the target price of the tracker token, but they protect holders from unstable prices.
+More information can be found in [interest rate applied](/syntheticAssets/stableTokens/incentiveFeatures/interestRates/Interest-Rate-Applied). 
 
 Below an example with a 5% p.a. interest rate.
 <img alt="collateral story 6" src="/img/saving_impact_percentage.svg"/>
@@ -19,7 +25,7 @@ Below an example with a 5% p.a. interest rate.
 ### Staking YOU
 YOU is the governance token of youves and you can either be earned as a minter or be bought on a DEX. YOU tokens are limited in supply and allow holders to [govern](/governance/Governance-Token) the youves platform (refer to the governance section above). 
 
-These stakers are eligible to receive staking rewards from the platform. However, if there are ever vaults with a collateral ratio under 100%, the YOU tokens in the staking pool will be locked and the necessary proportion of YOU tokens will be used to recapitalise these vaults all the way up to the [emergency level](/syntheticAssets/stableTokens/collateralManagement/Collateral-Management-Details#terms).
+YOU stakers are eligible to share from the platform revenue in staking rewards.
 
 ### Swapping Tokens
-The [swap feature](/swap/Swap-Introduction) allows to swap certain tokens for others. The Flat Curve Constant Function Market Maker (CFMM) is optimized for assets that ought to be pegged together. For example a USD based asset like uUSD and wUSDC, ideally both represent the same value.
+The [swap feature](/swap/Swap-Introduction) enables exchange between listed tokens on the youves DEX. It makes use of the Flat Curve Constant Function Market Maker (CFMM) which is designed to optimize swaps for assets that ought to be pegged together. For example, uUSD and USDt, both representing the same value as a USD-based asset.

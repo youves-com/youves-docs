@@ -58,8 +58,5 @@ Please note that ever more stakes may also incurr higher gas fees.
 <img alt="Early Withdrawal" width="100%" src={useBaseUrl("/img/long_term_staking_simulated.svg")} />
 
 
-## Stability Mechanism
-
-In the case that one or several vaults become [under funded](/syntheticAssets/stableTokens/collateralManagement/Collateral-Management-Details#terms), such that a [step in](/syntheticAssets/stableTokens/collateralManagement/Collateral-Management-Details) is no longer profitable, the stability mechanism will be activated. As a consequence, the governance tokens in the staking pool will be locked. Th necessary amount of YOU tokens will be used to collateralise these vaults. This is done either by selling them in the market any buying or minting tracker tokens to perform step-ins. This will be done until all the vaults in question have adequate collateral or until the stability mechanism runs out of governance tokens.
 
 

@@ -4,11 +4,11 @@ title: Farm Details
 
 import useBaseUrl from "@docusaurus/useBaseUrl";
 
-## LP Tokens
+## Liquidity Tokens (LP Tokens)
 
 ### youves Swap
 
-For the flat-curve CFMM swap, the LP tokens are created by this simple formula:
+If a user deposits liquidity into a swap (e.g. uUSD and USDT), he receives liquidity tokens, which represent the deposited assets. For the flat-curve CFMM swaps, the LP tokens are created by this simple formula:
 ```python
 LP_token_amount = amount_token_A + amount_token_B
 ```
