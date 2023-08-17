@@ -18,11 +18,6 @@ When the liability and asset interest rates are annualised, the liability intere
 
 The fees collected from the above events are part of the platform revenues and are used to calculate [staking rewards](/governance/Staking-Stability-Mechanism#governance-token-staking) based on when the fees are recognised by the platform. The minting fee is recognized at the instance of minting while to interest rate difference is recognized whenever the platform updates it’s interest rate calculation.
 
-
-## Platform Expenses, Gas and Storage Fees.
-
-The platform's expenses mostly stem from blockchain-related fees for gas and storage. These expenses arise when the platform deploys new smart contracts or updates existing ones in response to calculation requests. The expenses are deducted from the platform's collected fees (stated above) when determining staking rewards.
-
 ## Staking Rewards
 
 Minters can claim governance tokens ([YOU tokens](/governance/Governance-Token)) for free based on their minting volume, or they can purchase them from the market.
