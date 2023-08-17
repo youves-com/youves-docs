@@ -12,11 +12,9 @@ By [minting](/syntheticAssets/stableTokens/lifecycle/Minting-and-Burning/) youve
 
 
 ## Interest Rate
-The platform applies [interest rates](/syntheticAssets/stableTokens/incentiveFeatures/interestRates/Interest-Rate-Introduction) to the balances of minters and holders of tracker tokens. There is a liability interest rate/lending fee on the outstanding balances of minters and there is an asset interest rate on the total youves tracker token balance of holders. The minters pay the liability interest rate, while the holders receive the asset interest rate. The interest rates are ongoing fees or rewards, learn more [here](/syntheticAssets/stableTokens/incentiveFeatures/interestRates/Interest-Rate-Introduction/).
+The platform applies [interest rates](/syntheticAssets/stableTokens/incentiveFeatures/interestRates/Interest-Rate-Introduction) to the balances of minters tracker tokens. There is a liability interest rate/lending fee on the outstanding balances of minters. The minters pay the liability interest rate. The interest rates are ongoing fees or rewards, learn more [here](/syntheticAssets/stableTokens/incentiveFeatures/interestRates/Interest-Rate-Introduction/). The interest rate is currently being paid to either liquidity providers in yield generating swap pools or in savings pools. 
 
 When the liability and asset interest rates are annualised, the liability interest rate is roughly 1.00% higher than the asset interest rate. This difference is claimed by the platform on an ongoing basis.
-
-The fees collected from the above events are part of the platform revenues and are used to calculate [staking rewards](/governance/Staking-Stability-Mechanism#governance-token-staking) based on when the fees are recognised by the platform. The minting fee is recognized at the instance of minting while to interest rate difference is recognized whenever the platform updates it’s interest rate calculation.
 
 ## Staking Rewards
 
