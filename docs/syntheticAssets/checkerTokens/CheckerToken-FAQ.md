@@ -38,7 +38,7 @@ Concerning the technological aspects, we spent a considerable amount of time dev
 
 ### Were the smart contracts audited by an external auditor?
 
-Yes. The cCHF engine smart contract was audited by [Inference AG](https://inference.ag/), a company specialised in security assessments in particular for the Tezos ecosystem. The audit feedback has led to several improvements built into the final version which was audited as well. The final audit report will be published ASAP.
+Yes. The cCHF engine smart contract was audited by [Inference AG](https://inference.ag/), a company specialised in security assessments in particular for the Tezos ecosystem. The audit feedback has led to several improvements built into the final version which was audited as well. The final audit report is published in the [GitHub Repo of Inference](https://github.com/InferenceAG/ReportPublications/blob/master/Inference%20AG%20-%20Ubinetic%20-%20Checker%20for%20Youves%20-%20v1.0.pdf).
 
 
 ### What is the source of the target price information for the cCHF engine?
