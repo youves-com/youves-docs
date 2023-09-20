@@ -101,17 +101,17 @@ What was the exact timeline of the relevant events/actions?
 
 (all times CET)
 
-2023-09-15 16:15 currency API suddenly reports an inverted price
-2023-09-15 20:15 oracle price reaches 962.16 USD
-2023-09-15 22:02 XAUUSD price becoming stale, trading stops
-2023-09-17 23:15 XAUUSD price gets reported again, trading opens
-2023-09-18 03:43 Bitxia reports a low price on the target flat curve
-2023-09-18 06:22 djangobits acknowledges, alerts team, investigation starts
-2023-09-18 07:27 inverted price was detected, API provider is alerted
-2023-09-18 10:11 API provider reports API to be back to normal again
-2023-09-18 12:08 djangobits contacts one of the exploiters
-2023-09-18 12:16 Oracle reports the correct price again, price increases
-2023-09-18 15:45 Oracle price is back at normal levels
+- 2023-09-15 16:15 currency API suddenly reports an inverted price 
+- 2023-09-15 20:15 oracle price reaches 962.16 USD 
+- 2023-09-15 22:02 XAUUSD price becoming stale, trading stops 
+- 2023-09-17 23:15 XAUUSD price gets reported again, trading opens 
+- 2023-09-18 03:43 Bitxia reports a low price on the target flat curve 
+- 2023-09-18 06:22 djangobits acknowledges, alerts team, investigation starts 
+- 2023-09-18 07:27 inverted price was detected, API provider is alerted 
+- 2023-09-18 10:11 API provider reports API to be back to normal again 
+- 2023-09-18 12:08 djangobits contacts one of the exploiters 
+- 2023-09-18 12:16 Oracle reports the correct price again, price increases 
+- 2023-09-18 15:45 Oracle price is back at normal levels 
 
 
 ## Lessons Learned
