@@ -2,6 +2,8 @@
 title: Postmortem Incident 7
 ---
 
+## Price deviation in the observed gold price for uXAU
+
 #### Date: 2023-09-20
 
 #### Authors: Markus, Ale, Florin
