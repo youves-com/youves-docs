@@ -61,14 +61,14 @@ In the meantime youves contributors started to work on an improved version of th
 We identified a number of addresses which did exploit the situation. The following is a list of users and arbitrage bots, which did profit from the situation. Note that we will update the list, it might be incomplete in terms of addresses and transactions - it currently also only analyzed the uXAU/uUSD pool and does not yet include any value extracted from the two uXAU pools on Plenty (uXAU/uXTZ and uXAU/PAXG.e):
 
 
-| Address | Type | approx value extracted (in USD) |
-| -------- | -------- | -------- |
-| tz1X2debvxGtmv1px96EHCXZemHFr2kEZner     | User     | 3300     |
-| tz1UYLQvQAcDGFp1rsvBZaig2yZ2aR8JnNzi     | User     | 1250     |
-| tz1bkVZNAeQEixqaR5HQGhddsjAvn1CTTzDV     | User     | 710     |
-| tz1e52JwM8fUedsr1hEnNgjKHYRBpvV6QVG5     | Bot     | 483     |
-| KT1VQ5TEVgwSPLUPioMRfmtSqA2B515pP3AS     | Bot Contract     | 47     |
-| tz1dickuXBAHXxTmy63W5gB9KR6tajWBUNx6     | Bot     | 34     |
+| Address | Type | 
+| -------- | -------- | 
+| tz1X2debvxGtmv1px96EHCXZemHFr2kEZner     | User     | 
+| tz1UYLQvQAcDGFp1rsvBZaig2yZ2aR8JnNzi     | User     | 
+| tz1bkVZNAeQEixqaR5HQGhddsjAvn1CTTzDV     | User     | 
+| tz1e52JwM8fUedsr1hEnNgjKHYRBpvV6QVG5     | Bot     | 
+| KT1VQ5TEVgwSPLUPioMRfmtSqA2B515pP3AS     | Bot Contract     | 
+| tz1dickuXBAHXxTmy63W5gB9KR6tajWBUNx6     | Bot     | 
 
 Chain inspection shows that `tz1X2debvxGtmv1px96EHCXZemHFr2kEZner` is most likely also the one running the arbitrage bot `tz1e52JwM8fUedsr1hEnNgjKHYRBpvV6QVG5` and the deployer of the contract `KT1VQ5TEVgwSPLUPioMRfmtSqA2B515pP3AS`. 
 
