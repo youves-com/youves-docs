@@ -76,7 +76,7 @@ title: Smart Contracts
 | LP pair | mainnet contract | active/legacy |
 |---------|------------------|---------------|
 | uusd/usdt | [KT1USKq4gHFVs7WJSVsqKn8j8P4tmqZcgSbd](https://better-call.dev/mainnet/KT1USKq4gHFVs7WJSVsqKn8j8P4tmqZcgSbd/storage) | active |
-| *uxau/uusd | [KT1XoTi1VxPrKZx3GzQxbpGf1a4ThyF8WeyW](https://better-call.dev/mainnet/KT1XoTi1VxPrKZx3GzQxbpGf1a4ThyF8WeyW/storage) | active |
+| *uxau/uusd | [KT1QtZLMqTKh3Q55Yhu8SZHApKnJ2Bz9bBWU](https://better-call.dev/mainnet/KT1QtZLMqTKh3Q55Yhu8SZHApKnJ2Bz9bBWU/storage) | active |
 | *uusd/ubtc | [KT1At1kk3y6a6UGHjZnAg6xeh3RgFbXNEJ4V](https://better-call.dev/mainnet/KT1At1kk3y6a6UGHjZnAg6xeh3RgFbXNEJ4V/storage) | active |
 |  |  |  |
 | uusd/usdtz | [KT1JFsKh3Wcnd4tKzF6EwugwTVGj3XfGPfeZ](https://better-call.dev/mainnet/KT1JFsKh3Wcnd4tKzF6EwugwTVGj3XfGPfeZ/storage) | inactive |
