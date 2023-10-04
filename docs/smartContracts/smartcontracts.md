@@ -69,16 +69,15 @@ title: Smart Contracts
 | uxtz / tez | [KT1WgguedKZWucrdRKQXaRECEPMZennaVPck](https://better-call.dev/mainnet/KT1WgguedKZWucrdRKQXaRECEPMZennaVPck/storage) | mainnet,legacy |
 | uxtz / tez with rewards (yyXTZ)| [KT1Vc1jG85EHH9SLqWCpH2DdtTtnCnCHor55](https://better-call.dev/mainnet/KT1Vc1jG85EHH9SLqWCpH2DdtTtnCnCHor55/storage) | ghostnet,active |
 | uxtz / tez with rewards (yyXTZ)| [KT1BFXgczFte2zftCTg7tL6Qk2capsFg6UFS](https://better-call.dev/mainnet/KT1BFXgczFte2zftCTg7tL6Qk2capsFg6UFS/storage) | mainnet,active |
-| uxau / uusd with rewards| [KT1Ad5yJzoiRRdMJPvhJiPJ7Cq8WbJnCS7bg](https://better-call.dev/mainnet/KT1Ad5yJzoiRRdMJPvhJiPJ7Cq8WbJnCS7bg/storage) | mainnet,active |
+| uxau / uusd target flat curve| [KT1Ad5yJzoiRRdMJPvhJiPJ7Cq8WbJnCS7bg](https://better-call.dev/mainnet/KT1Ad5yJzoiRRdMJPvhJiPJ7Cq8WbJnCS7bg/storage) | mainnet,active |
+| *ubtc / uusd target flat curve| [KT1STLQKxiRtAh1e7DZhu1xUTAJ7KLpV9Rru](https://better-call.dev/mainnet/KT1STLQKxiRtAh1e7DZhu1xUTAJ7KLpV9Rru/storage) | mainnet,active |
 
 ## Youves Farms
 | LP pair | mainnet contract | active/legacy |
 |---------|------------------|---------------|
 | uusd/usdt | [KT1USKq4gHFVs7WJSVsqKn8j8P4tmqZcgSbd](https://better-call.dev/mainnet/KT1USKq4gHFVs7WJSVsqKn8j8P4tmqZcgSbd/storage) | active |
-| uusd/usdce | [KT1CpXvNd293VvHkY7M9krjBvwEFuvura65Q](https://better-call.dev/mainnet/KT1CpXvNd293VvHkY7M9krjBvwEFuvura65Q/storage) | active |
-| uusd/ubtc | [KT1KGfEyxBeCU873RfuwrU1gy8sjC1s82WZV](https://better-call.dev/mainnet/KT1KGfEyxBeCU873RfuwrU1gy8sjC1s82WZV/storage) | active |
-| uusd/kusd | [KT1HaWDWv7XPsZ54JbDquXV6YgyazQr9Jkp3](https://better-call.dev/mainnet/KT1HaWDWv7XPsZ54JbDquXV6YgyazQr9Jkp3/storage) | active |
-| uxtz/tez | [KT1HbzGokeEZ4hu1KRAAw2fyB61RCpBhQXKA](https://better-call.dev/mainnet/KT1HbzGokeEZ4hu1KRAAw2fyB61RCpBhQXKA/storage) | active |
+| *uxau/uusd | [KT1WcG2upnAhEBKKxnAXM7XsCJ12YAzuE8af](https://better-call.dev/mainnet/KT1WcG2upnAhEBKKxnAXM7XsCJ12YAzuE8af/storage) | active |
+| *uusd/ubtc | [KT1CJ3YixV3nAHqWeUy5KMuChczG4X3uiG7B](https://better-call.dev/mainnet/KT1CJ3YixV3nAHqWeUy5KMuChczG4X3uiG7B/storage) | active |
 |  |  |  |
 | uusd/usdtz | [KT1JFsKh3Wcnd4tKzF6EwugwTVGj3XfGPfeZ](https://better-call.dev/mainnet/KT1JFsKh3Wcnd4tKzF6EwugwTVGj3XfGPfeZ/storage) | inactive |
 | uusd/wUSDC | [KT1Ug9wWbRuUs1XXRuK11o6syWdTFZQsmvw3](https://better-call.dev/mainnet/KT1Ug9wWbRuUs1XXRuK11o6syWdTFZQsmvw3/storage) | inactive |
@@ -88,6 +87,10 @@ title: Smart Contracts
 | uusd/you | [KT1Goz5Dsi8Hf7fqjx5nSEcjp6osD9ufECB2](https://better-call.dev/mainnet/KT1Goz5Dsi8Hf7fqjx5nSEcjp6osD9ufECB2/storage) | inactive |
 | uusd/xtz | [KT1RLGwCgeq2ab92yznQnJinpqy9kG13dFh2](https://better-call.dev/mainnet/KT1RLGwCgeq2ab92yznQnJinpqy9kG13dFh2/storage) | inactive |
 | you/xtz | [KT1M9T11hrSuDXWDqjTUC2iNPCyypA3BsMrm](https://better-call.dev/mainnet/KT1M9T11hrSuDXWDqjTUC2iNPCyypA3BsMrm/storage) | inactive |
+| uxtz/tez | [KT1HbzGokeEZ4hu1KRAAw2fyB61RCpBhQXKA](https://better-call.dev/mainnet/KT1HbzGokeEZ4hu1KRAAw2fyB61RCpBhQXKA/storage) | inactive |
+| uusd/kusd | [KT1HaWDWv7XPsZ54JbDquXV6YgyazQr9Jkp3](https://better-call.dev/mainnet/KT1HaWDWv7XPsZ54JbDquXV6YgyazQr9Jkp3/storage) | inactive |
+| uusd/ubtc | [KT1KGfEyxBeCU873RfuwrU1gy8sjC1s82WZV](https://better-call.dev/mainnet/KT1KGfEyxBeCU873RfuwrU1gy8sjC1s82WZV/storage) | inactive |
+| uusd/usdce | [KT1CpXvNd293VvHkY7M9krjBvwEFuvura65Q](https://better-call.dev/mainnet/KT1CpXvNd293VvHkY7M9krjBvwEFuvura65Q/storage) | active |
 
 ## Youves Savings Pools
 | Synthetic Asset | mainnet contract | active/inactive |
@@ -142,5 +145,7 @@ title: Smart Contracts
 |XTZUSDT|Proxy oracle|[KT1PvKziQx7pJhfr3FdvkhMPwCwLxjd32HkZ](https://better-call.dev/mainnet/KT1PvKziQx7pJhfr3FdvkhMPwCwLxjd32HkZ)|yes|
 |1:1|1:1 Oracle|[KT1PuCU5UAoaX2Hjcns2SEmJWBC34tfLjzaS](https://better-call.dev/mainnet/KT1PuCU5UAoaX2Hjcns2SEmJWBC34tfLjzaS)|yes|
 |BTCXTZ|Proxy oracle|[KT1TSwSAU1qUyRFYBv6ix5YzqLBparxJ3FAk](https://better-call.dev/mainnet/KT1TSwSAU1qUyRFYBv6ix5YzqLBparxJ3FAk)|yes|
+|*BTCUSD|Proxy Oracle|[KT1CUrtJYbZvgTJ9dcBowVZxFQVRHFM6UyiA](https://better-call.dev/mainnet/KT1CUrtJYbZvgTJ9dcBowVZxFQVRHFM6UyiA)|no|
+
 
 \* Added since last update
