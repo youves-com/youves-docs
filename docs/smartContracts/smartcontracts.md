@@ -119,6 +119,13 @@ title: Smart Contracts
 |-----------------|------------------|-----------------|
 | youves Keyholder Multisig | [KT1Q8yKdJaU5VcBL8JcxUT9PU99m53ubERk4](https://better-call.dev/mainnet/KT1Q8yKdJaU5VcBL8JcxUT9PU99m53ubERk4/storage) | active |
 
+## youves Operations Multisig
+| Description | contract | active/inactive |
+|-----------------|------------------|-----------------|
+| youves Operations Multisig | [KT1KAr9hnFEEFXmJ1EUS4ZYMy9G8eK7bHbQM](https://better-call.dev/mainnet/KT1KAr9hnFEEFXmJ1EUS4ZYMy9G8eK7bHbQM/storage) | active |
+
+The Youves Operations multisig is a 2/3 multisig wallet, controlled by youves core contributors [florin-avram](https://github.com/florin-avram), [dcale](https://github.com/dcale) and [mlaeng](https://github.com/mlaeng). It is used for operational purposes.
+
 ## Oracle Contracts *
 
 |Pair(s)| Type| mainnet contract|has admin|
