@@ -124,13 +124,13 @@ What steps were done to fix or mitigate the problem? Where are we at, currently?
 | Alert contributors, Identfiy reason for failure     | mitigate     | Markus, Florin, Ale     |DONE |
 | Inform community to not deposit yyXTZ into smart contracts     | mitigate     | Markus     |DONE |
 | reach out to Quipuswap to pause the contract and remove the pool from the Quipuswap frontend     | mitigate     | Markus     |DONE |
-| Deploy a flat curve and fixed LP token contract to ghostnet     | mitigate     | florin     |DONE |
-| Test new flat curve and fixed LP token contract on ghostnet     | mitigate     | Markus     |DONE |
-| Deploy a new flat curve and fixed LP token contract to mainnet     | mitigate     | florin     |DONE |
-| Rewire tez collateral engines to send interest rate to new pool, set trading fees on old pool to 0% | mitigate | YIP | DONE |
-| Develop and test migration contract (the flashswap contract) | mitigate | Florin | DONE |
-| Execute migration contract | mitigate | Youves keyholders, Markus, Ale | DONE |
-| Distribute recovered funds those entitled for recovery | mitigate | Youves Operations Multisig: Ale, Markus | DONE |
+| Deploy a flat curve and fixed LP token contract to ghostnet     | fix     | florin     |DONE |
+| Test new flat curve and fixed LP token contract on ghostnet     | fix     | Markus     |DONE |
+| Deploy a new flat curve and fixed LP token contract to mainnet     | fix     | florin     |DONE |
+| Rewire tez collateral engines to send interest rate to new pool, set trading fees on old pool to 0% | fix | YIP | DONE |
+| Develop and test migration contract (the flashswap contract) | recover | Florin | DONE |
+| Execute migration contract | recover | Youves keyholders, Markus, Ale | DONE |
+| Distribute recovered funds those entitled for recovery | recover | Youves Operations Multisig: Ale, Markus | DONE |
 
 
 
