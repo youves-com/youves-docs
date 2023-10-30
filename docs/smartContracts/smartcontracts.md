@@ -1,6 +1,7 @@
 ---
 title: Smart Contracts
 ---
+
  
 ## Youves tokens
 | symbol | decimals | type | mainnet contract | token ID |
