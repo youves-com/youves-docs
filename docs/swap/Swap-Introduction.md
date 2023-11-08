@@ -6,4 +6,4 @@ The youves platform incorporates a swap feature with a constant function market 
 
 The swap feature supports swaps for both correlated and uncorrelated asset pairs  which are powered by the youves flat curve/target flat curves and some by external DEXes within the Tezos ecosystem. (Quipuswap, Plenty, and 3route).
 
-Further details and explanations of the flat-curve are in this github repository. https://github.com/tezos-checker/flat-cfmm.
+Further details and explanations of the flat-curve are in this [github repository](https://github.com/tezos-checker/flat-cfmm).
