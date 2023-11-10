@@ -144,6 +144,8 @@ In this case fortunately as well was the fact that the relatively new uXAU/uUSD 
 
 We are currently in contact with that user in order to reach an agreement about the return of the excess of extracted funds.
 
+UPDATE 2023/11/10: After most of the liquidity had been removed from the pools, the user who had extracted most of the uXAU was left with no dexes he could sell the extracted uXAU against. Youves core contributors managed to buy back 5.401599759786 uXAU at a price of 7000 USDT, roughly the amount the user had spent to buy uXAU on the devaluated market. For this transaction, a youves core contributor did put 7000 USDT forward for and received 3.642039542144 of the recovered uXAU in return (which is a valuation of USD 1922 per uXAU). The remaining 1.759560217642 uXAU will be distributed pro rata among those LPs who realized a loss on their liquidity position on the youves target flat curve. 
+
 ### Conclusion
 
 While this case is not yet fully resolved, we learned the hard lesson that we may not, in any case, make a compromise in central security related parts of the platform, not even for a forseeable limited amount of time. All technical shortcuts come around in some way or another and may impact the mechanisms and security of the platform.
