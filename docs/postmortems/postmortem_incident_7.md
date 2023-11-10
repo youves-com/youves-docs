@@ -90,14 +90,14 @@ What steps were done to fix or mitigate the problem? Where are we at, currently?
 | Contact API provider     | mitigate     | djangobits     |DONE |
 | Alert biggest Liquidity providers to withdraw liquidity | mitigate | djangobits | DONE |
 | Contact the one exploiter who didn't sell his uXAU balance, propose resolution | mitigate | djangobits | DONE |
-| Analyze impact | mitigate | djangobits | ONGOING |
+| Analyze impact | mitigate | djangobits | DONE |
 | Fix API    | mitigate     | currencyapi     |DONE |
 | Improve oracle script | mitigate | florin | DONE |
 | Submit new oracle script | mitigate | keyholders | DONE |
-| Develop new improved oracle script | improve | florin | ONGOING |
-| Set up monitoring for price swings and 24/7 alerting | improve | florin | ONGOING |
-| Recover as many funds as possible | resolve | djangobits | ONGOING |
-| Redistribute recovered funds | resolve | djangobits | UPCOMING |
+| Develop new improved oracle script | improve | florin | DONE |
+| Set up monitoring for price swings and 24/7 alerting | improve | florin | DONE |
+| Recover as many funds as possible | resolve | djangobits | DONE |
+| Redistribute recovered funds | resolve | djangobits | ONGOING |
 
 
 ### Timeline:
