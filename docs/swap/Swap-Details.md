@@ -26,7 +26,7 @@ The double yield flat curves have the same swap mechanism as the flat curves but
 
 - Trading fees.
 - Interest rate payments.
-- Baking rewards (in the case of the yTEZ pool).
+- Baking rewards (if XTZ is one of the currencies involved).
 
 ### Double Yield Target Flat Curves (Yield Pools)
 
@@ -53,7 +53,7 @@ The table below is a breakdown of youves swap pairs
 |1| uUSD/USDt | 0.15% | Active | flat curve | No | No |
 |2| uUSD/uSDC.e  | 0.15% | Active | flat curve | No | No |
 |3| uUSD/wUSDC  | 0.15% | Active | flat curve | No | No |
-|4| uUSD/uBTC   | 0.35% | Active | target flat curve | Not yet | No |
+|4| uUSD/uBTC   | 0.35% | Active | target flat curve | No | No |
 |5| uUSD/kUSD   | 0.15% | Active | flat curve | No | No |
 |6| uUSD/USDtz  | 0.15% | Active | flat curve | No | No |
 |7| uUSD/uXAU   | 0.35% | Active | target flat curve | Yes | No |
@@ -65,7 +65,7 @@ The table below is a breakdown of youves swap pairs
 
 
 ### Fee Allocation
-For the swap pairs on youves, 0.15% is deducted as fees for all trades on the pair of which 50% of the fees go to the platform profits and 50% go to the liquidity providers.
+For the swap pairs on youves, 0.15% or 0.35% is deducted as fees for all trades on the pair of which 50% of the fees go to the platform profits and 50% go to the liquidity providers (in which case the fees just stay in the pool and can be claimed by removing liquidity).
 
 ## Liquidity Provision
 Any user can become a liquidity provider. 
@@ -73,7 +73,7 @@ Any user can become a liquidity provider.
 ### Adding Liquidity
 For each pair, a user can become a liquidty provider by adding the tokens of the first and the second asset exactly in the same proportion as they are in the liquidity pool at that instance. 
 
-### Liquidity Provision Simplification
+### Liquidity Provision Simplification (Single Side Liquidity Provision)
 This feature gives users the flexibility and ease of providing a single token of one side of an LP pair of a youves liquidity pool. youves performs a swap of the provided token for the second token of the LP pair and then adds liquidity for both tokens according to their ratio in the pool post trade.
 
 ### Removing Liquidity
