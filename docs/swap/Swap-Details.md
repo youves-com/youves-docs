@@ -12,11 +12,11 @@ There are four variants of the CFMM flat curve DEX on youves namely; flat curves
 The conventional flat-curves optimises swaps for closely related assets for example; uUSD/USDt, uXTZ/tez and sets the center of the curve at 1:1 for both tokens of the swap pair.
 
 ### Target Flat Curves
-The Target flat curve is quite different from the conventional ones. 
+The Target Flat Curve is different from the conventional ones. 
 
-In its design, the center of the flat curve aligns with a reference value obtained from an Oracle's price feed. One practical example of this can be seen in the uXAU/uUSD swap pair on youves DEX with the reference price feed representing the value of 1 troy ounce of Gold.
+In its design, the center of the flat curve aligns with a reference value obtained from an oracle's price feed. One practical example of this can be seen in the uXAU/uUSD swap pair on youves DEX with the reference price feed representing the value of 1 troy ounce of Gold.
 
-The off-chain price feed fetched by the target flat curves are powered by [Acurast](https://acurast.com/), a secure, trustless, and verifiable Oracle source.
+The off-chain price feeds fetched by the target flat curves are powered by [Acurast](https://acurast.com/), a secure, trustless, and verifiable oracle solution.
 
 ### Double Yield Flat Curves (Yield Pools)
 
@@ -30,15 +30,11 @@ The double yield flat curves have the same swap mechanism as the flat curves but
 
 ### Double Yield Target Flat Curves (Yield Pools)
 
-The double yield target flat curves have the same swap mechanism as the target flat curves but receive additional rewards as stated below:
-
-- Trading fees.
-- Interest rate payments.
-
+The double yield target flat curves are a combination of Target Flat Curve and Double Yield Flat Curves. These Target Flat Curves do also receive inetrest rate payments and trading fees and (if applicable) baking rewards.
 
 ## Pairs (External DEXes)
 
-For convenience the youves swap frontend also offers trading for pairs, which are not on the youves backend. This includes for example the uUSD/YOU pair on [Plenty](https://app.plenty.network/). The table below gives a summary of swap pairs on youves powered by external DEXes.
+For convenience the youves swap frontend also offers trading for pairs, which are not implemented in youves smart contracts. This includes for example the uUSD/YOU pair on [Plenty](https://app.plenty.network/). The table below gives a summary of swap pairs on youves powered by external DEXes.
 
 |#|Pair|Status | DEX |
 |:---|:---|:---|:---|
@@ -77,5 +73,5 @@ For each pair, a user can become a liquidty provider by adding the tokens of the
 This feature gives users the flexibility and ease of providing a single token of one side of an LP pair of a youves liquidity pool. youves performs a swap of the provided token for the second token of the LP pair and then adds liquidity for both tokens according to their ratio in the pool post trade.
 
 ### Removing Liquidity
-At any point in time a liquidity provider can remove its share of liquidity from the Swap feature. The proportion of the two assets may be different than what was initially put in. 
+At any point in time a liquidity provider can remove its share of liquidity from a youves dex. The proportion of the two assets may be different than what was initially put in. 
 
