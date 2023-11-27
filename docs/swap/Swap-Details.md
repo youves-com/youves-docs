@@ -9,12 +9,12 @@ There are four variants of the CFMM flat curve DEX on youves namely; flat curves
 
 ### Flat Curves
 <img alt="utility curve" src={useBaseUrl("/img/curve_comparison.svg")} />
-The conventional flat-curves optimises swaps for closely related assets for example; uUSD:USDt, uXTZ:tez and sets the center of the curve at 1:1 for both tokens of the swap pair.
+The conventional flat-curves optimises swaps for closely related assets for example; uUSD/USDt, uXTZ/tez and sets the center of the curve at 1:1 for both tokens of the swap pair.
 
 ### Target Flat Curves
 The Target flat curve is quite different from the conventional ones. 
 
-In its design, the center of the flat curve aligns with a reference value obtained from an Oracle's price feed. One practical example of this can be seen in the uXAU<>uUSD swap pair on youves DEX with the reference price feed representing the value of 1 troy ounce of Gold.
+In its design, the center of the flat curve aligns with a reference value obtained from an Oracle's price feed. One practical example of this can be seen in the uXAU/uUSD swap pair on youves DEX with the reference price feed representing the value of 1 troy ounce of Gold.
 
 The off-chain price feed fetched by the target flat curves are powered by [Acurast](https://acurast.com/), a secure, trustless, and verifiable Oracle source.
 
