@@ -8,7 +8,8 @@ import useBaseUrl from "@docusaurus/useBaseUrl";
 There are four variants of the CFMM flat curve DEX on youves namely; flat curves, target flat curves, double yield flat curves, and the double yield target flat curves.
 
 ### Flat Curves
-<img alt="utility curve" src={useBaseUrl("/img/curve_comparison.svg")} /><br><br>
+<img alt="utility curve" src={useBaseUrl("/img/curve_comparison.svg")} />
+
 The conventional flat-curves optimises swaps for closely related assets for example; uUSD/USDt, uXTZ/tez and sets the center of the curve at 1:1 for both tokens of the swap pair.
 
 ### Target Flat Curves
