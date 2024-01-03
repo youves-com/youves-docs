@@ -68,9 +68,9 @@ title: Smart Contracts
 | USDC.e / uUSD | [KT1NgbaaYhtXh3MwJoYYxrrKUwG3RX5LYVL6](https://better-call.dev/mainnet/KT1NgbaaYhtXh3MwJoYYxrrKUwG3RX5LYVL6/storage) | mainnet,active |
 | uBTC / wBTC.e | [KT1CkpDuwCFrnoqTam6upYiPBiFNsSEVbBei](https://better-call.dev/mainnet/KT1CkpDuwCFrnoqTam6upYiPBiFNsSEVbBei/storage) | mainnet,active |
 | uxtz / tez V1 | [KT1WgguedKZWucrdRKQXaRECEPMZennaVPck](https://better-call.dev/mainnet/KT1WgguedKZWucrdRKQXaRECEPMZennaVPck/storage) | mainnet,legacy |
-| uxtz / tez with rewards V2 (yyXTZ)| [KT1Vc1jG85EHH9SLqWCpH2DdtTtnCnCHor55](https://better-call.dev/mainnet/KT1Vc1jG85EHH9SLqWCpH2DdtTtnCnCHor55/storage) | ghostnet,active |
-| uxtz / tez with rewards V3 (yyXTZ)| [KT1BFXgczFte2zftCTg7tL6Qk2capsFg6UFS](https://better-call.dev/mainnet/KT1BFXgczFte2zftCTg7tL6Qk2capsFg6UFS/storage) | mainnet,legacy |
-| uxtz / tez with rewards (yXTZ)*| [KT1SPUvH5khHtirTEVeECiKrnh4FFXxWZ6ui](https://better-call.dev/mainnet/KT1SPUvH5khHtirTEVeECiKrnh4FFXxWZ6ui/storage) | mainnet,active |
+| uxtz / tez with rewards ghost (yyXTZ)| [KT1Vc1jG85EHH9SLqWCpH2DdtTtnCnCHor55](https://better-call.dev/mainnet/KT1Vc1jG85EHH9SLqWCpH2DdtTtnCnCHor55/storage) | ghostnet,active |
+| uxtz / tez with rewards V2 (yyXTZ)| [KT1BFXgczFte2zftCTg7tL6Qk2capsFg6UFS](https://better-call.dev/mainnet/KT1BFXgczFte2zftCTg7tL6Qk2capsFg6UFS/storage) | mainnet,legacy |
+| uxtz / tez with rewards V3 (yXTZ)*| [KT1SPUvH5khHtirTEVeECiKrnh4FFXxWZ6ui](https://better-call.dev/mainnet/KT1SPUvH5khHtirTEVeECiKrnh4FFXxWZ6ui/storage) | mainnet,active |
 | uxau / uusd target flat curve| [KT1Ad5yJzoiRRdMJPvhJiPJ7Cq8WbJnCS7bg](https://better-call.dev/mainnet/KT1Ad5yJzoiRRdMJPvhJiPJ7Cq8WbJnCS7bg/storage) | mainnet,active |
 | ubtc / uusd target flat curve| [KT1STLQKxiRtAh1e7DZhu1xUTAJ7KLpV9Rru](https://better-call.dev/mainnet/KT1STLQKxiRtAh1e7DZhu1xUTAJ7KLpV9Rru/storage) | mainnet,active |
 
