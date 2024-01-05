@@ -37,13 +37,17 @@ The `reward_weight` expresses a percentage of rewards to which a user is entitle
 When commiting a stake, the initial `reward_weight` of the stake is set as the following:
 <br/><br/>
 
-$$ rewardWeight = {selectedCooldownDuration \over maxCooldownDuration} * stakedAmount $$
+$$
+rewardWeight = {selectedCooldownDuration \over maxCooldownDuration} * stakedAmount 
+$$
 
 <br/>
 
 Here's an example:<br/><br/>
 
-$$ {38'707'200s \over 77'414'400s} * 1000  = 500$$ 
+$$
+{38'707'200s \over 77'414'400s} * 1000  = 500
+$$ 
 
 <br/><br/>
 This user staked 1000 YOU tokens and selected half of the maximum cooldown period (38'707'200 seconds or 448 days) as commitment. Consequently, this stake's `reward_weight` is set to 500, which is 50% of the maximum possible reward weight for this fresh stake of 1000 YOUs. Same applies to this stake's `bailout_weight`, it's also set to 500.
