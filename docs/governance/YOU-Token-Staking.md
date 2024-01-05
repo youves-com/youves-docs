@@ -68,7 +68,7 @@ The allocation of vote weight follows a binary logaritmic curve (log<sub>2</sub>
 
 Mapped to 32 epochs, this results in the following `stake_weight` and `reward_weight` percentages per epoch, depending on the selected cooldown period:
 
-
+<img alt="YOU Staking Weights" src={useBaseUrl("/img/you_staking_vote_and_reward_weights.png")} />
 *(click to enlarge)*
 
 
