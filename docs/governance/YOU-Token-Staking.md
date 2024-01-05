@@ -1,4 +1,8 @@
-# YOU Staking Pool (DRAFT)
+---
+title: YOU Staking Pool (DRAFT)
+---
+import useBaseUrl from "@docusaurus/useBaseUrl";
+
 
 Please note: This draft describes the YOU Staking Pool V3. It's implementation is subject to a DAO vote.
 
