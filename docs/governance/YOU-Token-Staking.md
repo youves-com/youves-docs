@@ -37,17 +37,17 @@ The `reward_weight` expresses a percentage of rewards to which a user is entitle
 When commiting a stake, the initial `reward_weight` of the stake is set as the following:
 <br/><br/>
 
-$$
-rewardWeight = {selectedCooldownDuration \over maxCooldownDuration} * stakedAmount 
-$$
+```python    
+rewardWeight = (selectedCooldownDuration / maxCooldownDuration) * stakedAmount 
+```
 
 <br/>
 
 Here's an example:<br/><br/>
 
-$$
-{38'707'200s \over 77'414'400s} * 1000  = 500
-$$ 
+```python  
+(38'707'200s / 77'414'400s) * 1000  = 500
+```
 
 <br/><br/>
 This user staked 1000 YOU tokens and selected half of the maximum cooldown period (38'707'200 seconds or 448 days) as commitment. Consequently, this stake's `reward_weight` is set to 500, which is 50% of the maximum possible reward weight for this fresh stake of 1000 YOUs. Same applies to this stake's `bailout_weight`, it's also set to 500.
@@ -87,9 +87,9 @@ Users will be able to chose any cooldown period, but the smart contract will ass
 In order to determine the the voting power of a stake, this `stake_weight` is applied to the users stake. A stakes voting power (number of votes) is calculated like this:
 
 <br/><br/>
-
-$$ votes = {(initialStake + accumulatedRewards - accumulatedBailouts) * voteWeightPercentage}$$
-
+```python  
+votes = (initialStake + accumulatedRewards - accumulatedBailouts) * voteWeightPercentage
+```
 <br/><br/>
 
 #### 3. The Bailout Weight (expressed as `bailout_weight`)
@@ -139,9 +139,9 @@ Once a cooldown period on a stake has started and is running, a user can always 
 Once the cooldown period ended, the stake continues to earn rewards as if it still was in the cooldown, but a user can and should withdraw his stake now. By withdrawing, the user will recover the amount of YOU he is currently entitled to. In order to calculate a users stake, the contract calculates the following:
 
 <br/><br/>
-
-$$ withdrawalAmount = {initialStake + accumulatedRewards - accumulatedBailouts}$$
-
+```python
+withdrawalAmount = initialStake + accumulatedRewards - accumulatedBailouts
+```
 <br/><br/>
 
 Users should be aware that accumulated bailouts will lower the withdrawal amount, while accumulated rewards will increase the withdrawal amount.
