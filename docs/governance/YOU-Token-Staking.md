@@ -7,10 +7,10 @@ import useBaseUrl from "@docusaurus/useBaseUrl";
 Please note: This draft describes the YOU Staking Pool V3. It's implementation is subject to a DAO vote.
 
 ## Staking YOU tokens
-Holders of YOU tokens, the youves governance tokens, can choose to stake their tokens. Staking means locking these tokens for a certain period of time. Staking YOU tokens comes with two benefits for the staking users:
+Holders of YOU tokens, the youves governance tokens, can choose to stake their tokens in the YOU staking pool. Staking means locking these tokens for a certain period of time. Staking YOU tokens comes with two benefits for the staking users:
 
 - YOU stakes can participate in the youves governance process
-- YOU stakes accrue platform rewards from fees and interest rate payments
+- YOU stakes accrue platform rewards from fees and interest rate payments. 
 
 
 
@@ -169,6 +169,25 @@ Let's dive into a possible bailout scenario to illustrate how the bailout could 
 
 As the V3 Staking Pool allows to have multiple administrators, the youves keyholders will retain administrative rights at the beginning. This would allow the keyholders to enforce a bailout at any time, even if the YOU stakers voted against it. Of course, such an overruling of a governance vote would essentially turn governance itself into a farce, but it is important to know that the possibility exists. The community could still decide to remove the keyholders from the list of admins.
 
-## DAO Contract V2
+### Stakes
+In order to be able to flexibly manage one's YOU stake, the unified staking pool allows to create multiple stakes with different cooldown periods which can be claimed independently. 
+
+### Rewards and YOU buybacks
+
+YOU stakers may claim a share of the platform staking rewards in proportion to their share of the staking pool and the selected cooldown period for their stake. Each second the platform [staking rewards](/platformOverview/PlatformOverview-Revenues) are allocated to the holders of staked governance tokens. The YOU staking pool will pay rewards in YOU tokens that are purchased on the markets by swapping revenues from individual tracker tokens, as long as the market impact of trading is not too big and the pegs of the tracker tokens hold. These rewards are collected on a collector contract, swapped to YOU tokens and forwarded to the YOU staking pool. 
+
+1. Tracker and other involved token rewards (interest rate payments, trading fees, minting fees etc.) are collected on a collector contract with predefined ability to swap tokens on specific dexes
+3. Four times a day, a new five minute trading window will start. 
+4. During 12 hours before the beginning of each trading window, the following aggregate values are observed:
+     - The median of hourly values of the observed pair. 
+5. Based on the information, the platform aims to swap the accumulated staking reward share amounts on each tracker token address against YOU tokens on an exchange. This includes uUSD, uDEFI, uBTC and any potential other tracker tokens and also the fee earnings for the flat-curve DEX. For each token this trading will be done as long as the both of the following conditions are fulfilled:
+     - The specific tracker token is no more than 2% off its soft peg.
+     - The token price did not move by more than 5% vs. the observed median.
+6. If the full amount on an address of a specific tracker token cannot be swapped without violating the above condition, then only a fraction of the specific tracker token will be swapped up until the point where the condition starts to be breached.
+7. Any remaining tracker tokens that cannot be swapped will be retained on the address until the next trading window. 
+8. YOU tokens acquired by the contract forwarded the YOU staking contract as rewards.
+9. YOU token holders that decide to unstake their YOU holdings at any point in time will receive the swapped YOU tokens which were allocated to their YOU holdings, subject to the conditions of participation.
+
+### DAO Contract V2
 
 The YOU Staking Contract V3 is deployed with a specific DAO contract. 
