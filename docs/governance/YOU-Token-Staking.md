@@ -87,6 +87,7 @@ Users will be able to chose any cooldown period, but the smart contract will ass
 In order to determine the the voting power of a stake, this `stake_weight` is applied to the users stake. A stakes voting power (number of votes) is calculated like this:
 
 <br/><br/>
+
 ```python  
 votes = (initialStake + accumulatedRewards - accumulatedBailouts) * voteWeightPercentage
 ```
@@ -139,6 +140,7 @@ Once a cooldown period on a stake has started and is running, a user can always 
 Once the cooldown period ended, the stake continues to earn rewards as if it still was in the cooldown, but a user can and should withdraw his stake now. By withdrawing, the user will recover the amount of YOU he is currently entitled to. In order to calculate a users stake, the contract calculates the following:
 
 <br/><br/>
+
 ```python
 withdrawalAmount = initialStake + accumulatedRewards - accumulatedBailouts
 ```
