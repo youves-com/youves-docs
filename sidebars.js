@@ -164,6 +164,7 @@ module.exports = {
         "governance/Governance-Token",
         //"governance/Governance-Token-Examples",
         "governance/Staking-Stability-Mechanism",
+        "governance/YOU-Token-Staking",
         "governance/Governance-Mechanism",
       ],
       collapsed: true,
