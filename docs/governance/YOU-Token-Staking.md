@@ -172,7 +172,7 @@ Let's dive into a possible bailout scenario to illustrate how the bailout could 
 As the V3 Staking Pool allows to have multiple administrators, the youves keyholders will retain administrative rights at the beginning. This would allow the keyholders to enforce a bailout at any time, even if the YOU stakers voted against it. Of course, such an overruling of a governance vote would essentially turn governance itself into a farce, but it is important to know that the possibility exists. The community could still decide to remove the keyholders from the list of admins.
 
 ### Stakes
-In order to be able to flexibly manage one's YOU stake, the unified staking pool allows to create multiple stakes with different cooldown periods which can be claimed independently. 
+In order to be able to flexibly manage the YOU stakes, the unified staking pool allows to create multiple stakes with different cooldown periods which can be claimed independently. Users can vote with all of their stakes, independent of number, size or chosen parameters.
 
 ### Rewards and YOU buybacks
 
