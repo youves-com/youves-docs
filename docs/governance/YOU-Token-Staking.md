@@ -31,13 +31,13 @@ Since the cooldown period serves as a means to express the staker's **long term 
 The `reward_weight` expresses a percentage of rewards to which a user is entitled, relative to the rewards they would receive if they selected the maximum length of the cooldown period. 
 
 When commiting a stake, the initial `reward_weight` of the stake is set as the following:
-<br><br>
+<br/><br/>
 
 $$ rewardWeight = {selectedCooldownDuration \over maxCooldownDuration} * stakedAmount $$
 
-<br>
+<br/>
 
-Here's an example:<br><br>
+Here's an example:<br/><br/>
 
 $$ {38'707'200s \over 77'414'400s} * 1000  = 500$$ 
 
@@ -78,11 +78,11 @@ Users will be able to chose any cooldown period, but the smart contract will ass
 
 In order to determine the the voting power of a stake, this `stake_weight` is applied to the users stake. A stakes voting power (number of votes) is calculated like this:
 
-<br><br>
+<br/><br/>
 
 $$ votes = {(initialStake + accumulatedRewards - accumulatedBailouts) * voteWeightPercentage}$$
 
-<br><br>
+<br/><br/>
 
 #### 3. The Bailout Weight (expressed as `bailout_weight`)
 
@@ -130,11 +130,11 @@ Once a cooldown period on a stake has started and is running, a user can always 
 
 Once the cooldown period ended, the stake continues to earn rewards as if it still was in the cooldown, but a user can and should withdraw his stake now. By withdrawing, the user will recover the amount of YOU he is currently entitled to. In order to calculate a users stake, the contract calculates the following:
 
-<br><br>
+<br/><br/>
 
 $$ withdrawalAmount = {initialStake + accumulatedRewards - accumulatedBailouts}$$
 
-<br><br>
+<br/><br/>
 
 Users should be aware that accumulated bailouts will lower the withdrawal amount, while accumulated rewards will increase the withdrawal amount.
 
