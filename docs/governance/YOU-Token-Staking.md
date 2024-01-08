@@ -23,11 +23,11 @@ The YOU Staking Pool V3 supersedes its predecessor, the YOU Staking Pool V2, whi
 
 When users opt to stake their YOU tokens using the V3 contract, they **choose a cooldown period**. The Cooldown Period represents the duration during which their tokens **remain locked** after initiating a transaction to unstake them from the V3 pool. The cooldown period is a countdown that starts when the entrypoint `enter_cooldown`is called on the YOU Staking Contract V3. The maximum selectable length of the cooldown period is 32 epochs of 28 days each, in total 896 days or roughly 2.5 years. Users have the flexibility to select a cooldown period anywhere between 0 and a maximum 77'414'400 seconds (896 days). 
 
-**By choosing a cooldown period for their stakes, users commit their long term support to the platform**. Consequently, depending of the chosen cooldown period, users will receive more rewards and bigger vote weights than other stakers, who selected shorter cooldown periods. Users can have more than one stake and assign different cooldown periods to them. So a user could decide to stake some of the YOU tokens for a long term, whily choosing a short cooldown period for another stake.
+**By choosing a cooldown period for their stakes, users commit their long term support to the platform**. Consequently, depending of the chosen cooldown period, users will receive more rewards and bigger vote weights than other stakers, who selected shorter cooldown periods. Users can have more than one stake and assign different cooldown periods to them. So a user could decide to stake some of the YOU tokens for a long term, while choosing a short cooldown period for another stake.
 
 ### Factors influenced by the chosen Cooldown Period lenght
 
-Since the cooldown period serves as a means to express the staker's **long term commitment** to the platform, the selected length of this the cooldown period significantly influences three crucial factors or weights which are applied to the users stake:
+Since the cooldown period serves as a means to express the staker's **long term commitment** to the platform, the selected length of the cooldown period significantly influences three crucial factors or weights which are applied to the users stake:
 
 
 #### 1. The Reward Weight (expressed as `reward_weight`)
