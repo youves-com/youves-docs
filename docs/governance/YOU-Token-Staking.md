@@ -60,7 +60,7 @@ On the new YOU staking contract a stake's Reward Weight is tracked as the `rewar
 
 #### 2. The Governance Vote Weight (expressed as `stake_weight`)
 
-Similar to the Reward Weight, the user's Governance Vote Weight will be determined which is expressed as , expressed as `stake_weight` on the contract. But instead of a linear distribution, a logaritmic curve is used to determine the vote weight of a stake, dependent of the chosen cooldown period. The longer the selected cooldown period, the bigger a user's vote weight. The bigger a users vote weight, the more his votes count in a youves governance vote.
+Similar to the Reward Weight, the user's Governance Vote Weight will be determined which is expressed as , `stake_weight` on the contract. But instead of a linear distribution, a logaritmic curve is used to determine the vote weight of a stake, dependent on the chosen cooldown period. The longer the selected cooldown period, the bigger a user's vote weight. The bigger a users vote weight, the more his votes count in a youves governance vote.
 
 The allocation of vote weight follows a binary logaritmic curve (log<sub>2</sub> n) which is segmented in 32 epochs of 28 days each. Each epoch has a certain vote weight assigned, derived from the logarithmic curve. 
 
