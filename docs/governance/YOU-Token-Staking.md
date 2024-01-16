@@ -80,7 +80,7 @@ Mapped to 32 epochs, this results in the following `stake_weight` and `reward_we
 *(click to enlarge)*
 
 
-For the example user from above, who selected half of the maximum cooldown period as his commitment lenght, the stake_weight would be 4. This equals 80% of the maximum vote weight.
+For the example user from above, who selected half of the maximum cooldown period as his commitment length, the stake_weight would be 4. This equals 80% of the maximum vote weight.
 
 Users will be able to chose any cooldown period, but the smart contract will assign it to the epoch this cooldown period falls in.
 
@@ -95,7 +95,7 @@ votes = (initialStake + accumulatedRewards - accumulatedBailouts) * voteWeightPe
 
 #### 3. The Bailout Weight (expressed as `bailout_weight`)
 
-As the governance participants are also responsible to choose a strategy by voting for contract developments and contract parameter changes, they are also the ones who will be held accountable for decisions wich could lead to a bad debt situation. With great power comes great responsibility.
+As the governance participants are also responsible to choose a strategy by voting for contract developments and contract parameter changes, they are also the ones who will be held accountable for decisions which could lead to a bad debt situation. With great power comes great responsibility.
 
 This responsibility comes in the form of the Bailout Weight (`bailout_weight`) which defines the relative size of a users share to cover a bailout of a bad debt position. The longer the selected Cooldown Period, the bigger the Bailout Weight of that stake. Or in other words, the more influence a stake has on a vote, the bigger the stake's commitment to contribute to a bailout of bad debt. 
 
@@ -105,7 +105,7 @@ The Bailout Weight is stored in the `bailout_weight` value of a stake.
 
 Let's have a brief look at a possible bad debt scenario in order to understand what could lead to a bailout: 
 
-Let's assume the governance participants decide to set very low collateralization parameters for minters on a certain engine or smart contract. In an event, where the collateral of a vault would rapidly and massively devalue against the minted synthetic asset, it might become unprofitable for liquidators to liquidate a undercollaterlized vault: they could get less collateral value out, than they need to provide synthetic asset value to reduce the minter's outstanding debt. 
+Let's assume the governance participants decide to set very low collateralization parameters for minters on a certain engine or smart contract. In an event, where the collateral of a vault would rapidly and massively devalue against the minted synthetic asset, it might become unprofitable for liquidators to liquidate an undercollaterlized vault: they could get less collateral value out, than they need to provide synthetic asset value to reduce the minter's outstanding debt. 
 
 A vault which is undercollateralized, but won't be liquidated, can be characterized as **bad debt**. If bad debt stays unresolved on the platform for a longer time, it will have direct consequences on the peg of the synthetic asset in which bad debt exists. The synthetic asset will devalue against the asset it tracks, essentially impacting the platforms stability in a negative way.
 
@@ -148,7 +148,7 @@ withdrawalAmount = initialStake + accumulatedRewards - accumulatedBailouts
 
 Users should be aware that accumulated bailouts will lower the withdrawal amount, while accumulated rewards will increase the withdrawal amount.
 
-Users need to withdraw their stake within the timespan defined in `max_withdraw_delay`, otherwise the risk to loose a part of their stake and rewards:
+Users need to withdraw their stake within the timespan defined in `max_withdraw_delay`, otherwise they risk to loose a part of their stake and rewards:
 
 #### Kickout
 
@@ -158,7 +158,7 @@ This means users need to observe the cooldown period and withdraw actively in or
 
 ### The Bailout process
 
-In the case the platform accrues bad debt, as outlined above, anyone can propose a bailout via a youves governance vote. Therefore, the new V3 pool comes with a `bailout` entrypoint that accepts a lambda. This way, the pool allows for several ways a bailout could happen.
+In a case where the platform accrues bad debt, as outlined above, anyone can propose a bailout via a youves governance vote. Therefore, the new V3 pool comes with a `bailout` entrypoint that accepts a lambda. This way, the pool allows for several ways a bailout could happen.
 
 Let's dive into a possible bailout scenario to illustrate how the bailout could be used: A vault in the uUSD with tez collateral has accrued bad debt and is in a state where liquidation is not profitable anymore. We assume that no liquidator would liquidate this vault under the current circumstances. Youves contributors can now create a governance proposal with a lambda that would call the `bailout` entrypoint submitting a lambda which would:
 
