@@ -155,6 +155,7 @@ The Youves Operations multisig is a 2/3 multisig wallet, controlled by youves co
 |1:1|1:1 Oracle|[KT1PuCU5UAoaX2Hjcns2SEmJWBC34tfLjzaS](https://better-call.dev/mainnet/KT1PuCU5UAoaX2Hjcns2SEmJWBC34tfLjzaS)|yes|
 |BTCXTZ|Proxy oracle|[KT1TSwSAU1qUyRFYBv6ix5YzqLBparxJ3FAk](https://better-call.dev/mainnet/KT1TSwSAU1qUyRFYBv6ix5YzqLBparxJ3FAk)|yes|
 |*BTCUSD|Proxy Oracle|[KT1CUrtJYbZvgTJ9dcBowVZxFQVRHFM6UyiA](https://better-call.dev/mainnet/KT1CUrtJYbZvgTJ9dcBowVZxFQVRHFM6UyiA)|no|
+|Multi|On Dmeand Oracle|[KT199q9znUXy9L7zcY2SYPNEtDpu5EnxP1VN](https://better-call.dev/mainnet/KT199q9znUXy9L7zcY2SYPNEtDpu5EnxP1VN)|yes|
 
 
 \* Added since last update
