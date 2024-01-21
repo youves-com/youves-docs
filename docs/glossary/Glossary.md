@@ -19,7 +19,7 @@
   <tr id="gasandstorage"><td>gas and storage</td><td>Transaction cost and storage cost on a blockchain, here on Tezos.</td></tr>
   <tr id="mint"><td>mint, minter</td><td>The act of creating synthetic assets, a person opening a vault and minting synthetic assets.</td></tr>
   <tr id="multisig"><td>multisig, multisignature</td><td>Multisignature (multi-signature) is a digital signature scheme which allows a group of users to sign a single document. Typically, a multisignature algorithm produces a joint signature that is more compact than a collection of distinct signatures from all users.</td></tr>
-  <tr id="noncustodial"><td>non-custodial</td><td>No custodian involved. The control is fully in the hands of the user (or the woner of the private keys)</td></tr>
+  <tr id="noncustodial"><td>non-custodial</td><td>No custodian involved. The control is fully in the hands of the user (or the owner of the private keys)</td></tr>
   <tr id="oracle"><td>oracle</td><td>Third party or decentralized data feed services that provide external data, in our case price feeds.</td></tr>
   <tr id="perpetual"><td>perpetual</td><td>never ending, without a defined maturity date.</td></tr>
   <tr id="platform"><td>platform</td><td>youves or the platform, a non-custodial and decentralised software built on Tezos and owned by its users.</td></tr>
