@@ -185,7 +185,6 @@ module.exports = {
       ],
       collapsed: true,
     },
-
     "glossary/Glossary",
     "smartContracts/smartcontracts",
     "oracles/processors",
