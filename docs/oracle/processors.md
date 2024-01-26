@@ -6,7 +6,7 @@ title: Processors
 
 | pubkeyhash    | pubkey |p2pk| who | where|missing execs|sends price|
 | -------- | ------- |-|-------- | ------- |-----|----|
-|---|0x03f0c820e9d2ae66c7c812b64af9d400fc9893d6ea136f9dcda1a85dbf69c0f763|p2pk68Lx1WoPPwusNJyv48EJJaupRgjF92M9oSf1GTbYYwdUGo1wNZ6|db|ff,ch|no||
+|------------------------------------------------|0x03f0c820e9d2ae66c7c812b64af9d400fc9893d6ea136f9dcda1a85dbf69c0f763|p2pk68Lx1WoPPwusNJyv48EJJaupRgjF92M9oSf1GTbYYwdUGo1wNZ6|db|ff,ch|no|°|
 |5HbgYwFLDKSjJZncjX1wiUEVtdfMUYAdEaXSD6fd8sK8mXjD|0x03856b9e7dc6177a3b4726b794fd8c7e60920d5532a8caacc21c1b90e37c6c1762|p2pk67XfcCYszt786Q4g9Doq1U21ErQMgNxxwXEgnUmW1oybHGXHzfL|db|ff,ch|no||
 |5EJUZDxF36htNuN2KEmaAJpbQAenrZ4iAoLngMffpcEHb4ko|0x0277448f2208577fd423a711721a668fea6d9a217a51b9deb948b71e84905a6231|p2pk65UgvU8PU3wVqTgoseqLMUqr8yda9rTXrhG948Sn3CQynKz5WY3|db|ff,ch|no|°|
 |5FaJKuMaWNSeG2gYqQr3cqhec8ZiwpamMCFQYm9tL2VN9t53|0x02ff6ff9fe9c8715d4a930c5c5684888f2f8e956334718d7867cdfbe02cff52f5b|p2pk66WfC7FVjxcktEaPtD1iwcsvPdxx9wdqXNWrL67JzDirVfo19KZ|ck|zrh,ch|yes 1/3 only||
