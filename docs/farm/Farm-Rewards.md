@@ -10,10 +10,9 @@ The below table shows the ongoing rewards for the active youves farms. All curre
 |Pair|Exchange|Reward|
 |-|-|-|
 |uUSD/USDt|Youves Swap|60 YOU per day|
-|uUSD|USDC.e|25 YOU per day|
-|uUSD|uBTC|35 YOU per day|
-|uUSD|kUSD|10 YOU per day|
-|uXTZ|XTZ|only baking fees will be swapped to YOU, variable. No additional YOU incentives from the treasury.|
+|uUSD|uBTC|10 YOU per day|
+|uUSD/uXAU|20 YOU per day|
+
 
 The reward amounts can change over time. Specifically the YOU reward will most likely change any date of a [halving of the YOU tokens](/governance/Governance-Token#available-you-tokens).
 
