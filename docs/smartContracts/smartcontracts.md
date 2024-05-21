@@ -51,7 +51,8 @@ title: Smart Contracts
 ## Youves Staking Pool contracts
 | Staking Pool | Mainnet contract | active/legacy/test |
 |--------------|------------------|--------------------|
-| unified staking | [KT1UZcNDxTdkn33Xx5HRkqQoZedc3mEs11yV](https://better-call.dev/mainnet/KT1UZcNDxTdkn33Xx5HRkqQoZedc3mEs11yV/storage) | active |
+| YOU staking / Commitment pool) | [KT1ENJfVK98HTRfxjFKPqu1R7tFwXVjmLAo2](https://better-call.dev/mainnet/KT1ENJfVK98HTRfxjFKPqu1R7tFwXVjmLAo2/storage) | active |
+| unified staking (legacy) | [KT1UZcNDxTdkn33Xx5HRkqQoZedc3mEs11yV](https://better-call.dev/mainnet/KT1UZcNDxTdkn33Xx5HRkqQoZedc3mEs11yV/storage) | inactive |
 | ubtc staking | [KT19bkpis4NSDnt6efuh65vYxMaMHBoKoLEw](https://better-call.dev/mainnet/KT19bkpis4NSDnt6efuh65vYxMaMHBoKoLEw/storage) | legacy |
 | uusd staking | [KT1Lz5S39TMHEA7izhQn8Z1mQoddm6v1jTwH](https://better-call.dev/mainnet/KT1Lz5S39TMHEA7izhQn8Z1mQoddm6v1jTwH/storage) | legacy |
 | unified staking test mainnet | [KT1XUwJ7vRJaZRx3PuYbKxvmHmshZ5qFX3tM](https://better-call.dev/mainnet/KT1XUwJ7vRJaZRx3PuYbKxvmHmshZ5qFX3tM/storage) | test |
@@ -110,13 +111,15 @@ title: Smart Contracts
 ## Helpers / Proxies
 | Description | mainnet contract | active/inactive |
 |-----------------|------------------|-----------------|
-| Proxy for Unified Staking rewards | [KT1EhQsrb7f5rHWBE9MizBtS5wmAw3F8USxB](https://better-call.dev/mainnet/KT1EhQsrb7f5rHWBE9MizBtS5wmAw3F8USxB/storage) | active |
-| New Proxy for Unified Staking rewards | [KT1KXvsh7vnPUkBj1oG1E3LUoFnKHsf7Wixo](https://better-call.dev/mainnet/KT1KXvsh7vnPUkBj1oG1E3LUoFnKHsf7Wixo/storage) | inactive |
+| Reward Collector / Proxy for staking rewards | [KT1FPmpucXoiX7ZLahj1V1E5tRah1XvcnkZB](https://better-call.dev/mainnet/KT1FPmpucXoiX7ZLahj1V1E5tRah1XvcnkZB/storage) | active |
+| Reward Collector / Proxy for Unified Staking rewards | [KT1EhQsrb7f5rHWBE9MizBtS5wmAw3F8USxB](https://better-call.dev/mainnet/KT1EhQsrb7f5rHWBE9MizBtS5wmAw3F8USxB/storage) | inactive |
+| New Proxy / Reward Collector for Unified Staking rewards | [KT1KXvsh7vnPUkBj1oG1E3LUoFnKHsf7Wixo](https://better-call.dev/mainnet/KT1KXvsh7vnPUkBj1oG1E3LUoFnKHsf7Wixo/storage) | inactive |
 
 ## DAO
 | Description | contract | active/inactive |
 |-----------------|------------------|-----------------|
-| youves DAO | [KT1C3T98TqCm38cHPauZ4SopkQ4torCsxgab](https://better-call.dev/mainnet/KT1C3T98TqCm38cHPauZ4SopkQ4torCsxgab/storage) | active |
+| youves DAO V2 | [KT1T3BFEu9WSQyRuV9Fyd7SqTU4rW3ptJ3NN](https://better-call.dev/mainnet/KT1T3BFEu9WSQyRuV9Fyd7SqTU4rW3ptJ3NN/storage) | inactive |
+| youves DAO V1 | [KT1C3T98TqCm38cHPauZ4SopkQ4torCsxgab](https://better-call.dev/mainnet/KT1C3T98TqCm38cHPauZ4SopkQ4torCsxgab/storage) | inactive |
 
 ## youves Keyholder Multisig
 | Description | contract | active/inactive |
