@@ -80,8 +80,9 @@ title: Smart Contracts
 | LP pair | mainnet contract | active/legacy |
 |---------|------------------|---------------|
 | uusd/usdt | [KT1USKq4gHFVs7WJSVsqKn8j8P4tmqZcgSbd](https://better-call.dev/mainnet/KT1USKq4gHFVs7WJSVsqKn8j8P4tmqZcgSbd/storage) | active |
-| *uxau/uusd | [KT1QtZLMqTKh3Q55Yhu8SZHApKnJ2Bz9bBWU](https://better-call.dev/mainnet/KT1QtZLMqTKh3Q55Yhu8SZHApKnJ2Bz9bBWU/storage) | active |
-| *uusd/ubtc | [KT1At1kk3y6a6UGHjZnAg6xeh3RgFbXNEJ4V](https://better-call.dev/mainnet/KT1At1kk3y6a6UGHjZnAg6xeh3RgFbXNEJ4V/storage) | active |
+| uxau/uusd | [KT1QtZLMqTKh3Q55Yhu8SZHApKnJ2Bz9bBWU](https://better-call.dev/mainnet/KT1QtZLMqTKh3Q55Yhu8SZHApKnJ2Bz9bBWU/storage) | active |
+| uusd/ubtc | [KT1At1kk3y6a6UGHjZnAg6xeh3RgFbXNEJ4V](https://better-call.dev/mainnet/KT1At1kk3y6a6UGHjZnAg6xeh3RgFbXNEJ4V/storage) | active |
+| usdt/tez | [KT1T8xsBYsGUyCByKzDYzGsDThdYeDbXHbyQ](https://better-call.dev/mainnet/KT1T8xsBYsGUyCByKzDYzGsDThdYeDbXHbyQ/storage) | active |
 |  |  |  |
 | uusd/usdtz | [KT1JFsKh3Wcnd4tKzF6EwugwTVGj3XfGPfeZ](https://better-call.dev/mainnet/KT1JFsKh3Wcnd4tKzF6EwugwTVGj3XfGPfeZ/storage) | inactive |
 | uusd/wUSDC | [KT1Ug9wWbRuUs1XXRuK11o6syWdTFZQsmvw3](https://better-call.dev/mainnet/KT1Ug9wWbRuUs1XXRuK11o6syWdTFZQsmvw3/storage) | inactive |
@@ -94,8 +95,8 @@ title: Smart Contracts
 | uxtz/tez | [KT1HbzGokeEZ4hu1KRAAw2fyB61RCpBhQXKA](https://better-call.dev/mainnet/KT1HbzGokeEZ4hu1KRAAw2fyB61RCpBhQXKA/storage) | inactive |
 | uusd/kusd | [KT1HaWDWv7XPsZ54JbDquXV6YgyazQr9Jkp3](https://better-call.dev/mainnet/KT1HaWDWv7XPsZ54JbDquXV6YgyazQr9Jkp3/storage) | inactive |
 | uusd/ubtc | [KT1KGfEyxBeCU873RfuwrU1gy8sjC1s82WZV](https://better-call.dev/mainnet/KT1KGfEyxBeCU873RfuwrU1gy8sjC1s82WZV/storage) | inactive |
-| uusd/usdce | [KT1CpXvNd293VvHkY7M9krjBvwEFuvura65Q](https://better-call.dev/mainnet/KT1CpXvNd293VvHkY7M9krjBvwEFuvura65Q/storage) | active |
-| usdt/tez | [KT1T8xsBYsGUyCByKzDYzGsDThdYeDbXHbyQ](https://better-call.dev/mainnet/KT1T8xsBYsGUyCByKzDYzGsDThdYeDbXHbyQ/storage) | active |
+| uusd/usdce | [KT1CpXvNd293VvHkY7M9krjBvwEFuvura65Q](https://better-call.dev/mainnet/KT1CpXvNd293VvHkY7M9krjBvwEFuvura65Q/storage) | inactive |
+
 
 ## Youves Savings Pools
 | Synthetic Asset | mainnet contract | active/inactive |
@@ -118,7 +119,7 @@ title: Smart Contracts
 ## DAO
 | Description | contract | active/inactive |
 |-----------------|------------------|-----------------|
-| youves DAO V2 | [KT1T3BFEu9WSQyRuV9Fyd7SqTU4rW3ptJ3NN](https://better-call.dev/mainnet/KT1T3BFEu9WSQyRuV9Fyd7SqTU4rW3ptJ3NN/storage) | inactive |
+| youves DAO V2 | [KT1T3BFEu9WSQyRuV9Fyd7SqTU4rW3ptJ3NN](https://better-call.dev/mainnet/KT1T3BFEu9WSQyRuV9Fyd7SqTU4rW3ptJ3NN/storage) | active |
 | youves DAO V1 | [KT1C3T98TqCm38cHPauZ4SopkQ4torCsxgab](https://better-call.dev/mainnet/KT1C3T98TqCm38cHPauZ4SopkQ4torCsxgab/storage) | inactive |
 
 ## youves Keyholder Multisig
@@ -133,7 +134,7 @@ title: Smart Contracts
 
 The Youves Operations multisig is a 2/3 multisig wallet, controlled by youves core contributors [florin-avram](https://github.com/florin-avram), [dcale](https://github.com/dcale) and [mlaeng](https://github.com/mlaeng). It is used for operational purposes.
 
-## Oracle Contracts *
+## Oracle Contracts 
 
 |Pair(s)| Type| mainnet contract|has admin|
 |---|---|---|---|
