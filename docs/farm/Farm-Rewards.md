@@ -9,10 +9,9 @@ The below table shows the ongoing rewards for the active youves farms. All curre
 
 |Pair|Reward|
 |-|-|
-|uUSD/USDt|60 YOU per day|
-|uUSD/uBTC|10 YOU per day|
-|uUSD/uXAU|20 YOU per day|
-|USDt/tez|60 YOU per day|
+|USDt/XTZ/tzBTC|120 YOU per day|
+|uUSD/uXAU|10 YOU per day|
+
 
 
 The reward amounts can change over time. Specifically the YOU reward will most likely change any date of a [halving of the YOU tokens](/governance/Governance-Token#available-you-tokens).
