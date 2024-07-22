@@ -75,15 +75,17 @@ title: Smart Contracts
 | uxau/uusd target flat curve| [KT1Ad5yJzoiRRdMJPvhJiPJ7Cq8WbJnCS7bg](https://better-call.dev/mainnet/KT1Ad5yJzoiRRdMJPvhJiPJ7Cq8WbJnCS7bg/storage) | mainnet,active |
 | ubtc/uusd target flat curve| [KT1STLQKxiRtAh1e7DZhu1xUTAJ7KLpV9Rru](https://better-call.dev/mainnet/KT1STLQKxiRtAh1e7DZhu1xUTAJ7KLpV9Rru/storage) | mainnet,active |
 | usdt/tez target flat curve| [KT1PkygK9CqgNLyuJ9iMFcgx1651BrTjN1Q9](https://better-call.dev/mainnet/KT1PkygK9CqgNLyuJ9iMFcgx1651BrTjN1Q9/storage) | mainnet,active |
+| usdt/tzbtc/tez multi flat curve|[KT1Vt2o26oki6jxU9DRABpHenvLSGCrRAGVJ](https://better-call.dev/mainnet/KT1Vt2o26oki6jxU9DRABpHenvLSGCrRAGVJ/storage) | mainnet,active]
 
 ## Youves Farms
 | LP pair | mainnet contract | active/legacy |
 |---------|------------------|---------------|
-| uusd/usdt | [KT1USKq4gHFVs7WJSVsqKn8j8P4tmqZcgSbd](https://better-call.dev/mainnet/KT1USKq4gHFVs7WJSVsqKn8j8P4tmqZcgSbd/storage) | active |
 | uxau/uusd | [KT1QtZLMqTKh3Q55Yhu8SZHApKnJ2Bz9bBWU](https://better-call.dev/mainnet/KT1QtZLMqTKh3Q55Yhu8SZHApKnJ2Bz9bBWU/storage) | active |
-| uusd/ubtc | [KT1At1kk3y6a6UGHjZnAg6xeh3RgFbXNEJ4V](https://better-call.dev/mainnet/KT1At1kk3y6a6UGHjZnAg6xeh3RgFbXNEJ4V/storage) | active |
-| usdt/tez | [KT1T8xsBYsGUyCByKzDYzGsDThdYeDbXHbyQ](https://better-call.dev/mainnet/KT1T8xsBYsGUyCByKzDYzGsDThdYeDbXHbyQ/storage) | active |
+| usdt/xtz/tzbtc | [KT1FFRMvLUxsmCAAGDsN6KvQiS5GkDDQ9JQK](https://better-call.dev/mainnet/KT1FFRMvLUxsmCAAGDsN6KvQiS5GkDDQ9JQK/storage) | active |
 |  |  |  |
+| usdt/tez | [KT1T8xsBYsGUyCByKzDYzGsDThdYeDbXHbyQ](https://better-call.dev/mainnet/KT1T8xsBYsGUyCByKzDYzGsDThdYeDbXHbyQ/storage) | inactive |
+| uusd/ubtc | [KT1At1kk3y6a6UGHjZnAg6xeh3RgFbXNEJ4V](https://better-call.dev/mainnet/KT1At1kk3y6a6UGHjZnAg6xeh3RgFbXNEJ4V/storage) | inactive |
+| uusd/usdt | [KT1USKq4gHFVs7WJSVsqKn8j8P4tmqZcgSbd](https://better-call.dev/mainnet/KT1USKq4gHFVs7WJSVsqKn8j8P4tmqZcgSbd/storage) | inactive |
 | uusd/usdtz | [KT1JFsKh3Wcnd4tKzF6EwugwTVGj3XfGPfeZ](https://better-call.dev/mainnet/KT1JFsKh3Wcnd4tKzF6EwugwTVGj3XfGPfeZ/storage) | inactive |
 | uusd/wUSDC | [KT1Ug9wWbRuUs1XXRuK11o6syWdTFZQsmvw3](https://better-call.dev/mainnet/KT1Ug9wWbRuUs1XXRuK11o6syWdTFZQsmvw3/storage) | inactive |
 | uusd/wUSDC | [KT1TkNadQ9Cw5ZNRyS4t9SKmUbmAMkqY8bkV](https://better-call.dev/mainnet/KT1TkNadQ9Cw5ZNRyS4t9SKmUbmAMkqY8bkV/storage) | inactive |
