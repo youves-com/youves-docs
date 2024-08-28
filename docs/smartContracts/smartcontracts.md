@@ -73,8 +73,8 @@ title: Smart Contracts
 | uxau/uusd target flat curve| [KT1Ad5yJzoiRRdMJPvhJiPJ7Cq8WbJnCS7bg](https://better-call.dev/mainnet/KT1Ad5yJzoiRRdMJPvhJiPJ7Cq8WbJnCS7bg/storage) | mainnet,active |
 | ubtc/uusd target flat curve| [KT1STLQKxiRtAh1e7DZhu1xUTAJ7KLpV9Rru](https://better-call.dev/mainnet/KT1STLQKxiRtAh1e7DZhu1xUTAJ7KLpV9Rru/storage) | mainnet,active |
 | usdt/tez target flat curve| [KT1PkygK9CqgNLyuJ9iMFcgx1651BrTjN1Q9](https://better-call.dev/mainnet/KT1PkygK9CqgNLyuJ9iMFcgx1651BrTjN1Q9/storage) | mainnet,active |
-| usdt/tzbtc/tez multi flat curve|[KT1PmRCdyJEXKGmH9ewFKRFv2z94kWiWN42t](https://better-call.dev/mainnet/KT1PmRCdyJEXKGmH9ewFKRFv2z94kWiWN42t/storage) | mainnet,active]
-| usdt/tzbtc/tez multi flat curve|[KT1Vt2o26oki6jxU9DRABpHenvLSGCrRAGVJ](https://better-call.dev/mainnet/KT1Vt2o26oki6jxU9DRABpHenvLSGCrRAGVJ/storage) | mainnet,legacy]
+| usdt/tzbtc/tez multi flat curve|[KT1PmRCdyJEXKGmH9ewFKRFv2z94kWiWN42t](https://better-call.dev/mainnet/KT1PmRCdyJEXKGmH9ewFKRFv2z94kWiWN42t/storage) | mainnet,active|
+| usdt/tzbtc/tez multi flat curve|[KT1Vt2o26oki6jxU9DRABpHenvLSGCrRAGVJ](https://better-call.dev/mainnet/KT1Vt2o26oki6jxU9DRABpHenvLSGCrRAGVJ/storage) | mainnet,legacy|
 | uxtz/tez V1 | [KT1WgguedKZWucrdRKQXaRECEPMZennaVPck](https://better-call.dev/mainnet/KT1WgguedKZWucrdRKQXaRECEPMZennaVPck/storage) | mainnet,legacy |
 | uxtz/tez with rewards V2 (yyXTZ)| [KT1BFXgczFte2zftCTg7tL6Qk2capsFg6UFS](https://better-call.dev/mainnet/KT1BFXgczFte2zftCTg7tL6Qk2capsFg6UFS/storage) | mainnet,legacy |
 
