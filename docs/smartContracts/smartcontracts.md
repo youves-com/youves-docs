@@ -18,9 +18,9 @@ title: Smart Contracts
 ## Youves Synthetic Assets Engine contracts
 | engine | contract | status |option contract|
 |--------|------------------|---------------|---------|
-| uusd with tez V1: | [KT1FFE2LC5JpVakVjHm5mM36QVp2p3ZzH4hH](https://better-call.dev/mainnet/KT1FFE2LC5JpVakVjHm5mM36QVp2p3ZzH4hH/storage) | legacy |KT1AY8xaXU3M3XnaUxa6teLENU5Ku6z3YDbW|
-| uusd with tzbtc V2: | [KT1HxgqnVjGy7KsSUTEsQ6LgpD5iKSGu7QpA](https://better-call.dev/mainnet/KT1HxgqnVjGy7KsSUTEsQ6LgpD5iKSGu7QpA/storage) | legacy |KT1MPUDs1CSo5QzxtittccisyR32S4EZ7NiV|
-| uusd with sirs V2: | [KT1FzcHaNhmpdYPNTgfb8frYXx7B5pvVyowu](https://better-call.dev/mainnet/KT1FzcHaNhmpdYPNTgfb8frYXx7B5pvVyowu/storage) | legacy |KT1LwikDGBoBmrwCZbk2LrfV7ZBj26hNLGy6|
+| ~~uusd with tez V1:~~ | [KT1FFE2LC5JpVakVjHm5mM36QVp2p3ZzH4hH](https://better-call.dev/mainnet/KT1FFE2LC5JpVakVjHm5mM36QVp2p3ZzH4hH/storage) | legacy |KT1AY8xaXU3M3XnaUxa6teLENU5Ku6z3YDbW|
+| ~~uusd with tzbtc V2:~~ | [KT1HxgqnVjGy7KsSUTEsQ6LgpD5iKSGu7QpA](https://better-call.dev/mainnet/KT1HxgqnVjGy7KsSUTEsQ6LgpD5iKSGu7QpA/storage) | legacy |KT1MPUDs1CSo5QzxtittccisyR32S4EZ7NiV|
+| ~~uusd with sirs V2:~~ | [KT1FzcHaNhmpdYPNTgfb8frYXx7B5pvVyowu](https://better-call.dev/mainnet/KT1FzcHaNhmpdYPNTgfb8frYXx7B5pvVyowu/storage) | legacy |KT1LwikDGBoBmrwCZbk2LrfV7ZBj26hNLGy6|
 | uusd with usdt V3: | [KT1JmfujyCYTw5krfu9bSn7YbLYuz2VbNaje](https://better-call.dev/mainnet/KT1JmfujyCYTw5krfu9bSn7YbLYuz2VbNaje/storage) | active |KT1V4UcdgjuirVxeZcTrFXvDRCyhMqnqBeLX|
 | uusd with tzBTC V3: | [KT1V9Rsc4ES3eeQTr4gEfJmNhVbeHrAZmMgC](https://better-call.dev/mainnet/KT1V9Rsc4ES3eeQTr4gEfJmNhVbeHrAZmMgC/storage) | active |KT1FEvM2cmr9VPbWti9aHZU6UKim52KsYboh|
 | uusd with tez v3: | [KT1DHndgk8ah1MLfciDnCV2zPJrVbnnAH9fd](https://better-call.dev/mainnet/KT1DHndgk8ah1MLfciDnCV2zPJrVbnnAH9fd/storage) | active |KT1DP7rtzCGotqwgmZP8vViTVGz22mBwGGTT|
@@ -32,8 +32,8 @@ title: Smart Contracts
 | udefi with tez V2: | [KT1LQcsXGpmLXnwrfftuQdCLNvLRLUAuNPCV](https://better-call.dev/mainnet/KT1LQcsXGpmLXnwrfftuQdCLNvLRLUAuNPCV/storage) | active |KT1BjNkpfeb5gWQqMTB8Px1z3EXE4F3Tpkat|
 | udefi with sirs V2: | [KT1E45AvpSr7Basw2bee3g8ri2LK2C2SV2XG](https://better-call.dev/mainnet/KT1E45AvpSr7Basw2bee3g8ri2LK2C2SV2XG/storage) | active |KT1UyfqcrxAmBqTbaVGbVUDSy6yLUxCUYmEw|
 |  |  |  |
-| ubtc with tez V2: | [KT1VjQoL5QvyZtm9m1voQKNTNcQLi5QiGsRZ](https://better-call.dev/mainnet/KT1VjQoL5QvyZtm9m1voQKNTNcQLi5QiGsRZ/storage) | legacy |KT1WZY3DEBy6yTeXBe5BmMxMSV7RhDKDeS81|
-| ubtc with sirs V2: | [KT1NFWUqr9xNvVsz2LXCPef1eRcexJz5Q2MH](https://better-call.dev/mainnet/KT1NFWUqr9xNvVsz2LXCPef1eRcexJz5Q2MH/storage) | legacy |KT1CHzk4vojAF1gakAjB1mXa2nVrtyoe57v6|
+| ~~ubtc with tez V2:~~ | [KT1VjQoL5QvyZtm9m1voQKNTNcQLi5QiGsRZ](https://better-call.dev/mainnet/KT1VjQoL5QvyZtm9m1voQKNTNcQLi5QiGsRZ/storage) | legacy |KT1WZY3DEBy6yTeXBe5BmMxMSV7RhDKDeS81|
+| ~~ubtc with sirs V2:~~ | [KT1NFWUqr9xNvVsz2LXCPef1eRcexJz5Q2MH](https://better-call.dev/mainnet/KT1NFWUqr9xNvVsz2LXCPef1eRcexJz5Q2MH/storage) | legacy |KT1CHzk4vojAF1gakAjB1mXa2nVrtyoe57v6|
 | ubtc with tez V3: | [KT1CP1C8afHqdNfBsSE3ggQhzM2iMHd4cRyt](https://better-call.dev/mainnet/KT1CP1C8afHqdNfBsSE3ggQhzM2iMHd4cRyt/storage) | active |KT1H4h1VunWkVE9Cuq1QDVy9xRNLBSbqXsr9|
 | ubtc with sirs V3: | [KT1G6RzVX25YnoU55Xb7Vve3zvuZKmouf24a](https://better-call.dev/mainnet/KT1G6RzVX25YnoU55Xb7Vve3zvuZKmouf24a/storage) | active |KT1J217QyWoPSE8EtAySMyJjr8ptTsakBszP|
 | ubtc with tzbtc V3: | [KT1XH5rKSd6Ae3DAMYi26gEZP1gxAoQRYRfS](https://better-call.dev/mainnet/KT1XH5rKSd6Ae3DAMYi26gEZP1gxAoQRYRfS/storage) | active |KT1DnPwdvntBac7xFmdLqNakKcLHVjYfW1WU|
@@ -52,7 +52,7 @@ title: Smart Contracts
 | Staking Pool | Mainnet contract | active/legacy/test |
 |--------------|------------------|--------------------|
 | YOU staking / Commitment pool) | [KT1ENJfVK98HTRfxjFKPqu1R7tFwXVjmLAo2](https://better-call.dev/mainnet/KT1ENJfVK98HTRfxjFKPqu1R7tFwXVjmLAo2/storage) | active |
-| unified staking (legacy) | [KT1UZcNDxTdkn33Xx5HRkqQoZedc3mEs11yV](https://better-call.dev/mainnet/KT1UZcNDxTdkn33Xx5HRkqQoZedc3mEs11yV/storage) | inactive |
+| ~~unified staking (legacy)~~ | [KT1UZcNDxTdkn33Xx5HRkqQoZedc3mEs11yV](https://better-call.dev/mainnet/KT1UZcNDxTdkn33Xx5HRkqQoZedc3mEs11yV/storage) | inactive |
 | ubtc staking | [KT19bkpis4NSDnt6efuh65vYxMaMHBoKoLEw](https://better-call.dev/mainnet/KT19bkpis4NSDnt6efuh65vYxMaMHBoKoLEw/storage) | legacy |
 | uusd staking | [KT1Lz5S39TMHEA7izhQn8Z1mQoddm6v1jTwH](https://better-call.dev/mainnet/KT1Lz5S39TMHEA7izhQn8Z1mQoddm6v1jTwH/storage) | legacy |
 | unified staking test mainnet | [KT1XUwJ7vRJaZRx3PuYbKxvmHmshZ5qFX3tM](https://better-call.dev/mainnet/KT1XUwJ7vRJaZRx3PuYbKxvmHmshZ5qFX3tM/storage) | test |
@@ -74,9 +74,9 @@ title: Smart Contracts
 | ubtc/uusd target flat curve| [KT1STLQKxiRtAh1e7DZhu1xUTAJ7KLpV9Rru](https://better-call.dev/mainnet/KT1STLQKxiRtAh1e7DZhu1xUTAJ7KLpV9Rru/storage) | mainnet,active |
 | usdt/tez target flat curve| [KT1PkygK9CqgNLyuJ9iMFcgx1651BrTjN1Q9](https://better-call.dev/mainnet/KT1PkygK9CqgNLyuJ9iMFcgx1651BrTjN1Q9/storage) | mainnet,active |
 | usdt/tzbtc/tez multi flat curve|[KT1PmRCdyJEXKGmH9ewFKRFv2z94kWiWN42t](https://better-call.dev/mainnet/KT1PmRCdyJEXKGmH9ewFKRFv2z94kWiWN42t/storage) | mainnet,active|
-| usdt/tzbtc/tez multi flat curve|[KT1Vt2o26oki6jxU9DRABpHenvLSGCrRAGVJ](https://better-call.dev/mainnet/KT1Vt2o26oki6jxU9DRABpHenvLSGCrRAGVJ/storage) | mainnet,legacy|
-| uxtz/tez V1 | [KT1WgguedKZWucrdRKQXaRECEPMZennaVPck](https://better-call.dev/mainnet/KT1WgguedKZWucrdRKQXaRECEPMZennaVPck/storage) | mainnet,legacy |
-| uxtz/tez with rewards V2 (yyXTZ)| [KT1BFXgczFte2zftCTg7tL6Qk2capsFg6UFS](https://better-call.dev/mainnet/KT1BFXgczFte2zftCTg7tL6Qk2capsFg6UFS/storage) | mainnet,legacy |
+| ~~usdt/tzbtc/tez multi flat curve~~|[KT1Vt2o26oki6jxU9DRABpHenvLSGCrRAGVJ](https://better-call.dev/mainnet/KT1Vt2o26oki6jxU9DRABpHenvLSGCrRAGVJ/storage) | mainnet,legacy|
+| ~~uxtz/tez V1~~ | [KT1WgguedKZWucrdRKQXaRECEPMZennaVPck](https://better-call.dev/mainnet/KT1WgguedKZWucrdRKQXaRECEPMZennaVPck/storage) | mainnet,legacy |
+| ~~uxtz/tez with rewards V2 (yyXTZ)~~| [KT1BFXgczFte2zftCTg7tL6Qk2capsFg6UFS](https://better-call.dev/mainnet/KT1BFXgczFte2zftCTg7tL6Qk2capsFg6UFS/storage) | mainnet,legacy |
 
 
 
@@ -166,7 +166,7 @@ The Youves Operations multisig is a 2/3 multisig wallet, controlled by youves co
 |1:1|1:1 Oracle|[KT1PuCU5UAoaX2Hjcns2SEmJWBC34tfLjzaS](https://better-call.dev/mainnet/KT1PuCU5UAoaX2Hjcns2SEmJWBC34tfLjzaS)|yes|
 |BTCXTZ|Proxy oracle|[KT1TSwSAU1qUyRFYBv6ix5YzqLBparxJ3FAk](https://better-call.dev/mainnet/KT1TSwSAU1qUyRFYBv6ix5YzqLBparxJ3FAk)|yes|
 |*BTCUSD|Proxy Oracle|[KT1CUrtJYbZvgTJ9dcBowVZxFQVRHFM6UyiA](https://better-call.dev/mainnet/KT1CUrtJYbZvgTJ9dcBowVZxFQVRHFM6UyiA)|no|
-|Multi|On Dmeand Oracle|[KT199q9znUXy9L7zcY2SYPNEtDpu5EnxP1VN](https://better-call.dev/mainnet/KT199q9znUXy9L7zcY2SYPNEtDpu5EnxP1VN)|yes|
+|Multi|On Demand Oracle|[KT199q9znUXy9L7zcY2SYPNEtDpu5EnxP1VN](https://better-call.dev/mainnet/KT199q9znUXy9L7zcY2SYPNEtDpu5EnxP1VN)|yes|
 
 
 \* Added since last update
