@@ -167,8 +167,45 @@ The Youves Operations multisig is a 2/3 multisig wallet, controlled by youves co
 |XTZUSDT|Proxy oracle|[KT1PvKziQx7pJhfr3FdvkhMPwCwLxjd32HkZ](https://better-call.dev/mainnet/KT1PvKziQx7pJhfr3FdvkhMPwCwLxjd32HkZ)|yes|
 |1:1|1:1 Oracle|[KT1PuCU5UAoaX2Hjcns2SEmJWBC34tfLjzaS](https://better-call.dev/mainnet/KT1PuCU5UAoaX2Hjcns2SEmJWBC34tfLjzaS)|yes|
 |BTCXTZ|Proxy oracle|[KT1TSwSAU1qUyRFYBv6ix5YzqLBparxJ3FAk](https://better-call.dev/mainnet/KT1TSwSAU1qUyRFYBv6ix5YzqLBparxJ3FAk)|yes|
-|*BTCUSD|Proxy Oracle|[KT1CUrtJYbZvgTJ9dcBowVZxFQVRHFM6UyiA](https://better-call.dev/mainnet/KT1CUrtJYbZvgTJ9dcBowVZxFQVRHFM6UyiA)|no|
-|Multi|On Demand Oracle|[KT199q9znUXy9L7zcY2SYPNEtDpu5EnxP1VN](https://better-call.dev/mainnet/KT199q9znUXy9L7zcY2SYPNEtDpu5EnxP1VN)|yes|
+|BTCUSD|Proxy Oracle|[KT1CUrtJYbZvgTJ9dcBowVZxFQVRHFM6UyiA](https://better-call.dev/mainnet/KT1CUrtJYbZvgTJ9dcBowVZxFQVRHFM6UyiA)|no|
+|Multi|On Demand Oracle Legacy|[KT199q9znUXy9L7zcY2SYPNEtDpu5EnxP1VN](https://better-call.dev/mainnet/KT199q9znUXy9L7zcY2SYPNEtDpu5EnxP1VN)|yes|
+
+### Main On Demand Oracle 
+
+Don't use directly, only via proxy, see below
+
+|Pair(s)| Type| mainnet contract|has admin|
+|---|---|---|---|
+|Multi|On Demand Oracle|[KT1ExbCyFbsvPQTUitHAK7HSfYkJgiCtBGpM](https://better-call.dev/mainnet/KT1ExbCyFbsvPQTUitHAK7HSfYkJgiCtBGpM)|yes|
+
+### Main On Demand Oracle Proxy
+
+|Pair(s)| Type| mainnet contract|has admin|
+|---|---|---|---|
+|Multi|On Demand Oracle Proxy|[KT1B74ywpG3nX2F3ZgpYi4MnsyuoYyQtQTAn](https://better-call.dev/mainnet/KT1B74ywpG3nX2F3ZgpYi4MnsyuoYyQtQTAn)|yes|
+
+### Single Price On Demand Oracle Proxies with get_price view
+
+|Pair(s)| Type| mainnet contract|has admin|
+|---|---|---|---|
+|USDTUSD|On Demand Oracle Proxy|[KT1USEJPFn2EtsYFJd4AzghVWNYWahtdgHGU](https://better-call.dev/mainnet/KT1USEJPFn2EtsYFJd4AzghVWNYWahtdgHGU)|yes°|
+|USDBTC|On Demand Oracle Proxy|[KT1CwuJ1TNkerkfn5KtMha5oq3KNWiiNa1iK](https://better-call.dev/mainnet/KT1CwuJ1TNkerkfn5KtMha5oq3KNWiiNa1iK)|yes°|
+|USDXTZ|On Demand Oracle Proxy|[KT1NLW9G8Z44DYW92KXQ433aKsdTsmMJKrkH](https://better-call.dev/mainnet/KT1NLW9G8Z44DYW92KXQ433aKsdTsmMJKrkH)|yes°|
+|USDTSIRS|On Demand Oracle Proxy|[KT1Wgjs4VtkvTrdCyf3TVumCY59KS8ydqZX9](https://better-call.dev/mainnet/KT1Wgjs4VtkvTrdCyf3TVumCY59KS8ydqZX9)|yes°|
+|BTCXTZ|On Demand Oracle Proxy|[KT1DsEbKT1KnUtG8pihWV2g5DAjadUmyKXLK](https://better-call.dev/mainnet/KT1DsEbKT1KnUtG8pihWV2g5DAjadUmyKXLK)|yes°|
+|tzBTCSIRS|On Demand Oracle Proxy|[KT1BgRxpt3G6vpTZwbuJLmArgp13eD71rLtD](https://better-call.dev/mainnet/KT1BgRxpt3G6vpTZwbuJLmArgp13eD71rLtD)|yes°|
+|XTZUSDT|On Demand Oracle Proxy|[KT1KD9Tp72C36tBx14WeU49Qv8LXznqXajch](https://better-call.dev/mainnet/KT1KD9Tp72C36tBx14WeU49Qv8LXznqXajch)|yes°|
+|?tzBTCSIRS|On Demand Oracle Proxy|[KT18dPYXwqbNiDVM6UKzq9bkLGb84GizcDXc](https://better-call.dev/mainnet/KT18dPYXwqbNiDVM6UKzq9bkLGb84GizcDXc)|yes°|
+|USDTSIRS|On Demand Oracle Proxy|[KT1Wgjs4VtkvTrdCyf3TVumCY59KS8ydqZX9](https://better-call.dev/mainnet/KT1Wgjs4VtkvTrdCyf3TVumCY59KS8ydqZX9)|yes°|
+|USDTSIRS|On Demand Oracle Proxy|[KT1Wgjs4VtkvTrdCyf3TVumCY59KS8ydqZX9](https://better-call.dev/mainnet/KT1Wgjs4VtkvTrdCyf3TVumCY59KS8ydqZX9)|yes°|
+|USDTSIRS|On Demand Oracle Proxy|[KT1Wgjs4VtkvTrdCyf3TVumCY59KS8ydqZX9](https://better-call.dev/mainnet/KT1Wgjs4VtkvTrdCyf3TVumCY59KS8ydqZX9)|yes°|
+
+### On Demand Oracle Proxies with get_price entrypoint and get_price view
+
+|Pair(s)| Type| mainnet contract|has admin|
+|---|---|---|---|
+|USDXTZ|On Demand Oracle Proxy|[KT1E9PDmSyMFQAuwxvSYEADV8KDGUcGciyeX](https://better-call.dev/mainnet/KT1E9PDmSyMFQAuwxvSYEADV8KDGUcGciyeX)|yes°|
 
 
-\* Added since last update
+
+
