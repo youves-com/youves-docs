@@ -196,15 +196,14 @@ Don't use directly, only via proxy, see below
 |tzBTCSIRS|On Demand Oracle Proxy|[KT1BgRxpt3G6vpTZwbuJLmArgp13eD71rLtD](https://better-call.dev/mainnet/KT1BgRxpt3G6vpTZwbuJLmArgp13eD71rLtD)|yes°|
 |XTZUSDT|On Demand Oracle Proxy|[KT1KD9Tp72C36tBx14WeU49Qv8LXznqXajch](https://better-call.dev/mainnet/KT1KD9Tp72C36tBx14WeU49Qv8LXznqXajch)|yes°|
 |?tzBTCSIRS|On Demand Oracle Proxy|[KT18dPYXwqbNiDVM6UKzq9bkLGb84GizcDXc](https://better-call.dev/mainnet/KT18dPYXwqbNiDVM6UKzq9bkLGb84GizcDXc)|yes°|
-|USDTSIRS|On Demand Oracle Proxy|[KT1Wgjs4VtkvTrdCyf3TVumCY59KS8ydqZX9](https://better-call.dev/mainnet/KT1Wgjs4VtkvTrdCyf3TVumCY59KS8ydqZX9)|yes°|
-|USDTSIRS|On Demand Oracle Proxy|[KT1Wgjs4VtkvTrdCyf3TVumCY59KS8ydqZX9](https://better-call.dev/mainnet/KT1Wgjs4VtkvTrdCyf3TVumCY59KS8ydqZX9)|yes°|
-|USDTSIRS|On Demand Oracle Proxy|[KT1Wgjs4VtkvTrdCyf3TVumCY59KS8ydqZX9](https://better-call.dev/mainnet/KT1Wgjs4VtkvTrdCyf3TVumCY59KS8ydqZX9)|yes°|
 
 ### On Demand Oracle Proxies with get_price entrypoint and get_price view
 
 |Pair(s)| Type| mainnet contract|has admin|
 |---|---|---|---|
 |USDXTZ|On Demand Oracle Proxy|[KT1E9PDmSyMFQAuwxvSYEADV8KDGUcGciyeX](https://better-call.dev/mainnet/KT1E9PDmSyMFQAuwxvSYEADV8KDGUcGciyeX)|yes°|
+|?USDTZBTC|On Demand Oracle Proxy|[KT1VaLKt6gt7p5BrM58k2Faunjp2sYyFhBcE](https://better-call.dev/mainnet/KT1VaLKt6gt7p5BrM58k2Faunjp2sYyFhBcE)|yes°|
+|?BTCXTZ|On Demand Oracle Proxy|[KT1JtJ63MjR48ozQGK2jmZ12GqHs2eiiccyC](https://better-call.dev/mainnet/KT1JtJ63MjR48ozQGK2jmZ12GqHs2eiiccyC)|yes°|
 
 
 
