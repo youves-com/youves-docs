@@ -169,7 +169,6 @@ The Youves Operations multisig is a 2/3 multisig wallet, controlled by youves co
 |BTCXTZ|Proxy oracle|[KT1TSwSAU1qUyRFYBv6ix5YzqLBparxJ3FAk](https://better-call.dev/mainnet/KT1TSwSAU1qUyRFYBv6ix5YzqLBparxJ3FAk)|yes|
 |BTCUSD|Proxy Oracle|[KT1CUrtJYbZvgTJ9dcBowVZxFQVRHFM6UyiA](https://better-call.dev/mainnet/KT1CUrtJYbZvgTJ9dcBowVZxFQVRHFM6UyiA)|no|
 
-
 ### Main On Demand Oracle 
 
 Don't use directly, only via proxy, see below
