@@ -205,6 +205,21 @@ Don't use directly, only via proxy, see below
 |?USDTZBTC|On Demand Oracle Proxy|[KT1VaLKt6gt7p5BrM58k2Faunjp2sYyFhBcE](https://better-call.dev/mainnet/KT1VaLKt6gt7p5BrM58k2Faunjp2sYyFhBcE)|yes°|
 |?BTCXTZ|On Demand Oracle Proxy|[KT1JtJ63MjR48ozQGK2jmZ12GqHs2eiiccyC](https://better-call.dev/mainnet/KT1JtJ63MjR48ozQGK2jmZ12GqHs2eiiccyC)|yes°|
 
+### Target Pool and Exchange Oracles
+
+|USDT-XTZ-BTC|Multi Token Pool Oracle|[KT19zydH1MoC6tDD8uviCgV6GaKww1evz3cd](https://better-call.dev/mainnet/KT19zydH1MoC6tDD8uviCgV6GaKww1evz3cd)|yes°|
+|USDTXTZ|RewardSwap|[KT1XkvCFcSVLdUw3d62ExAvpfMXYnV7u1kNs](https://better-call.dev/mainnet/KT1XkvCFcSVLdUw3d62ExAvpfMXYnV7u1kNs)|yes°|
+|BTCXTZ|RewardSwap|[KT1CNfchDmawpBAgbQazgT3abXYKdkXfAmfs](https://better-call.dev/mainnet/KT1CNfchDmawpBAgbQazgT3abXYKdkXfAmfs)|yes°|
+|USDUSDT|RewardSwap|[KT1FnMqXUkvspDKtvsefMV8sS5XF2s7w1Urg](https://better-call.dev/mainnet/KT1FnMqXUkvspDKtvsefMV8sS5XF2s7w1Urg)|yes°|
+|FIXED1:1|RewardSwap|[KT1LvMYe8s49cEV4ApG4J21JUNSuK711zRQN](https://better-call.dev/mainnet/KT1LvMYe8s49cEV4ApG4J21JUNSuK711zRQN)|yes°|
+|SlippageOnly|RewardSwap|[KT1EPdi5zof8md7v8df6B7EZ5uhARNzmLx3z](https://better-call.dev/mainnet/KT1EPdi5zof8md7v8df6B7EZ5uhARNzmLx3z)|yes°|
+|SlippageOnly|RewardSwap|[KT1L8iXaaKt7jhen6Pjz1Zzsk4xgLTC3ZrUU](https://better-call.dev/mainnet/KT1L8iXaaKt7jhen6Pjz1Zzsk4xgLTC3ZrUU)|yes°|
+|XAUUSD|RewardSwap|[KT1ELHv63UgHFbuce7im6GswxyDpc6qs2h7R](https://better-call.dev/mainnet/KT1ELHv63UgHFbuce7im6GswxyDpc6qs2h7R)|yes°|
+|SlippageOnly|RewardSwap|[KT1A4CVzMijdC8JzqodhC1kaNKr64mqmX9yy](https://better-call.dev/mainnet/KT1A4CVzMijdC8JzqodhC1kaNKr64mqmX9yy)|yes°|
+
+
+
+
 
 
 
