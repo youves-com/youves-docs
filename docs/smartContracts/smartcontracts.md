@@ -217,6 +217,11 @@ Don't use directly, only via proxy, see below
 |XAUUSD|RewardSwap|[KT1ELHv63UgHFbuce7im6GswxyDpc6qs2h7R](https://better-call.dev/mainnet/KT1ELHv63UgHFbuce7im6GswxyDpc6qs2h7R)|yes°|
 |SlippageOnly|RewardSwap|[KT1A4CVzMijdC8JzqodhC1kaNKr64mqmX9yy](https://better-call.dev/mainnet/KT1A4CVzMijdC8JzqodhC1kaNKr64mqmX9yy)|yes°|
 
+### Bots
+
+Odobot: [tz1MivYGeRXoKtTVxm5nFQVLAhkFAavjUcMo](https://tzkt.io/tz1MivYGeRXoKtTVxm5nFQVLAhkFAavjUcMo/operations/)
+Touchbot: [tz1cZVbFLhGA3obUjFMamUBknEYUr5rcxX3g](https://tzkt.io/tz1cZVbFLhGA3obUjFMamUBknEYUr5rcxX3g/operations/)
+Rewardbot: [tz1doTEtnZ3SjhDHHcwuzJdyZVvzU5QVD9Xs](https://tzkt.io/tz1doTEtnZ3SjhDHHcwuzJdyZVvzU5QVD9Xs/operations/)
 
 
 
