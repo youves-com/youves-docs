@@ -122,6 +122,7 @@ title: Smart Contracts
 | Reward Collector / Proxy for staking rewards | [KT1FPmpucXoiX7ZLahj1V1E5tRah1XvcnkZB](https://better-call.dev/mainnet/KT1FPmpucXoiX7ZLahj1V1E5tRah1XvcnkZB/storage) | active |
 | Reward Collector / Proxy for Unified Staking rewards | [KT1EhQsrb7f5rHWBE9MizBtS5wmAw3F8USxB](https://better-call.dev/mainnet/KT1EhQsrb7f5rHWBE9MizBtS5wmAw3F8USxB/storage) | inactive |
 | New Proxy / Reward Collector for Unified Staking rewards | [KT1KXvsh7vnPUkBj1oG1E3LUoFnKHsf7Wixo](https://better-call.dev/mainnet/KT1KXvsh7vnPUkBj1oG1E3LUoFnKHsf7Wixo/storage) | inactive |
+| Stakes registry / Stake Manager | [KT1Ge5usHwAAH12PDxwP8FFYMdbMbXSRXSz4](https://better-call.dev/mainnet/KT1Ge5usHwAAH12PDxwP8FFYMdbMbXSRXSz4/storage) | active |
 
 ## DAO
 | Description | contract | active/inactive |
@@ -206,7 +207,7 @@ Don't use directly, only via proxy, see below
 |?BTCXTZ|On Demand Oracle Proxy|[KT1JtJ63MjR48ozQGK2jmZ12GqHs2eiiccyC](https://better-call.dev/mainnet/KT1JtJ63MjR48ozQGK2jmZ12GqHs2eiiccyC)|yes°|
 
 ### Target Pool and Exchange Oracles
-
+|---|---|---|---|
 |USDT-XTZ-BTC|Multi Token Pool Oracle|[KT19zydH1MoC6tDD8uviCgV6GaKww1evz3cd](https://better-call.dev/mainnet/KT19zydH1MoC6tDD8uviCgV6GaKww1evz3cd)|yes°|
 |USDTXTZ|RewardSwap|[KT1XkvCFcSVLdUw3d62ExAvpfMXYnV7u1kNs](https://better-call.dev/mainnet/KT1XkvCFcSVLdUw3d62ExAvpfMXYnV7u1kNs)|yes°|
 |BTCXTZ|RewardSwap|[KT1CNfchDmawpBAgbQazgT3abXYKdkXfAmfs](https://better-call.dev/mainnet/KT1CNfchDmawpBAgbQazgT3abXYKdkXfAmfs)|yes°|
@@ -219,8 +220,8 @@ Don't use directly, only via proxy, see below
 
 ### Bots
 
-Odobot: [tz1MivYGeRXoKtTVxm5nFQVLAhkFAavjUcMo](https://tzkt.io/tz1MivYGeRXoKtTVxm5nFQVLAhkFAavjUcMo/operations/)
-Touchbot: [tz1cZVbFLhGA3obUjFMamUBknEYUr5rcxX3g](https://tzkt.io/tz1cZVbFLhGA3obUjFMamUBknEYUr5rcxX3g/operations/)
+Odobot: [tz1MivYGeRXoKtTVxm5nFQVLAhkFAavjUcMo](https://tzkt.io/tz1MivYGeRXoKtTVxm5nFQVLAhkFAavjUcMo/operations/)  
+Touchbot: [tz1cZVbFLhGA3obUjFMamUBknEYUr5rcxX3g](https://tzkt.io/tz1cZVbFLhGA3obUjFMamUBknEYUr5rcxX3g/operations/)  
 Rewardbot: [tz1doTEtnZ3SjhDHHcwuzJdyZVvzU5QVD9Xs](https://tzkt.io/tz1doTEtnZ3SjhDHHcwuzJdyZVvzU5QVD9Xs/operations/)
 
 
