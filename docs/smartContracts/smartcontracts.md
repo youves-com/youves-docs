@@ -207,6 +207,7 @@ Don't use directly, only via proxy, see below
 |?BTCXTZ|On Demand Oracle Proxy|[KT1JtJ63MjR48ozQGK2jmZ12GqHs2eiiccyC](https://better-call.dev/mainnet/KT1JtJ63MjR48ozQGK2jmZ12GqHs2eiiccyC)|yes°|
 
 ### Target Pool and Exchange Oracles
+|Pair(s)| Type| mainnet contract|has admin|
 |---|---|---|---|
 |USDT-XTZ-BTC|Multi Token Pool Oracle|[KT19zydH1MoC6tDD8uviCgV6GaKww1evz3cd](https://better-call.dev/mainnet/KT19zydH1MoC6tDD8uviCgV6GaKww1evz3cd)|yes°|
 |USDTXTZ|RewardSwap|[KT1XkvCFcSVLdUw3d62ExAvpfMXYnV7u1kNs](https://better-call.dev/mainnet/KT1XkvCFcSVLdUw3d62ExAvpfMXYnV7u1kNs)|yes°|
