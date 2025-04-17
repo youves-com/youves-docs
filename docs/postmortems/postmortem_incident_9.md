@@ -18,5 +18,5 @@ YIP-08 will not be executed, will be cancelled after another grace period (execu
 
 | Action Item     | Type    | Owner   | State      |
 |-----------------|---------|---------|------------|
-| Prepare new YIP | fix     | Isacco  | Done       |
-| Launch new YIP  | resubmit | Markus  | IN PROGESS |
+| Prepare new YIP | fix     | is  | Done       |
+| Launch new YIP  | resubmit | ml  | IN PROGESS |
