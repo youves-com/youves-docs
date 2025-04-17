@@ -1,5 +1,5 @@
 ---
-title: Postmortem: YIP-08 Failure Analysis
+title: Postmortem YIP-08 Failure Analysis
 ---
 
 ## Summary
