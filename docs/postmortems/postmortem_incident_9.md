@@ -20,3 +20,14 @@ YIP-08 will not be executed, will be cancelled after another grace period (execu
 |-----------------|---------|---------|------------|
 | Prepare new YIP | fix     | is  | Done       |
 | Launch new YIP  | resubmit | ml  | IN PROGESS |
+
+## Lessons Learned
+
+### What went wrong
+The lambda was not fully tested in a complete mirrored testing environment on testnet. Local unit tests did not reveal the issue.
+
+### Where we got lucky
+The issue was detected while the YIP was running and a new YIP-09 was prepared and properly tested, so it can be submitted immediately once the governance process is open for submission again.
+
+### Conclusion
+This case has shown again, that governance lambdas have to be tested 1:1 in a testnet environment, to exclude issues, which are not easily revealed. That must also be the case for lambdas of medium complexity, like the one YIP-08 represented.
