@@ -14,7 +14,7 @@ title: Smart Contracts
 | cchf | 12 | FA 2 | [KT1LrEJsaTR5vMdwjvASTtFPUbk2wnX3P166](https://better-call.dev/mainnet/KT1LrEJsaTR5vMdwjvASTtFPUbk2wnX3P166/storage) | 0 |
 | you | 12 | FA 2 | [KT1Xobej4mc6XgEjDoJoHtTKgbD1ELMvcQuL](https://better-call.dev/mainnet/KT1Xobej4mc6XgEjDoJoHtTKgbD1ELMvcQuL/storage) | 0 |
 | yyXTZ (uxtz/xtz LP token)| 12 | FA 1.2 | [KT1NtfNBPAo8UrcMexMyrKR5WCHb3VRiocvx](https://better-call.dev/mainnet/KT1NtfNBPAo8UrcMexMyrKR5WCHb3VRiocvx/storage) | 0 |
-| stXTZ | 6 | FA 1.2 | [KT1KXKhkxDezoa8G3WvPtsrgNTs5ZQwhpYZN](https://better-call.dev/mainnet/KT1KXKhkxDezoa8G3WvPtsrgNTs5ZQwhpYZN/storage) | 0 |
+| stXTZ | 6 | FA 2 | [KT1KXKhkxDezoa8G3WvPtsrgNTs5ZQwhpYZN](https://better-call.dev/mainnet/KT1KXKhkxDezoa8G3WvPtsrgNTs5ZQwhpYZN/storage) | 0 |
 
 ## Youves Synthetic Assets Engine contracts
 | engine | contract | status |option contract|
