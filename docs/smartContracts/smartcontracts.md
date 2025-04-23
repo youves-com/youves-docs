@@ -126,6 +126,7 @@ title: Smart Contracts
 | New Proxy / Reward Collector for Unified Staking rewards | [KT1KXvsh7vnPUkBj1oG1E3LUoFnKHsf7Wixo](https://better-call.dev/mainnet/KT1KXvsh7vnPUkBj1oG1E3LUoFnKHsf7Wixo/storage) | inactive |
 | Stakes registry / Stake Manager | [KT1Ge5usHwAAH12PDxwP8FFYMdbMbXSRXSz4](https://better-call.dev/mainnet/KT1Ge5usHwAAH12PDxwP8FFYMdbMbXSRXSz4/storage) | active |
 | stXTZ Processors / Script Updater | [KT198mB5VXfeftAXbo3dqkEMjR3oWShEoazY](https://better-call.dev/mainnet/KT198mB5VXfeftAXbo3dqkEMjR3oWShEoazY/storage) | active |
+| youves GasStation | [KT1FThqponAJi56EAiotSS64egW2eThGxDA6](https://better-call.dev/mainnet/KT1FThqponAJi56EAiotSS64egW2eThGxDA6/storage) | active |
 
 ## DAO
 | Description | contract | active/inactive |
