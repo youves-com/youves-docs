@@ -14,6 +14,7 @@ title: Smart Contracts
 | cchf | 12 | FA 2 | [KT1LrEJsaTR5vMdwjvASTtFPUbk2wnX3P166](https://better-call.dev/mainnet/KT1LrEJsaTR5vMdwjvASTtFPUbk2wnX3P166/storage) | 0 |
 | you | 12 | FA 2 | [KT1Xobej4mc6XgEjDoJoHtTKgbD1ELMvcQuL](https://better-call.dev/mainnet/KT1Xobej4mc6XgEjDoJoHtTKgbD1ELMvcQuL/storage) | 0 |
 | yyXTZ (uxtz/xtz LP token)| 12 | FA 1.2 | [KT1NtfNBPAo8UrcMexMyrKR5WCHb3VRiocvx](https://better-call.dev/mainnet/KT1NtfNBPAo8UrcMexMyrKR5WCHb3VRiocvx/storage) | 0 |
+| stXTZ | 6 | FA 1.2 | [KT1KXKhkxDezoa8G3WvPtsrgNTs5ZQwhpYZN](https://better-call.dev/mainnet/KT1KXKhkxDezoa8G3WvPtsrgNTs5ZQwhpYZN/storage) | 0 |
 
 ## Youves Synthetic Assets Engine contracts
 | engine | contract | status |option contract|
@@ -56,6 +57,7 @@ title: Smart Contracts
 | ubtc staking | [KT19bkpis4NSDnt6efuh65vYxMaMHBoKoLEw](https://better-call.dev/mainnet/KT19bkpis4NSDnt6efuh65vYxMaMHBoKoLEw/storage) | legacy |
 | uusd staking | [KT1Lz5S39TMHEA7izhQn8Z1mQoddm6v1jTwH](https://better-call.dev/mainnet/KT1Lz5S39TMHEA7izhQn8Z1mQoddm6v1jTwH/storage) | legacy |
 | unified staking test mainnet | [KT1XUwJ7vRJaZRx3PuYbKxvmHmshZ5qFX3tM](https://better-call.dev/mainnet/KT1XUwJ7vRJaZRx3PuYbKxvmHmshZ5qFX3tM/storage) | test |
+| stXTZ staking | [KT1FRN2RmitUkyyovtjRMrU1G9zwKzgESXm8](https://better-call.dev/mainnet/KT1FRN2RmitUkyyovtjRMrU1G9zwKzgESXm8/storage) | active |
 
 ## Youves DEXes
 | flat curve | Mainnet contract | active/legacy |
@@ -123,6 +125,7 @@ title: Smart Contracts
 | Reward Collector / Proxy for Unified Staking rewards | [KT1EhQsrb7f5rHWBE9MizBtS5wmAw3F8USxB](https://better-call.dev/mainnet/KT1EhQsrb7f5rHWBE9MizBtS5wmAw3F8USxB/storage) | inactive |
 | New Proxy / Reward Collector for Unified Staking rewards | [KT1KXvsh7vnPUkBj1oG1E3LUoFnKHsf7Wixo](https://better-call.dev/mainnet/KT1KXvsh7vnPUkBj1oG1E3LUoFnKHsf7Wixo/storage) | inactive |
 | Stakes registry / Stake Manager | [KT1Ge5usHwAAH12PDxwP8FFYMdbMbXSRXSz4](https://better-call.dev/mainnet/KT1Ge5usHwAAH12PDxwP8FFYMdbMbXSRXSz4/storage) | active |
+| stXTZ Processors / Script Updater | [KT198mB5VXfeftAXbo3dqkEMjR3oWShEoazY](https://better-call.dev/mainnet/KT198mB5VXfeftAXbo3dqkEMjR3oWShEoazY/storage) | active |
 
 ## DAO
 | Description | contract | active/inactive |
