@@ -1,8 +1,6 @@
-# stXTZ - Staked Tezos by stacy.fi
+# stXTZ - Liquid Staked Tezos 
 
-###stXTZ - liquid staked Tezos XTZ brought to you by the youves DAO.
-
-stacy.fi is a staking platform which allows users to earn staking rewards on Tezos while maintaining full liquidity of their funds, by holding stXTZ tokens.
+stXTZ is a FA2 compliant token, representing staked XTZ, Tezos' native token. [stacy.fi](https://stacy.fi/), built buy Youves contributors, is a staking platform which allows users to earn staking rewards on Tezos while maintaining full liquidity of their funds, by holding stXTZ tokens.
 
 ### Introduction
 
