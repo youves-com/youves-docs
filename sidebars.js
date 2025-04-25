@@ -169,7 +169,14 @@ module.exports = {
       ],
       collapsed: true,
     },
-
+    {
+      type: "category",
+      label: "stXTZ",
+      items: [
+        "stxtz/stXTZ",
+      ],
+      collapsed: true,
+    },
     {
       type: "category",
       label: "Postmortems",
