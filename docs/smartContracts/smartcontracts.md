@@ -57,7 +57,7 @@ title: Smart Contracts
 | ubtc staking | [KT19bkpis4NSDnt6efuh65vYxMaMHBoKoLEw](https://better-call.dev/mainnet/KT19bkpis4NSDnt6efuh65vYxMaMHBoKoLEw/storage) | legacy |
 | uusd staking | [KT1Lz5S39TMHEA7izhQn8Z1mQoddm6v1jTwH](https://better-call.dev/mainnet/KT1Lz5S39TMHEA7izhQn8Z1mQoddm6v1jTwH/storage) | legacy |
 | unified staking test mainnet | [KT1XUwJ7vRJaZRx3PuYbKxvmHmshZ5qFX3tM](https://better-call.dev/mainnet/KT1XUwJ7vRJaZRx3PuYbKxvmHmshZ5qFX3tM/storage) | test |
-| stXTZ staking | [KT1FRN2RmitUkyyovtjRMrU1G9zwKzgESXm8](https://better-call.dev/mainnet/KT1FRN2RmitUkyyovtjRMrU1G9zwKzgESXm8/storage) | active |
+| stXTZ staking pool| [KT1FRN2RmitUkyyovtjRMrU1G9zwKzgESXm8](https://better-call.dev/mainnet/KT1FRN2RmitUkyyovtjRMrU1G9zwKzgESXm8/storage) | active |
 
 ## Youves DEXes
 | flat curve | Mainnet contract | active/legacy |
