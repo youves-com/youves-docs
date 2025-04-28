@@ -2,9 +2,9 @@
 title: Postmortem Incident 10
 ---
 
-# YIP-9 Error on execution
+## YIP-9 Error on execution
 
-Date: 2024-04-28
+Date: 2025-04-28
 
 Authors: Markus
 
@@ -59,13 +59,13 @@ What was the exact timeline of the relevant events/actions?
 
 (all times CET)
 
-2025-04-24 18:30 contributor cannot execute YIP-9, alerts co-contributors
-2025-04-24 19:15 error in ordering is suspected
-2025-04-28 09:00 error in ordering is confirmed
-2025-04-28 12:00 exact ghostnet setup is ready, ghostnet vote starts
-2025-04-28 14:02 first execution suceeds
-2025-04-28 14:30 second lambda is submitted, with slight changes
-2025-04-18 15:15 second lambda is sucessfully executed
+2025-04-24 18:30 contributor cannot execute YIP-9, alerts co-contributors  
+2025-04-24 19:15 error in ordering is suspected  
+2025-04-28 09:00 error in ordering is confirmed  
+2025-04-28 12:00 exact ghostnet setup is ready, ghostnet vote starts  
+2025-04-28 14:02 first execution suceeds  
+2025-04-28 14:30 second lambda is submitted, with slight changes  
+2025-04-18 15:15 second lambda is sucessfully executed  
 
 
 
