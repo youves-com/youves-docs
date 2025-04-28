@@ -192,7 +192,6 @@ module.exports = {
         "postmortems/postmortem_incident_9",
         "postmortems/postmortem_incident_10"
       ],
-      ],
       collapsed: true,
     },
     "glossary/Glossary",
