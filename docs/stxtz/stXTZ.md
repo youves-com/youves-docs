@@ -27,6 +27,8 @@ Stacy.fi was build on the following components:
 
 #### Smart contracts
 
+For smart contract addresses, please consult: [smartcontracts](/smartContracts/smartcontracts)
+
 ##### Pool contract
 
 The pool contracts keeps track of the staked balance and the intermediate states between depositing and staking as well as unstaking and withdrawal of funds. It mints or burns stXTZ, when triggered by a manager, an automated signer (read more about their role below). The pool contract also holds a list of allowed managers. The pool mainy consists of queues which ensure to keep track of staking/minting and unstaking/burning processes. If a user decides to unstake stXTZ, the pool ensures that Tezos' current waiting period for unstaking operations is enforced. 
@@ -60,7 +62,7 @@ Initially the solution starts with one baking node, run by Ubinetic AG, by exper
 
 As baking rewards are received, managers constantly monitor the balances and update the tracked balances in the pool contract. This means the amount of XTZ backing all stXTZ tokens in circulation is gradually increasing, which, in turn, causes the value of 1 stXTZ token (expressed in XTZ) to rise slowly. In the event of a slashing, the managers also track the balance change in the stXTZ pool contract, and the value of 1 stXTZ token may decrease.
 
-Additionally, each time the signers detect a balance increase due to baking rewards, 20% of these rewards will be immediately minted as stXTZ at the current stXTZ/XTZ price as the pool contract calculates it on every update. These stXTZ tokens will be sent to the Youves DAO reward collector. From there, 50% of the collected stXTZ rewards will be distributed as compensation to the baking node provider, while the other 50% will be retained by the DAO for future YOU token buybacks, in the same way current rewards from engines and swaps are managed. This means that 80% of the staking rewards will be accrued inside the stXTZ token. These initial parameters can be adjusted through a governance vote as the protocol evolves.
+Additionally, each time the signers detect a balance increase due to baking rewards, 10% of these rewards will be immediately minted as stXTZ at the current stXTZ/XTZ price as the pool contract calculates it on every update. These stXTZ tokens will be sent to the Youves DAO reward collector. From there, 50% of the collected stXTZ rewards will be distributed as compensation to the baking node provider, while the other 50% will be retained by the DAO for future YOU token buybacks, in the same way current rewards from engines and swaps are managed. This means that 90% of the staking rewards will accrue inside the stXTZ token. These initial parameters can be adjusted through a governance vote as the protocol evolves.
 
 ### Is it safe to interact with this?
 All involved smart contracts and Acurast scripts have undergone extensive testing and a security audit by both internal developers and an external third party. The smart contract logic has been simplified as much as possible to ensure safe and predictable operation. However, certain risks may still remain at the code level, system level, and due to the nature of staking on Tezos. Slashings can occur if the baker does not function as intended.
