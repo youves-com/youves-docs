@@ -7,7 +7,7 @@ stXTZ is an FA2 compliant token. Each stXTZ token represents a share of the stXT
 
 ### How is the price of 1 stXTZ calculated?
  
-'price' = 'sum of all XTZ staked' / 'circulating supply of stXTZ'
+`price` = `sum of all XTZ staked` / `circulating supply of stXTZ`
 
 ### How can a user get stXTZ?
 
