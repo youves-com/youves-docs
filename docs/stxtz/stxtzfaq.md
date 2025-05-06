@@ -33,3 +33,7 @@ When the user redeems stXTZ for XTZ, the same applies: The currently price of st
 
 **Unstaking** takes more time, due to protocol contraints. When a user unstakes, the unstake is immediately triggered, but the request will stay in a withdrawal queue until 4 cycles have passed (currently 4 days), then the user can request the final withdrawal of his XTZ. During these 4 days, new baking rewards will not be added to this amount but if slashings occur, the amount to be withdrawn will be slashed pro rata - mirroring the Tezos protocol to some extent.
 
+### Why is the price of stXTZ/XTZ on the staking pool different from the CPMM swap?
+
+While the stXTZ/XTZ price on the staking pool is determined by the amount of XTZ staked / amount of stXTZ in ciculation, the price on the CPMM is determined by market participants and liquidity providers. The CPMM is a classic Constant Product Market maker contract, which inlcudes slippage and fees, depending on the amounts traded and on the existing liqudity.
+
