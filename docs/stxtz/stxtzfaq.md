@@ -7,7 +7,7 @@ stXTZ is an FA2 compliant token. Each stXTZ token represents a share of the stXT
 
 ### How is the price of 1 stXTZ calculated? 
  
-`price` = `sum of all XTZ staked` / `circulating supply of stXTZ`
+The price of stXTZ expressed XTZ (stXTZ/XTZ) can be calculated as follows: `price` = `sum of all XTZ staked` / `circulating supply of stXTZ`
 
 The price of stXTZ/XTZ can be fetched via the view `fetch_price` the [stXTZ pool contract](https://better-call.dev/mainnet/KT1FRN2RmitUkyyovtjRMrU1G9zwKzgESXm8/views)
 
@@ -21,8 +21,7 @@ Two ways:
 
 ### Why do I receive less stXTZ than I deposited XTZ?
 
-After a user deposited XTZ to the stXTZ pool, the user's amount is staked. At this time, the current price of stXTZ is fetched and an amount of stXTZ is minted to the account the user specified. The amount of stXTZ minted is calculated like this:
+After a user deposited XTZ to the stXTZ pool, the user's amount is staked. At this time, the current price of stXTZ is fetched from the pool contract and an amount of stXTZ is minted to the account the user specified. The amount of stXTZ minted is calculated like this:
 
-$
-stXTZ minted = \frac{\text{Deposited XTZ}}{\text{current stXTZ/XTZ price}}
-$
+`stXTZ to mint` = `Deposited XTZ}` \ `current stXTZ/XTZ price`
+
