@@ -8,7 +8,7 @@ stXTZ is an FA2 compliant token. Each stXTZ token represents a share of the stXT
 ### How is the price of 1 stXTZ calculated?
  
 $
-price = \frac{\text{supply of stXTZ}}{\text{XTZ on stXTZ bakers}}
+price =  {supply of stXTZ \above{2pt} XTZ on stXTZ bakers}     
 $
 
 ### How can a user get stXTZ?
