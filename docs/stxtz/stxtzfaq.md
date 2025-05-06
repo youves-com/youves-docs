@@ -5,9 +5,11 @@ title: stXTZ FAQ
 ###  What is the stXTZ token?
 stXTZ is an FA2 compliant token. Each stXTZ token represents a share of the stXTZ pool, which represents the sum of XTZ staked by stXTZ bakers. 
 
-### How is the price of 1 stXTZ calculated?
+### How is the price of 1 stXTZ calculated? 
  
 `price` = `sum of all XTZ staked` / `circulating supply of stXTZ`
+
+The price of stXTZ/XTZ can be fetched via the view `fetch_price` the [stXTZ pool contract](https://better-call.dev/mainnet/KT1FRN2RmitUkyyovtjRMrU1G9zwKzgESXm8/views)
 
 ### How can a user get stXTZ?
 
