@@ -25,3 +25,11 @@ After a user deposited XTZ to the stXTZ pool, the user's amount is staked. At th
 
 `stXTZ to mint` = `Deposited XTZ}` \ `current stXTZ/XTZ price`
 
+When the user redeems stXTZ for XTZ, the same applies: The currently price of stXTZ/XTZ is fetched and the respective amount of XTZ will be unstaked and, after a waiting period will be paid out to the user. Note: Slashings which can occur aven after a user initiated the redemption, can impact the amount of XTZ paid out.
+
+### How long do I need to wait if I stake or unstake?
+
+**Staking** happens almost immediately after a deposit: After a user deposits XTZ to the contract, the automated baker is triggered to claim and stake the amount. In the same operation group, the respective amount of stXTZ will be minted to the account the user's account (or any other, which can be specified on the respective entry point). 
+
+**Unstaking** takes more time, due to protocol contraints. When a user unstakes, the unstake is immediately triggered, but the request will stay in a withdrawal queue until 4 cycles have passed (currently 4 days), then the user can request the final withdrawal of his XTZ. During these 4 days, new baking rewards will not be added to this amount but if slashings occur, the amount to be withdrawn will be slashed pro rata - mirroring the Tezos protocol to some extent.
+
