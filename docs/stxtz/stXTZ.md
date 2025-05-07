@@ -47,7 +47,7 @@ The manager contract contains a list of Acurast signers which are sharing the sa
 
 ##### stXTZ/XTZ cpmm
 
-Alongside with the staking pool setup, a CPMM will be deployed, which allows users to sell stXTZ directly against XTZ, without having to wait 14 days (under the current Tezos protocol), while other users can buy stXTZ at a discount in order to unstake or use them.
+Alongside with the staking pool setup, a CPMM will be deployed, which allows users to sell stXTZ directly against XTZ, without having to wait 4 cycles (under the current Tezos protocol), while other users can buy stXTZ at a discount in order to unstake or use them.
 
 #### Managers
 
