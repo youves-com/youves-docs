@@ -4,7 +4,7 @@ stXTZ is a FA2 compliant token, representing staked XTZ, Tezos' native token. [s
 
 ### Introduction
 
-Tezos' Paris B protocol upgrade came with the novelty that holders of XTZ needed to decide if they want to continue using delegation with less rewards than before or to stake their XTZ for full rewards, but then also accept their XTZ being locked for 14 days after unstaking. This protocol upgrade had a big impact on DeFi platforms like youves: smart contracts which lock XTZ would not be able to profit of staking, therefore these products suddenly became a lot less atractive for users. 
+Tezos' Paris B protocol upgrade came with the novelty that holders of XTZ needed to decide if they want to continue using delegation with less rewards than before or to stake their XTZ for full rewards, but then also accept their XTZ being locked for 4 cycles (roughly 4 days) after unstaking. This protocol upgrade had a big impact on DeFi platforms like youves: smart contracts which lock XTZ would not be able to profit of staking, therefore these products suddenly became a lot less atractive for users. 
 
 To counter this, youves core contributors from Ubinetic teamed up with Acurast to come up with a solution similar to staking tokens in other ecosystems, for example stETH (Lido) on Ethereum: Users deposit the native currency (XTZ) and receive a token (stXTZ) which accrues the baking rewards. 
 
