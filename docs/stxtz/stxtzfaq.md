@@ -17,7 +17,7 @@ Two ways:
 
 1. Deposit XTZ in the stXTZ pool, using the stacy.fi frontend or the `deposit` entrypoint on the stXTZ pool contract. Once the deposited XTZ get's staked, stXTZ will be minted to the account specified upon deposit. The price of stXTZ is tracked in the pool contract. A user receives the amount of stXTZ corresponding to the current price.
 
-2. Swap XTZ to stXTZ in the stXTZ/XTZ CPMM. The CPMM is a classic Constant Product Market Maker contract. Liquidity providers can deposit stXTZ and XTZ and earn trading fees. Traders can swap stXTZ to XTZ and vice versa. The price is determined by the liquidity in the CPMM and the tride size, as in any classic CPMM.
+2. Swap XTZ to stXTZ in the stXTZ/XTZ CPMM. The CPMM is a classic Constant Product Market Maker contract. Liquidity providers can deposit stXTZ and XTZ and earn trading fees. Traders can swap stXTZ to XTZ and vice versa. The price is determined by the liquidity in the CPMM and the trade size, as in any classic CPMM.
 
 ### Why do I receive less stXTZ than I deposited XTZ?
 
@@ -36,4 +36,8 @@ When the user redeems stXTZ for XTZ, the same applies: The currently price of st
 ### Why is the price of stXTZ/XTZ on the staking pool different from the CPMM swap?
 
 While the stXTZ/XTZ price on the staking pool is determined by the amount of XTZ staked / amount of stXTZ in ciculation, the price on the CPMM is determined by market participants and liquidity providers. The CPMM is a classic Constant Product Market maker contract, which inlcudes slippage and fees, depending on the amounts traded and on the existing liqudity.
+
+### Does stacy.fi take part in Tezos governance?
+
+Currently not, but depending on the future stake size, the solution can be extended linked to youves governance. A YIP would set a signal for the next vote and the automated signers would observe and inject the vote according to the YIPs result.
 
