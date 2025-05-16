@@ -10,6 +10,8 @@ To counter this, youves core contributors from Ubinetic teamed up with Acurast t
 
 ### stXTZ properties
 
+<img alt="stXTZ" src={useBaseUrl("/img/stxtz200x.png")} />
+
 stXTZ is FA2 compliant token which represents a share of the stXTZ staking pool. stXTZ has a value expressed in XTZ which can easily be calculated by dividing the **sum of all staked XTZ** in the stXTZ pool by the **total supply of stXTZ**.
 
 For example, if the solution holds 11000 staked XTZ and stXTZ has a supply of 10000, the value or price of 1 stXTZ is 1.1 XTZ.
