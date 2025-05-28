@@ -34,7 +34,7 @@ Stacy.fi was build on the following components:
 
 #### Smart contracts
 
-For smart contract addresses, please consult: [smartcontracts](https://docs.youves.com/smartContracts/smartcontracts/)
+For smart contract addresses, please consult: [smartcontracts](/smartContracts/smartcontracts/)
 
 ##### Pool contract
 
