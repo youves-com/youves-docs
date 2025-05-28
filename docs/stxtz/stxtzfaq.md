@@ -1,7 +1,7 @@
 ---
 title: stXTZ FAQ
 ---
-
+import useBaseUrl from "@docusaurus/useBaseUrl";
 ###  What is the stXTZ token?
 stXTZ is an FA2 compliant token. Each stXTZ token represents a share of the stXTZ pool, which represents the sum of XTZ staked by stXTZ bakers. 
 
