@@ -15,7 +15,7 @@ title: Smart Contracts
 | you | 12 | FA 2 | [KT1Xobej4mc6XgEjDoJoHtTKgbD1ELMvcQuL](https://better-call.dev/mainnet/KT1Xobej4mc6XgEjDoJoHtTKgbD1ELMvcQuL/storage) | 0 |
 | yyXTZ (uxtz/xtz LP token)| 12 | FA 1.2 | [KT1NtfNBPAo8UrcMexMyrKR5WCHb3VRiocvx](https://better-call.dev/mainnet/KT1NtfNBPAo8UrcMexMyrKR5WCHb3VRiocvx/storage) | 0 |
 | stXTZ | 6 | FA 2 | [KT1KXKhkxDezoa8G3WvPtsrgNTs5ZQwhpYZN](https://better-call.dev/mainnet/KT1KXKhkxDezoa8G3WvPtsrgNTs5ZQwhpYZN/storage) | 0 |
-| bridged stXTZ on Etherlink | 6 | ERC-20 | [0x01F07f4d78d47A64F4C3B2b65f513f15Be6E1854](https://explorer.etherlink.com/token/0x01F07f4d78d47A64F4C3B2b65f513f15Be6E1854) | - |
+| bridged stXTZ on Etherlink | 6 | ERC20 | [0x01F07f4d78d47A64F4C3B2b65f513f15Be6E1854](https://explorer.etherlink.com/token/0x01F07f4d78d47A64F4C3B2b65f513f15Be6E1854) |  |
 
 ## Youves Synthetic Assets Engine contracts
 | engine | contract | status |option contract|
