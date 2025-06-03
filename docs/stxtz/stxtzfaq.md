@@ -37,6 +37,10 @@ When the user redeems stXTZ for XTZ, the same applies: The currently price of st
 
 While the stXTZ/XTZ price on the staking pool is determined by the amount of XTZ staked / amount of stXTZ in ciculation, the price on the CPMM is determined by market participants and liquidity providers. The CPMM is a classic Constant Product Market maker contract, which inlcudes slippage and fees, depending on the amounts traded and on the existing liqudity.
 
+### What is the total supply of stXTZ?
+
+The supply of stXTZ depends on how many XTZ are deposited in the Stacy staking pool. Upon deposit an amount of stXTZ is minted, depending on the current price of XTZ/stXTZ. The amount of stXTZ cannot be higher than the amount of XTZ in circulation. The total supply of stXTZ is displayed here: [Total supply of stXTZ](https://supply.stacy.fi/supply/total/stxtz).
+
 ### Does stacy.fi take part in Tezos governance?
 
 Currently not, but depending on the future stake size, the solution can be extended linked to youves governance. A YIP would set a signal for the next vote and the automated signers would observe and inject the vote according to the YIPs result.
