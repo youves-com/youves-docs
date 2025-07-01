@@ -83,7 +83,7 @@ In order to determine the the voting power of a stake, this `stake_weight` is ap
 <br/><br/>
 
 ```python  
-votes = (initialStake + accumulatedRewards - accumulatedBailouts) * voteWeightPercentage
+votes = (initialStake + accumulatedRewards) * voteWeightPercentage
 ```
 <br/><br/>
 
@@ -112,7 +112,7 @@ Once the cooldown period ended, the stake continues to earn rewards as if it sti
 <br/><br/>
 
 ```python
-withdrawalAmount = initialStake + accumulatedRewards - accumulatedBailouts
+withdrawalAmount = initialStake + accumulatedRewards
 ```
 <br/><br/>
 
@@ -120,7 +120,7 @@ Users need to withdraw their stake within the timespan defined in `max_withdraw_
 
 #### Kickout
 
-After the cooldown period ran out, a user needs to withdraw his stake within the timespan specified in `max_withdraw_delay`. If the user doesn't withdraw his stake within that timeframe, other users can kick the stake out, by calling the `kickout` entrypoint and providing the stake's ID. Upon kickout the user's tokens from the stake, including the accumulated rewards minus the acumulated bailouts, will be transferred back to the original stake owner, as if it was withdrawn, but the user initiating the kickout will receive a reward that consists of a percetage of the affected stake's accumulated rewards, as defined in `kicker_reward_ratio`.
+After the cooldown period ran out, a user needs to withdraw his stake within the timespan specified in `max_withdraw_delay`. If the user doesn't withdraw his stake within that timeframe, other users can kick the stake out, by calling the `kickout` entrypoint and providing the stake's ID. Upon kickout the user's tokens from the stake, including the accumulated rewards, will be transferred back to the original stake owner, as if it was withdrawn, but the user initiating the kickout will receive a reward that consists of a percetage of the affected stake's accumulated rewards, as defined in `kicker_reward_ratio`.
 
 This means users need to observe the cooldown period and withdraw actively in order to retain the full balance of the stake and it's rewards. Otherwise the kicker will receive the defined percentage of the accumulated rewards of the kicked out stake.
 
