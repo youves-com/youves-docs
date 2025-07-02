@@ -174,7 +174,8 @@ module.exports = {
       label: "stXTZ",
       items: [
         "stxtz/stXTZ",
-        "stxtz/stxtzfaq",     
+        "stxtz/stxtzfaq",
+        "stxtz/stxtzonetherlink",
       ],
       collapsed: true,
     },
