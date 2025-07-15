@@ -30,6 +30,9 @@ After a user deposited XTZ to the stXTZ pool, the user's amount is staked. At th
 
 When the user redeems stXTZ for XTZ, the same applies: The currently price of stXTZ/XTZ is fetched and the respective amount of XTZ will be unstaked and, after a waiting period will be paid out to the user. Note: Slashings which can occur aven after a user initiated the redemption, can impact the amount of XTZ paid out.
 
+### What are the risk involved in holding stXTZ?
+Under normal conditions, the price of stXTZ in XTZ should slowly increase as rewards are coming in. But the price of stXTZ/XTZ can also drop, if the baker is being slashed. Slashing is an essential part of the security model of the Tezos Blockchain, [read more here:](https://octez.tezos.com/docs/active/consensus.html#slashing-rio). In thi searly version of stXTZ, only one baker, operated by Ubinetic AG is staking all the XTZ. In future versions, multiple bakers can take part, but they need to have a separate stake that acts as an insurance against being slashed.
+
 ### How long do I need to wait if I stake or unstake?
 
 **Staking** happens almost immediately after a deposit: After a user deposits XTZ to the contract, the automated baker is triggered to claim and stake the amount. In the same operation group, the respective amount of stXTZ will be minted to the account the user's account (or any other, which can be specified on the respective entry point). 
