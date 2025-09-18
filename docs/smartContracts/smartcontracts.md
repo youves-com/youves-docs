@@ -128,10 +128,12 @@ title: Smart Contracts
 | New Proxy / Reward Collector for Unified Staking rewards | [KT1KXvsh7vnPUkBj1oG1E3LUoFnKHsf7Wixo](https://better-call.dev/mainnet/KT1KXvsh7vnPUkBj1oG1E3LUoFnKHsf7Wixo/storage) | inactive |
 | Stakes registry / Stake Manager | [KT1Ge5usHwAAH12PDxwP8FFYMdbMbXSRXSz4](https://better-call.dev/mainnet/KT1Ge5usHwAAH12PDxwP8FFYMdbMbXSRXSz4/storage) | active |
 | stXTZ Processors / Script Updater | [KT198mB5VXfeftAXbo3dqkEMjR3oWShEoazY](https://better-call.dev/mainnet/KT198mB5VXfeftAXbo3dqkEMjR3oWShEoazY/storage) | active |
+| stXTZ Safeguard | [KT1PcfTxmYvGJn9KBNgNFjhZrF6Bu9FW6Ar1](https://better-call.dev/mainnet/KT1PcfTxmYvGJn9KBNgNFjhZrF6Bu9FW6Ar1/storage)| active |
 | youves GasStation | [KT1FThqponAJi56EAiotSS64egW2eThGxDA6](https://better-call.dev/mainnet/KT1FThqponAJi56EAiotSS64egW2eThGxDA6/storage) | active |
 | Etherlink bridge: stXTZ bridge ticketer contract | [KT1BCKnqrbhqCUpuvY8PQ5WCQq39qUJD97M3](https://better-call.dev/mainnet/KT1BCKnqrbhqCUpuvY8PQ5WCQq39qUJD97M3/storage) | active |
 | Etherlink bridge: stXTZ bridge helper contract | [KT1Boa3Cjj9T8GkkuMSJDNDJ9hkRrD1c1Fr9](https://better-call.dev/mainnet/KT1Boa3Cjj9T8GkkuMSJDNDJ9hkRrD1c1Fr9/storage) | active |
 | Etherlink bridge: stXTZ ERC20 token | [0x01F07f4d78d47A64F4C3B2b65f513f15Be6E1854](https://explorer.etherlink.com/token/0x01F07f4d78d47A64F4C3B2b65f513f15Be6E1854) | active |
+
 
 
 ## DAO
