@@ -27,6 +27,10 @@ For example, if the solution now receives 5 XTZ in rewards, it holds 11005 stake
 
 But where there are rewards, there are risks as well: If any of the stXTZ bakers gets slashed for double baking or other punishable events while participating in Tezos validation, the price of stXTZ can suddenly decrease, because slashing immediately reduces the staked balance.
 
+### stXTZ security audit
+
+The components involved in stXTZ underwent an independent security audit conducted by Inference AG: [stXTZ security audit](https://github.com/InferenceAG/ReportPublications/blob/master/Inference%20AG%20-%20TF%20-%20stXTZ%20-%20v1.0.pdf)
+
 
 ### How does it work?
 
