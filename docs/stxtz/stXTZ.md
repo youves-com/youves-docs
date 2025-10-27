@@ -74,6 +74,8 @@ Additionally, each time the signers detect a balance increase due to baking rewa
 ### Is it safe to interact with this?
 All involved smart contracts and Acurast scripts have undergone extensive testing and a security audit by both internal developers and an external third party. The smart contract logic has been simplified as much as possible to ensure safe and predictable operation. However, certain risks may still remain at the code level, system level, and due to the nature of staking on Tezos. Slashings can occur if the baker does not function as intended.
 
+[stXTZ security audit by Inference AG](https://github.com/InferenceAG/ReportPublications/blob/master/Inference%20AG%20-%20TF%20-%20stXTZ%20-%20v1.0.pdf)
+
 ### How is the youves DAO involved?
 
 stacy.fi, the stXTZ solution, was developed by the youves core contributors from Ubinetic AG, on behalf of the youves DAO. stXTZ will serve as an additional source of rewards for the youves DAO. If the governance vote is accepted, the youves DAO, which consists of the combined vote weight of all YOU token stakers, will be the sole entity responsible for administering the stXTZ pool contract, the token contract, and the manager contract.
