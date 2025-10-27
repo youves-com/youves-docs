@@ -19,3 +19,4 @@ The Audit reports can be found in the links below:
 4. [youves DAO](https://github.com/InferenceAG/ReportPublications/blob/master/Inference%20AG%20-%20Youves%20-%20DAO%20-%201.0.pdf)
 5. [youves checker](https://github.com/InferenceAG/ReportPublications/blob/master/Inference%20AG%20-%20Ubinetic%20-%20Checker%20for%20Youves%20-%20v1.0.pdf)
 6. [improved flat curves (target flat curves)](https://github.com/InferenceAG/ReportPublications/blob/master/Inference%20AG%20-%20Ubinetic%20-%20Improved%20Flat%20Curve%20for%20Youves%20-%20v1.0.pdf)
+7. [Stacy.fi](https://github.com/InferenceAG/ReportPublications/blob/master/Inference%20AG%20-%20TF%20-%20stXTZ%20-%20v1.0.pdf)
