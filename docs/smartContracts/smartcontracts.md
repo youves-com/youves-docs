@@ -133,6 +133,7 @@ title: Smart Contracts
 | Etherlink bridge: stXTZ bridge ticketer contract | [KT1BCKnqrbhqCUpuvY8PQ5WCQq39qUJD97M3](https://better-call.dev/mainnet/KT1BCKnqrbhqCUpuvY8PQ5WCQq39qUJD97M3/storage) | active |
 | Etherlink bridge: stXTZ bridge helper contract | [KT1Boa3Cjj9T8GkkuMSJDNDJ9hkRrD1c1Fr9](https://better-call.dev/mainnet/KT1Boa3Cjj9T8GkkuMSJDNDJ9hkRrD1c1Fr9/storage) | active |
 | Etherlink bridge: stXTZ ERC20 token | [0x01F07f4d78d47A64F4C3B2b65f513f15Be6E1854](https://explorer.etherlink.com/token/0x01F07f4d78d47A64F4C3B2b65f513f15Be6E1854) | active |
+| Oracle adapter for uUSD/SIRS V2 engine | [KT1HjKXcFXqMkk3e49sKkr2ordFeK6r2QA3i](https://better-call.dev/mainnet/KT1HjKXcFXqMkk3e49sKkr2ordFeK6r2QA3i/storage) | active |
 
 
 
@@ -164,7 +165,7 @@ The Youves Operations multisig is a 2/3 multisig wallet, controlled by youves co
 |CHFXTZ|Proxy Oracle|[KT1TYSXHmkGu7QSsiQKCahWpKtG3JtFgN2kf](https://better-call.dev/mainnet/KT1TYSXHmkGu7QSsiQKCahWpKtG3JtFgN2kf)|yes|
 |Defi Index Oracle|Index oracle|[KT1P8Ep9y8EsDSD9YkvakWnDvF2orDcpYXSq](https://better-call.dev/mainnet/KT1P8Ep9y8EsDSD9YkvakWnDvF2orDcpYXSq)|yes|
 |Defi|Proxy Oracle|[KT1FJNdDbg7KmY9i7NcxSABpZmkbDWbdp7cR](https://better-call.dev/mainnet/KT1FJNdDbg7KmY9i7NcxSABpZmkbDWbdp7cR)|no|
-|SIRSUSD|Proxy Oracle|[KT1VCFYwXiFhmzjd6VRpkPJBF6DvRSf3sF2X](https://better-call.dev/mainnet/KT1VCFYwXiFhmzjd6VRpkPJBF6DvRSf3sF2X)|no|
+|SIRSUSD|Proxy Oracle (inactive)|[KT1VCFYwXiFhmzjd6VRpkPJBF6DvRSf3sF2X](https://better-call.dev/mainnet/KT1VCFYwXiFhmzjd6VRpkPJBF6DvRSf3sF2X)|no|
 |SIRS|DEX|[KT1GqQqgLji2T5QMfzoAXgDt9T7ur1LhqfpD](https://better-call.dev/mainnet/KT1GqQqgLji2T5QMfzoAXgDt9T7ur1LhqfpD)|no|
 |USDTUSD|Proxy Oracle|[KT1XM1vtYnMkDFxUqy4uHCbXMw9h2qJZojWq](https://better-call.dev/mainnet/KT1XM1vtYnMkDFxUqy4uHCbXMw9h2qJZojWq)|no|
 |BTCUSD|Proxy oracle|[KT1R6XgLEtpWt4bUqG5aJzd8Pe2o1a4kHfKz](https://better-call.dev/mainnet/KT1R6XgLEtpWt4bUqG5aJzd8Pe2o1a4kHfKz)|no|
@@ -188,7 +189,8 @@ Don't use directly, only via proxy, see below
 
 |Pair(s)| Type| mainnet contract|has admin|
 |---|---|---|---|
-|Multi|On Demand Oracle|[KT1ExbCyFbsvPQTUitHAK7HSfYkJgiCtBGpM](https://better-call.dev/mainnet/KT1ExbCyFbsvPQTUitHAK7HSfYkJgiCtBGpM)|yes|
+|Multi|On Demand Oracle|[KT1LrQggTkXJHCRC4YDdbVHdtBWad9Vbp56a](https://better-call.dev/mainnet/KT1LrQggTkXJHCRC4YDdbVHdtBWad9Vbp56a)|yes|
+|Multi|On Demand Oracle Legacy (inactive)|[KT1ExbCyFbsvPQTUitHAK7HSfYkJgiCtBGpM](https://better-call.dev/mainnet/KT1ExbCyFbsvPQTUitHAK7HSfYkJgiCtBGpM)|yes|
 |Multi|On Demand Oracle Legacy (inactive)|[KT199q9znUXy9L7zcY2SYPNEtDpu5EnxP1VN](https://better-call.dev/mainnet/KT199q9znUXy9L7zcY2SYPNEtDpu5EnxP1VN)|yes|
 
 ### Main On Demand Oracle Proxy
