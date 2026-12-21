@@ -198,5 +198,6 @@ module.exports = {
     },
     "glossary/Glossary",
     "smartContracts/smartcontracts",
+    "smartContracts/youves-sundown",
   ],
 };
