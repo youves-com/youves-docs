@@ -59,16 +59,16 @@ Due to the security incident in July 2026 impacting the oracles and then shortag
 
 ### What stays the same
 
-- Your funds are never frozen again. From December 14, repaying, withdrawing and exchanging work through the contracts at all times, including after the website goes offline (short pauses are possible if a price feed is briefly unavailable).
+- Your funds are not frozen again. From December 14, repaying, withdrawing and exchanging work through the contracts at all times, including after the website goes offline (short pauses are possible if a price feed is briefly unavailable).
 - The smart contracts stay on the blockchain. We will publish a step-by-step guide for using them without the website.
 - The DAO and YOU staking stay live, so YOU holders can vote and claim their share of the pot.
 
 ### Special cases
 
 - uXAU (gold) vault holders and uUSD/SIRS V2 vaults: please contact us. These run on older contracts that need individual handling.
-- Large positions: we are reaching out directly via Telegram to help with an orderly exit and potential match-making.
+- Large positions: reach out via Telegram or the official Discord to get help with an orderly exit and potential match-making.
 
-Thank you to everyone who used, built and governed youves over the years.
 
-The youves team
+
+
 
