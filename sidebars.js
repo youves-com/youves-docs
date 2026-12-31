@@ -199,5 +199,6 @@ module.exports = {
     "glossary/Glossary",
     "smartContracts/smartcontracts",
     "sundown/youves-sundown",
+    "sundown/stxtz-sundown",
   ],
 };
